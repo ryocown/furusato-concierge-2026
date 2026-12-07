@@ -361,14 +361,19 @@
   // Rendering
   // ========================================================================
 
-  function renderAll() {
+  function renderAll(opts = {}) {
+    const rebuildVault = opts.rebuildVault !== false;
     const m = computeMetricsForIds(state.selectedIds);
     renderHeaderAndKPIs(m);
     renderPlanSelector();
     renderPlanStage(m);
     renderCalendar(m);
     renderExistingOrdersTable();
-    renderVault();
+    if (rebuildVault) {
+      renderVault();
+    } else {
+      syncVaultButtons();
+    }
     renderDrawer(m);
   }
 
@@ -724,6 +729,16 @@
       .join("");
   }
 
+  function syncVaultButtons() {
+    const grid = document.getElementById("vault-grid");
+    if (!grid) return;
+    grid.querySelectorAll("[data-toggle-item]").forEach((btn) => {
+      const inPlan = state.selectedIds.has(btn.dataset.toggleItem);
+      btn.classList.toggle("in-plan", inPlan);
+      btn.textContent = inPlan ? "選択中 ✓" : "+ プランに追加";
+    });
+  }
+
   function renderDrawer(m) {
     const yahooPct = Math.min(100, (m.yahooDonation / m.totalCap) * 100);
     const fnPct = Math.min(100 - yahooPct, (m.fnDonation / m.totalCap) * 100);
@@ -787,7 +802,7 @@
     renderAll();
   }
 
-  function toggleItem(itemId) {
+  function toggleItem(itemId, opts = {}) {
     if (!state.catalogById.has(itemId)) return;
     if (state.selectedIds.has(itemId)) {
       state.selectedIds.delete(itemId);
@@ -796,7 +811,7 @@
       state.selectedIds.add(itemId);
     }
     recomputeCustomizedFlag();
-    renderAll();
+    renderAll({ rebuildVault: opts.rebuildVault !== false });
   }
 
   function removeItemFromCalendar(itemId) {
@@ -1159,14 +1174,11 @@
         const itemId = toggleBtn.dataset.toggleItem;
         const inVault = Boolean(toggleBtn.closest("#vault-grid"));
         const rectBefore = inVault ? toggleBtn.getBoundingClientRect().top : null;
-        toggleItem(itemId);
+        toggleItem(itemId, { rebuildVault: !inVault });
         if (inVault && rectBefore !== null) {
-          const updatedBtn = document.querySelector(`#vault-grid [data-toggle-item="${CSS.escape(itemId)}"]`);
-          if (updatedBtn) {
-            const delta = updatedBtn.getBoundingClientRect().top - rectBefore;
-            if (Math.abs(delta) > 1) {
-              window.scrollBy({ top: delta, behavior: "instant" });
-            }
+          const delta = toggleBtn.getBoundingClientRect().top - rectBefore;
+          if (Math.abs(delta) > 0.5) {
+            window.scrollBy({ top: delta, behavior: "instant" });
           }
         }
         return;
