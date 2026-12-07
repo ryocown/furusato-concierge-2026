@@ -937,6 +937,240 @@
       "furunavi_url": "https://furunavi.jp/Product/Search?keyword=%E7%B4%80%E3%81%AE%E5%B7%9D%E6%9F%BF+2kg+%E3%81%8B%E3%81%A4%E3%82%89%E3%81%8E%E7%94%BA",
       "url": "https://furunavi.jp/Product/Search?keyword=%E7%B4%80%E3%81%AE%E5%B7%9D%E6%9F%BF+2kg+%E3%81%8B%E3%81%A4%E3%82%89%E3%81%8E%E7%94%BA",
       "image_url": ""
+    },
+    {
+      "id": "disc-aladdin-magic-griller",
+      "source_type": "discovery_r2",
+      "name": "アラジン グラファイト マジックグリラー 緑",
+      "municipality": "兵庫県加西市",
+      "platform": "Furunavi",
+      "category": "家電・工芸 / Craft & Tech",
+      "fn_price_jpy": 45000,
+      "donation_jpy": 45000,
+      "retail_price_jpy": 20000,
+      "retail_price_range": "",
+      "rebate_pct": 44.4,
+      "retail_source": "楽天市場 / ジャパネット実売 ¥19,800-¥29,800 (保守的下限 ¥20,000)",
+      "delivery_months": [
+        "2027-02"
+      ],
+      "delivery_flexible": true,
+      "delivery_window": "Flexible (~1 mo) — Recommended: 2027-02",
+      "move_alert": false,
+      "short_shelf_life": false,
+      "shelf_life_warning": "Durable tabletop appliance (ships in ~1 month; 0.2s far-infrared graphite heater with smokeless grease tray)",
+      "concierge_note": "Smokeless indoor teppan & steak grilling heated by Aladdin's 0.2-second graphite lamp—no charcoal mess, no lingering apartment smoke, and a whopping 44.4% real street rebate.",
+      "furunavi_url": "https://furunavi.jp/product_detail.aspx?pid=197373",
+      "url": "https://furunavi.jp/product_detail.aspx?pid=197373",
+      "image_url": "https://cf.furunavi.jp/Api/ProductImages/v1?ProductId=197373&DisplayOrder=1"
+    },
+    {
+      "id": "disc-otona-teppan-woodboard",
+      "source_type": "discovery_r2",
+      "name": "大人の鉄板 4.5mm極厚 鉄板大（角蓋付き）&ウッドボードセット 燕三条製",
+      "municipality": "新潟県三条市",
+      "platform": "Furunavi",
+      "category": "家電・工芸 / Craft & Tech",
+      "fn_price_jpy": 69000,
+      "donation_jpy": 69000,
+      "retail_price_jpy": 31900,
+      "retail_price_range": "",
+      "rebate_pct": 46.2,
+      "retail_source": "楽天市場 実売 (鉄板大角蓋付 OTS8111 ¥22,000 + ウッドボード OTS8109 ¥9,900; オークス公式定価合計 ¥34,100)",
+      "delivery_months": [
+        "2027-02"
+      ],
+      "delivery_flexible": true,
+      "delivery_window": "Flexible (1–2 wks) — Recommended: 2027-02",
+      "move_alert": false,
+      "short_shelf_life": false,
+      "shelf_life_warning": "Lifetime cookware (ships in 1-2 weeks; 4.5mm thick steel plate + solid wood serving trivet, IH & gas compatible)",
+      "concierge_note": "A 4.5mm-thick Tsubame-Sanjo steel slab with a matching oak serving board—sears thick chateaubriand steaks like a Ginza teppanyaki counter and goes straight to the dining table.",
+      "furunavi_url": "https://furunavi.jp/product_detail.aspx?pid=426095",
+      "url": "https://furunavi.jp/product_detail.aspx?pid=426095",
+      "image_url": "https://cf.furunavi.jp/Api/ProductImages/v1?ProductId=426095&DisplayOrder=1"
+    },
+    {
+      "id": "disc-otona-frypan-26cm",
+      "source_type": "discovery_r2",
+      "name": "大人の鉄板 4.5mm極厚 フライパン26cm 蓋付き 燕三条製",
+      "municipality": "新潟県三条市",
+      "platform": "Furunavi",
+      "category": "家電・工芸 / Craft & Tech",
+      "fn_price_jpy": 36000,
+      "donation_jpy": 36000,
+      "retail_price_jpy": 17600,
+      "retail_price_range": "",
+      "rebate_pct": 48.9,
+      "retail_source": "オークス公式オンラインストア / 楽天市場 / Amazon JP (OTS8102 固定定価 ¥17,600)",
+      "delivery_months": [
+        "2027-01"
+      ],
+      "delivery_flexible": true,
+      "delivery_window": "Flexible (1–2 wks) — Recommended: 2027-01",
+      "move_alert": false,
+      "short_shelf_life": false,
+      "shelf_life_warning": "Lifetime cookware (ships in 1-2 weeks; 4.5mm thick forged iron, IH & gas compatible)",
+      "concierge_note": "Unapologetically heavy 4.5mm iron skillet with a fitted steaming lid—almost 50% street rebate for a lifetime steak & gyoza sear machine you would never pay ¥17.6k cash for.",
+      "furunavi_url": "https://furunavi.jp/product_detail.aspx?pid=426092",
+      "url": "https://furunavi.jp/product_detail.aspx?pid=426092",
+      "image_url": "https://cf.furunavi.jp/Api/ProductImages/v1?ProductId=426092&DisplayOrder=1"
+    },
+    {
+      "id": "disc-balmuda-moonkettle",
+      "source_type": "discovery_r2",
+      "name": "バルミューダ MoonKettle KPT02JP （ブラックBK）温度調節電気ケトル",
+      "municipality": "東京都武蔵野市",
+      "platform": "Furunavi",
+      "category": "家電・工芸 / Craft & Tech",
+      "fn_price_jpy": 86000,
+      "donation_jpy": 86000,
+      "retail_price_jpy": 27500,
+      "retail_price_range": "",
+      "rebate_pct": 32.0,
+      "retail_source": "バルミューダ公式 / 価格.com / 楽天市場 (KPT02JP 固定定価 ¥27,500)",
+      "delivery_months": [
+        "2027-03"
+      ],
+      "delivery_flexible": true,
+      "delivery_window": "Flexible (30–60 business days) — Recommended: 2027-03",
+      "move_alert": false,
+      "short_shelf_life": false,
+      "shelf_life_warning": "Durable kitchen appliance (ships in 30-60 business days; 1°C-step temperature control 50-100°C with keep-warm)",
+      "concierge_note": "A ¥27,500 sculpted cast-iron-inspired electric kettle with a soft moonlit ring glow, gentle chime, and 1°C precision for gyokuro and matcha—peak BALMUDA poor-financial-choice energy.",
+      "furunavi_url": "https://furunavi.jp/product_detail.aspx?pid=1741024",
+      "url": "https://furunavi.jp/product_detail.aspx?pid=1741024",
+      "image_url": "https://cf.furunavi.jp/Api/ProductImages/v1?ProductId=1741024&DisplayOrder=1"
+    },
+    {
+      "id": "disc-vermicular-frypan-24deep",
+      "source_type": "discovery_r2",
+      "name": "バーミキュラ フライパン24cm深型（ウォールナット）＋専用リッド スマートパッケージ",
+      "municipality": "愛知県名古屋市",
+      "platform": "Furunavi",
+      "category": "家電・工芸 / Craft & Tech",
+      "fn_price_jpy": 74000,
+      "donation_jpy": 74000,
+      "retail_price_jpy": 22451,
+      "retail_price_range": "",
+      "rebate_pct": 30.3,
+      "retail_source": "バーミキュラ公式 / 楽天市場公式店 (フライパン24cm深型 ¥18,480 + 専用ガラスリッド ¥3,971 = ¥22,451)",
+      "delivery_months": [
+        "2027-04"
+      ],
+      "delivery_flexible": true,
+      "delivery_window": "Flexible (within 90 days) — Recommended: 2027-04",
+      "move_alert": false,
+      "short_shelf_life": false,
+      "shelf_life_warning": "Durable heirloom cookware (ships within 90 days; walnut wood handle, instant-evaporation enamel, IH & gas)",
+      "concierge_note": "Vermicular's signature instant-evaporation enameled cast-iron skillet with hand-turned walnut handle and fitted glass lid—turns weeknight stir-fry and pasta into restaurant-grade sear.",
+      "furunavi_url": "https://furunavi.jp/product_detail.aspx?pid=742760",
+      "url": "https://furunavi.jp/product_detail.aspx?pid=742760",
+      "image_url": "https://cf.furunavi.jp/Api/ProductImages/v1?ProductId=742760&DisplayOrder=1"
+    },
+    {
+      "id": "disc-tsubame-copper-kettle",
+      "source_type": "discovery_r2",
+      "name": "食楽工房 純銅ケトル 2.4L (CNE307) 燕三条製",
+      "municipality": "新潟県燕市",
+      "platform": "Furunavi",
+      "category": "家電・工芸 / Craft & Tech",
+      "fn_price_jpy": 27000,
+      "donation_jpy": 27000,
+      "retail_price_jpy": 12600,
+      "retail_price_range": "",
+      "rebate_pct": 46.7,
+      "retail_source": "楽天市場 実売最安帯 ¥12,600-¥18,000 (アサヒ公式定価 ¥22,000)",
+      "delivery_months": [
+        "2027-05"
+      ],
+      "delivery_flexible": false,
+      "delivery_window": "2027-05",
+      "move_alert": false,
+      "short_shelf_life": false,
+      "shelf_life_warning": "Lifetime pure-copper kettle (artisan lead time ~5 months; gas stovetop compatible)",
+      "concierge_note": "Gleaming Tsubame-Sanjo pure copper kettle that boils water noticeably faster and develops a rich amber patina over years—46.7% real street rebate even against discounted Rakuten prices.",
+      "furunavi_url": "https://furunavi.jp/product_detail.aspx?pid=413948",
+      "url": "https://furunavi.jp/product_detail.aspx?pid=413948",
+      "image_url": "https://cf.furunavi.jp/Api/ProductImages/v1?ProductId=413948&DisplayOrder=1"
+    },
+    {
+      "id": "disc-anjo-smoke-pod",
+      "source_type": "discovery_r2",
+      "name": "おうち燻製器「smoke-pod」",
+      "municipality": "愛知県安城市",
+      "platform": "Furunavi",
+      "category": "家電・工芸 / Craft & Tech",
+      "fn_price_jpy": 66000,
+      "donation_jpy": 66000,
+      "retail_price_jpy": 19800,
+      "retail_price_range": "",
+      "rebate_pct": 30.0,
+      "retail_source": "タキオン公式BASE / 楽天市場 (本体実売 ¥19,500-¥20,260 中央値 ¥19,800)",
+      "delivery_months": [
+        "2027-01"
+      ],
+      "delivery_flexible": false,
+      "delivery_window": "2027-01",
+      "move_alert": false,
+      "short_shelf_life": false,
+      "shelf_life_warning": "Durable stainless-steel smoker (ships from Jan 2027; gas & IH compatible, doubles as a 2-tier steamer)",
+      "concierge_note": "Precision-spun from a single stainless sheet by an Aichi automotive-prototype shop—cold- or hot-smokes cheese, mixed nuts, duck, or eggs indoors in 10 minutes flat.",
+      "furunavi_url": "https://furunavi.jp/product_detail.aspx?pid=904990",
+      "url": "https://furunavi.jp/product_detail.aspx?pid=904990",
+      "image_url": "https://cf.furunavi.jp/Api/ProductImages/v1?ProductId=904990&DisplayOrder=1"
+    },
+    {
+      "id": "disc-drinkmate-640",
+      "source_type": "discovery_r2",
+      "name": "ドリンクメイト Series640 スターターセット ブラック 炭酸飲料メーカー",
+      "municipality": "大阪府和泉市",
+      "platform": "Furunavi",
+      "category": "家電・工芸 / Craft & Tech",
+      "fn_price_jpy": 53000,
+      "donation_jpy": 53000,
+      "retail_price_jpy": 15900,
+      "retail_price_range": "",
+      "rebate_pct": 30.0,
+      "retail_source": "ドリンクメイト公式 / 価格.com (Series640 基本スターターセット定価 ¥15,900)",
+      "delivery_months": [
+        "2027-07"
+      ],
+      "delivery_flexible": true,
+      "delivery_window": "Flexible — Recommended: 2027-07 (summer fizz)",
+      "move_alert": false,
+      "short_shelf_life": false,
+      "shelf_life_warning": "Durable countertop appliance (cordless CO2 cylinder system; outlet box-blemish edition)",
+      "concierge_note": "Unlike water-only sodamakers, Drinkmate 640 carbonates ANY cold drink directly—sparkling yuzu juice, fizzy cold-brew oolong, or crisp sparkling water at the pull of a lever.",
+      "furunavi_url": "https://furunavi.jp/product_detail.aspx?pid=1604956",
+      "url": "https://furunavi.jp/product_detail.aspx?pid=1604956",
+      "image_url": "https://cf.furunavi.jp/Api/ProductImages/v1?ProductId=1604956&DisplayOrder=1"
+    },
+    {
+      "id": "disc-sanjo-ice-capsule",
+      "source_type": "discovery_r2",
+      "name": "コンパクトアイスクリームメーカー ice capsule（アイスカプセル）燕三条製",
+      "municipality": "新潟県三条市",
+      "platform": "Furunavi",
+      "category": "家電・工芸 / Craft & Tech",
+      "fn_price_jpy": 27000,
+      "donation_jpy": 27000,
+      "retail_price_jpy": 9680,
+      "retail_price_range": "",
+      "rebate_pct": 35.9,
+      "retail_source": "新潟直送計画 / 楽天市場 / Yahoo!ショッピング (米山工業公式実売 ¥9,680)",
+      "delivery_months": [
+        "2027-08"
+      ],
+      "delivery_flexible": true,
+      "delivery_window": "Flexible — Recommended: 2027-08 (summer gelato)",
+      "move_alert": false,
+      "short_shelf_life": false,
+      "shelf_life_warning": "Durable stainless-steel gadget (zero electricity needed; uses ice+salt freezing-point drop, doubles as insulated bottle)",
+      "concierge_note": "Delightfully unnecessary Tsubame-Sanjo engineering: drop cream and fruit inside, twist for 10 minutes using ice and salt, and scoop out fresh homemade gelato anywhere—zero cords required.",
+      "furunavi_url": "https://furunavi.jp/product_detail.aspx?pid=509910",
+      "url": "https://furunavi.jp/product_detail.aspx?pid=509910",
+      "image_url": "https://cf.furunavi.jp/Api/ProductImages/v1?ProductId=509910&DisplayOrder=1"
     }
   ],
   "plans": [
@@ -2310,12 +2544,15 @@
       "code": "PLAN D",
       "title_jp": "掘り出し物マスター",
       "title_en": "Max-Rebate Splurge Hunter",
-      "rationale": "Engineered purely for maximum verified street value extracted: anchored by the 73.2%-rebate Queen Koshu Polish Mother Goose Duvet, 51.8% Aika 28, 50.0% Amarin/Awayuki strawberries, 48.3% Crown Melon, 43.0% Maeda 1kg Lean Chateaubriand, 42.2% Izumiotsu Cashmere Blanket, and 39–40% Hida-gyu, Nanbu Tekki & Hoshino Peaches. Extracts ¥421,444 in verified Furunavi street value (47.4% Furunavi rebate; >50% cash-on-cash return after Furunavi 5% instant + ¥14k deferred bonuses!).",
+      "rationale": "Engineered purely for maximum verified street value extracted: anchored by the 73.2%-rebate Queen Koshu Polish Mother Goose Duvet, 51.8% Aika 28, 50.0% Amarin/Awayuki strawberries, 48.9% Tsubame-Sanjo 4.5mm Thick Iron Frypan, 48.3% Crown Melon, 46.7% Pure Copper Kettle, 44.4% Aladdin Smokeless Graphite Magic Griller, 43.0% Maeda 1kg Lean Chateaubriand, and 42.2% Izumiotsu Cashmere Blanket. Extracts ¥435,544 in verified Furunavi street value (49.0% Furunavi rebate — over 52% cash-on-cash after Furunavi 5% instant + ¥14k deferred bonuses!).",
       "item_ids": [
         "disc-koshu-goose-duvet-queen",
         "fav-aika28-5kg",
         "disc-yokoze-amarin-awayuki-strawberry",
+        "disc-otona-frypan-26cm",
         "disc-fukuroi-crown-melon-shiro",
+        "disc-tsubame-copper-kettle",
+        "disc-aladdin-magic-griller",
         "disc-maeda-lean-chateaubriand-1kg",
         "disc-izumiotsu-cashmere-blanket",
         "fav-shimizu-hakuto-hoshino",
@@ -2329,20 +2566,19 @@
         "disc-saijo-madonna-3kg-giftbox",
         "disc-ibara-hareoh-shine-muscat",
         "disc-hamon-minakami-mini-leg",
-        "disc-sengoku-aladdin-stove",
-        "fav-letao-double-fromage"
+        "disc-kyoto-nihon-mitsubachi-honey"
       ],
-      "item_count": 19,
-      "total_donation_jpy": 889500,
-      "grand_total_donation_jpy": 998000,
-      "remaining_under_cap_jpy": 2000,
-      "out_of_pocket_jpy": 847143,
-      "furunavi_instant_bonus_jpy": 42357,
-      "net_out_of_pocket_after_bonuses_jpy": 935443,
-      "total_retail_value_jpy": 421444,
-      "grand_total_retail_value_jpy": 459424,
-      "effective_rebate_pct": 47.4,
-      "blended_rebate_pct": 46.0,
+      "item_count": 21,
+      "total_donation_jpy": 888000,
+      "grand_total_donation_jpy": 996500,
+      "remaining_under_cap_jpy": 3500,
+      "out_of_pocket_jpy": 845715,
+      "furunavi_instant_bonus_jpy": 42285,
+      "net_out_of_pocket_after_bonuses_jpy": 934015,
+      "total_retail_value_jpy": 435544,
+      "grand_total_retail_value_jpy": 473524,
+      "effective_rebate_pct": 49.0,
+      "blended_rebate_pct": 47.5,
       "months_covered": 12,
       "monthly_schedule": {
         "2026-12": {
@@ -2415,6 +2651,14 @@
               "move_alert": false
             },
             {
+              "id": "disc-otona-frypan-26cm",
+              "name": "大人の鉄板 4.5mm極厚 フライパン26cm 蓋付き 燕三条製",
+              "municipality": "新潟県三条市",
+              "source": "Furunavi (Planned)",
+              "delivery_flexible": true,
+              "move_alert": false
+            },
+            {
               "id": "disc-izumiotsu-cashmere-blanket",
               "name": "泉大津産 カシミヤ毛布 シングル (140×200cm) [3935]",
               "municipality": "大阪府泉大津市",
@@ -2431,7 +2675,7 @@
               "move_alert": false
             }
           ],
-          "total_deliveries": 5
+          "total_deliveries": 6
         },
         "2027-02": {
           "month": "2027-02",
@@ -2453,6 +2697,14 @@
               "municipality": "埼玉県横瀬町",
               "source": "Furunavi (Planned)",
               "delivery_flexible": false,
+              "move_alert": false
+            },
+            {
+              "id": "disc-aladdin-magic-griller",
+              "name": "アラジン グラファイト マジックグリラー 緑",
+              "municipality": "兵庫県加西市",
+              "source": "Furunavi (Planned)",
+              "delivery_flexible": true,
               "move_alert": false
             },
             {
@@ -2480,7 +2732,7 @@
               "move_alert": false
             }
           ],
-          "total_deliveries": 5
+          "total_deliveries": 6
         },
         "2027-03": {
           "month": "2027-03",
@@ -2511,9 +2763,17 @@
               "source": "Furunavi (Planned)",
               "delivery_flexible": false,
               "move_alert": false
+            },
+            {
+              "id": "disc-kyoto-nihon-mitsubachi-honey",
+              "name": "京都府産 希少 日本ミツバチ 非加熱・無添加 生はちみつ 220g (喜八)",
+              "municipality": "京都府",
+              "source": "Furunavi (Planned)",
+              "delivery_flexible": true,
+              "move_alert": false
             }
           ],
-          "total_deliveries": 3
+          "total_deliveries": 4
         },
         "2027-04": {
           "month": "2027-04",
@@ -2569,6 +2829,14 @@
           ],
           "planned_items": [
             {
+              "id": "disc-tsubame-copper-kettle",
+              "name": "食楽工房 純銅ケトル 2.4L (CNE307) 燕三条製",
+              "municipality": "新潟県燕市",
+              "source": "Furunavi (Planned)",
+              "delivery_flexible": false,
+              "move_alert": false
+            },
+            {
               "id": "fav-taiyo-no-tamago-3l-2",
               "name": "太陽のタマゴ 3L×2玉 (宮崎完熟マンゴー最高峰)",
               "municipality": "宮崎県西都市",
@@ -2577,7 +2845,7 @@
               "move_alert": true
             }
           ],
-          "total_deliveries": 3
+          "total_deliveries": 4
         },
         "2027-06": {
           "month": "2027-06",
@@ -2770,25 +3038,9 @@
               "source": "Furunavi (Planned)",
               "delivery_flexible": true,
               "move_alert": false
-            },
-            {
-              "id": "disc-sengoku-aladdin-stove",
-              "name": "センゴクアラジン ポータブルガスストーブ ホワイト (SAG-BF02FW)",
-              "municipality": "兵庫県加西市",
-              "source": "Furunavi (Planned)",
-              "delivery_flexible": true,
-              "move_alert": false
-            },
-            {
-              "id": "fav-letao-double-fromage",
-              "name": "ルタオ ドゥーブルフロマージュ 食べ比べ2個セット",
-              "municipality": "北海道千歳市",
-              "source": "Furunavi (Planned)",
-              "delivery_flexible": true,
-              "move_alert": false
             }
           ],
-          "total_deliveries": 4
+          "total_deliveries": 2
         }
       }
     }

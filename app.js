@@ -34,9 +34,14 @@
     existingOrders: [],
     catalog: [],
     catalogById: new Map(),
+    catalogIndexById: new Map(),
     plans: [],
     activePlanId: null,
     selectedIds: new Set(),
+    monthOverrides: new Map(),
+    customItems: [],
+    activePickerMonth: null,
+    monthPickerSearch: "",
     isCustomized: false,
     customizeMode: false,
     filters: {
@@ -294,17 +299,22 @@
   // Financial Calculations
   // ========================================================================
 
-  function computeMetricsForIds(itemIds) {
+  function computeMetricsForIds(itemIds, includeCustom = true) {
     const items = Array.from(itemIds)
       .map((id) => state.catalogById.get(id))
       .filter(Boolean);
+    const customList = includeCustom ? state.customItems : [];
 
     const yahooDonation = state.existingOrders.reduce((s, o) => s + o.donation_jpy, 0) || state.budget.spent_jpy;
     const yahooRetail = state.existingOrders.reduce((s, o) => s + o.retail_jpy, 0);
     const yahooBonus = Number(state.budget.yahoo_bonus_jpy ?? 6200);
 
-    const fnDonation = items.reduce((s, i) => s + i.donation_jpy, 0);
-    const fnRetail = items.reduce((s, i) => s + i.retail_jpy, 0);
+    const fnDonation =
+      items.reduce((s, i) => s + i.donation_jpy, 0) +
+      customList.reduce((s, c) => s + (Number(c.donation_jpy) || 0), 0);
+    const fnRetail =
+      items.reduce((s, i) => s + i.retail_jpy, 0) +
+      customList.reduce((s, c) => s + (Number(c.retail_jpy) || 0), 0);
 
     const instantPct = Number(state.budget.furunavi_instant_bonus_pct ?? 5);
     const deferredBonus = Number(state.budget.furunavi_deferred_bonus_jpy ?? 14000);
@@ -416,7 +426,7 @@
     const grid = document.getElementById("plan-selector-grid");
     grid.innerHTML = state.plans
       .map((plan) => {
-        const pm = computeMetricsForIds(new Set(plan.item_ids));
+        const pm = computeMetricsForIds(new Set(plan.item_ids), false);
         const active = plan.id === state.activePlanId;
         return `
           <button type="button" class="plan-tab ${active ? "is-active" : ""}" data-plan-id="${escapeHtml(plan.id)}" role="tab" aria-selected="${active}">
@@ -445,7 +455,7 @@
     document.getElementById("stage-title-en").textContent = plan.title_en;
     document.getElementById("stage-rationale").textContent = plan.rationale;
 
-    document.getElementById("stage-item-count").textContent = `${m.items.length}件`;
+    document.getElementById("stage-item-count").textContent = `${m.items.length + state.customItems.length}件`;
     animateText(document.getElementById("stage-fn-total"), "stage-fn", m.fnDonation, fmtJPY);
     animateText(document.getElementById("stage-rebate"), "stage-reb", m.fnRebatePct, fmtPct);
 
@@ -538,16 +548,33 @@
       });
     });
 
-    // Place selected Furunavi items
+    // Place selected Furunavi items (respecting custom month overrides)
     m.items.forEach((item) => {
-      const targetKey = buckets.has(item.primary_month) ? item.primary_month : "2027-01";
+      const assignedMonth = state.monthOverrides.get(item.id) || item.primary_month;
+      const targetKey = buckets.has(assignedMonth) ? assignedMonth : "2027-01";
+      const isMoveOverride = targetKey === moveMonth;
       buckets.get(targetKey).push({
         type: "furunavi",
+        id: item.id,
         title: item.name,
-        note: `${item.municipality} · ${item.delivery_window}`,
-        move_risk: item.move_risk,
+        note: `${item.municipality} · ${state.monthOverrides.has(item.id) ? `配置変更 (${targetKey})` : item.delivery_window}`,
+        move_risk: item.move_risk || isMoveOverride,
         short_shelf_life: item.short_shelf_life,
         donation_jpy: item.donation_jpy
+      });
+    });
+
+    // Place custom user-added items
+    state.customItems.forEach((ci) => {
+      const targetKey = buckets.has(ci.month) ? ci.month : "2027-01";
+      buckets.get(targetKey).push({
+        type: "custom",
+        id: ci.id,
+        title: ci.name,
+        note: ci.municipality || "カスタムお届け項目",
+        move_risk: targetKey === moveMonth,
+        short_shelf_life: false,
+        donation_jpy: Number(ci.donation_jpy) || 0
       });
     });
 
@@ -585,12 +612,27 @@
               entries.length === 0
                 ? `<div class="month-empty-note">お届け予定なし</div>`
                 : entries
-                    .map(
-                      (e) => `
+                    .map((e) => {
+                      const badge =
+                        e.type === "yahoo"
+                          ? "🔒 Yahoo! 注文済"
+                          : e.type === "custom"
+                            ? "✧ カスタム"
+                            : "✦ ふるなび 選択中";
+                      const removeBtn =
+                        e.type === "furunavi"
+                          ? `<button type="button" class="cal-chip-remove" data-cal-remove-item="${escapeHtml(e.id)}" title="プランから削除" aria-label="プランから削除">×</button>`
+                          : e.type === "custom"
+                            ? `<button type="button" class="cal-chip-remove" data-cal-remove-custom="${escapeHtml(e.id)}" title="カスタム項目を削除" aria-label="カスタム項目を削除">×</button>`
+                            : "";
+                      return `
                   <div class="cal-chip ${e.type}">
                     <div class="cal-chip-top">
-                      <span class="cal-chip-badge">${e.type === "yahoo" ? "🔒 Yahoo! 注文済" : "✦ ふるなび 選択中"}</span>
-                      <span class="cal-chip-badge">${fmtJPY(e.donation_jpy)}</span>
+                      <span class="cal-chip-badge">${badge}</span>
+                      <span class="cal-chip-top-right">
+                        <span class="cal-chip-badge">${e.donation_jpy > 0 ? fmtJPY(e.donation_jpy) : "メモ"}</span>
+                        ${removeBtn}
+                      </span>
                     </div>
                     <span class="cal-chip-title">${escapeHtml(e.title)}</span>
                     <span class="cal-chip-note">${escapeHtml(e.note)}</span>
@@ -603,11 +645,12 @@
                         : ""
                     }
                   </div>
-                `
-                    )
+                `;
+                    })
                     .join("")
             }
           </div>
+          <button type="button" class="cal-add-btn" data-cal-add-month="${mo.key}">+ お届けを追加</button>
         </article>
       `;
     }).join("");
@@ -723,11 +766,23 @@
   // Actions & Checkout Export
   // ========================================================================
 
+  function recomputeCustomizedFlag() {
+    const basePlan = state.plans.find((p) => p.id === state.activePlanId);
+    const baseSet = new Set(basePlan ? basePlan.item_ids : []);
+    const sameItems =
+      baseSet.size === state.selectedIds.size &&
+      Array.from(state.selectedIds).every((id) => baseSet.has(id));
+    state.isCustomized =
+      !sameItems || state.monthOverrides.size > 0 || state.customItems.length > 0;
+  }
+
   function selectPlan(planId) {
     const plan = state.plans.find((p) => p.id === planId);
     if (!plan) return;
     state.activePlanId = plan.id;
     state.selectedIds = new Set(plan.item_ids);
+    state.monthOverrides.clear();
+    state.customItems = [];
     state.isCustomized = false;
     renderAll();
   }
@@ -736,15 +791,265 @@
     if (!state.catalogById.has(itemId)) return;
     if (state.selectedIds.has(itemId)) {
       state.selectedIds.delete(itemId);
+      state.monthOverrides.delete(itemId);
     } else {
       state.selectedIds.add(itemId);
     }
-    const basePlan = state.plans.find((p) => p.id === state.activePlanId);
-    const baseSet = new Set(basePlan ? basePlan.item_ids : []);
-    state.isCustomized =
-      baseSet.size !== state.selectedIds.size ||
-      Array.from(state.selectedIds).some((id) => !baseSet.has(id));
+    recomputeCustomizedFlag();
     renderAll();
+  }
+
+  function removeItemFromCalendar(itemId) {
+    if (!state.selectedIds.has(itemId)) return;
+    const item = state.catalogById.get(itemId);
+    state.selectedIds.delete(itemId);
+    state.monthOverrides.delete(itemId);
+    recomputeCustomizedFlag();
+    renderAll();
+    showToast(`${item ? item.name.slice(0, 18) : "アイテム"} をプランから外しました`);
+  }
+
+  function removeCustomItem(customId) {
+    state.customItems = state.customItems.filter((c) => c.id !== customId);
+    recomputeCustomizedFlag();
+    renderAll();
+    showToast("カスタム項目を削除しました");
+  }
+
+  function slotItemIntoMonth(itemId, monthKey) {
+    const item = state.catalogById.get(itemId);
+    if (!item) return;
+    state.selectedIds.add(itemId);
+    if (monthKey === item.primary_month) {
+      state.monthOverrides.delete(itemId);
+    } else {
+      state.monthOverrides.set(itemId, monthKey);
+    }
+    recomputeCustomizedFlag();
+    renderAll();
+    renderMonthPicker();
+    showToast(`${item.name.slice(0, 18)} を ${monthKey} に設定しました`);
+  }
+
+  // ========================================================================
+  // Month Quick-Pick Modal
+  // ========================================================================
+
+  function openMonthModal(monthKey) {
+    state.activePickerMonth = monthKey;
+    state.monthPickerSearch = "";
+    const mo = MONTHS_12.find((m) => m.key === monthKey);
+    document.getElementById("month-modal-eyebrow").textContent = mo ? `ADD DELIVERY · ${mo.en}` : `ADD DELIVERY · ${monthKey}`;
+    document.getElementById("month-modal-title").textContent = mo ? `${mo.jp} にお届けを追加` : `${monthKey} にお届けを追加`;
+    document.getElementById("month-picker-search-input").value = "";
+    switchMonthModalTab("catalog");
+    renderMonthPicker();
+    document.getElementById("month-modal-backdrop").classList.add("is-open");
+    document.getElementById("month-modal").classList.add("is-open");
+    document.getElementById("month-modal").setAttribute("aria-hidden", "false");
+  }
+
+  function closeMonthModal() {
+    document.getElementById("month-modal-backdrop").classList.remove("is-open");
+    document.getElementById("month-modal").classList.remove("is-open");
+    document.getElementById("month-modal").setAttribute("aria-hidden", "true");
+    state.activePickerMonth = null;
+  }
+
+  function switchMonthModalTab(tab) {
+    const isCat = tab === "catalog";
+    document.getElementById("tab-month-catalog").classList.toggle("is-active", isCat);
+    document.getElementById("tab-month-catalog").setAttribute("aria-selected", String(isCat));
+    document.getElementById("tab-month-custom").classList.toggle("is-active", !isCat);
+    document.getElementById("tab-month-custom").setAttribute("aria-selected", String(!isCat));
+    document.getElementById("month-modal-body-catalog").classList.toggle("is-hidden", !isCat);
+    document.getElementById("month-modal-body-custom").classList.toggle("is-hidden", isCat);
+  }
+
+  function renderMonthPicker() {
+    const monthKey = state.activePickerMonth;
+    if (!monthKey) return;
+    const q = state.monthPickerSearch.trim().toLowerCase();
+    const list = state.catalog
+      .filter((i) => !q || `${i.name} ${i.municipality} ${i.category}`.toLowerCase().includes(q))
+      .sort((a, b) => {
+        const aNat = a.months.includes(monthKey) ? 1 : 0;
+        const bNat = b.months.includes(monthKey) ? 1 : 0;
+        if (bNat !== aNat) return bNat - aNat;
+        return b.rebate_pct - a.rebate_pct;
+      });
+
+    const wrap = document.getElementById("month-picker-list");
+    wrap.innerHTML = list
+      .map((item) => {
+        const inPlan = state.selectedIds.has(item.id);
+        const curMonth = state.monthOverrides.get(item.id) || item.primary_month;
+        const isHere = inPlan && curMonth === monthKey;
+        const isNatural = item.months.includes(monthKey);
+        const btnLabel = isHere ? "この月に配置済 ✓" : inPlan ? "この月に移動" : "+ この月に追加";
+        return `
+          <div class="month-picker-row ${isNatural ? "is-natural" : ""} ${isHere ? "is-here" : ""}">
+            <div class="drawer-item-info">
+              <div class="drawer-item-name">${escapeHtml(item.name)}</div>
+              <div class="drawer-item-meta">
+                ${escapeHtml(item.municipality)} · 寄付 ${fmtJPY(item.donation_jpy)} · 還元 ${fmtPct(item.rebate_pct)}${isNatural ? " · ✦ 旬・推奨月" : ""}
+              </div>
+            </div>
+            <button type="button" class="btn-item-action ${isHere ? "in-plan" : ""}" data-slot-item="${escapeHtml(item.id)}" ${isHere ? "disabled" : ""}>
+              ${btnLabel}
+            </button>
+          </div>
+        `;
+      })
+      .join("");
+  }
+
+  // ========================================================================
+  // Compact Share Code (FC26:<planLetter>:<idx[@YYMM],...>[|custom:<b64url>])
+  // ========================================================================
+
+  function toBase64Url(str) {
+    const bytes = new TextEncoder().encode(str);
+    let bin = "";
+    bytes.forEach((b) => { bin += String.fromCharCode(b); });
+    return btoa(bin).replace(/\+/g, "-").replace(/\//g, "_").replace(/=+$/, "");
+  }
+
+  function fromBase64Url(b64) {
+    const padded = b64.replace(/-/g, "+").replace(/_/g, "/") + "===".slice((b64.length + 3) % 4);
+    const bin = atob(padded);
+    const bytes = new Uint8Array(bin.length);
+    for (let i = 0; i < bin.length; i++) bytes[i] = bin.charCodeAt(i);
+    return new TextDecoder().decode(bytes);
+  }
+
+  function monthToYYMM(m) {
+    const match = String(m || "").match(/^20(\d{2})-(\d{2})$/);
+    return match ? `${match[1]}${match[2]}` : "";
+  }
+
+  function yymmToMonth(yymm) {
+    const match = String(yymm || "").match(/^(\d{2})(\d{2})$/);
+    return match ? `20${match[1]}-${match[2]}` : null;
+  }
+
+  function encodeShareCode() {
+    const plan = state.plans.find((p) => p.id === state.activePlanId) || state.plans[0];
+    const letterMatch = plan ? String(plan.code || "").match(/([A-Z])$/i) : null;
+    const planLetter = letterMatch ? letterMatch[1].toUpperCase() : "A";
+
+    const entries = Array.from(state.selectedIds)
+      .map((id) => ({ id, idx: state.catalogIndexById.get(id) }))
+      .filter((e) => typeof e.idx === "number")
+      .sort((a, b) => a.idx - b.idx)
+      .map(({ id, idx }) => {
+        const ov = state.monthOverrides.get(id);
+        const item = state.catalogById.get(id);
+        if (ov && item && ov !== item.primary_month) {
+          const yymm = monthToYYMM(ov);
+          if (yymm) return `${idx}@${yymm}`;
+        }
+        return String(idx);
+      });
+
+    let code = `FC26:${planLetter}:${entries.join(",")}`;
+    if (state.customItems.length > 0) {
+      const compact = state.customItems.map((c) => [
+        monthToYYMM(c.month) || "2701",
+        c.name,
+        Number(c.donation_jpy) || 0,
+        Number(c.retail_jpy) || 0,
+        c.municipality || ""
+      ]);
+      code += `|custom:${toBase64Url(JSON.stringify(compact))}`;
+    }
+    return code;
+  }
+
+  function decodeAndApplyShareCode(rawCode) {
+    const trimmed = String(rawCode || "").trim();
+    const parts = trimmed.split("|custom:");
+    const mainPart = parts[0];
+    const customPart = parts[1] || "";
+
+    const m = mainPart.match(/^FC26:([A-Z]):([0-9,@]*)$/i);
+    if (!m) {
+      throw new Error("コード形式が正しくありません（例: FC26:C:0,3,7@2701,12）");
+    }
+
+    const planLetter = m[1].toUpperCase();
+    const itemTokens = m[2] ? m[2].split(",").filter(Boolean) : [];
+
+    const matchedPlan =
+      state.plans.find((p) => String(p.code || "").toUpperCase().endsWith(planLetter)) ||
+      state.plans[0];
+    if (matchedPlan) state.activePlanId = matchedPlan.id;
+
+    const newSelected = new Set();
+    const newOverrides = new Map();
+    itemTokens.forEach((tok) => {
+      const [idxStr, yymm] = tok.split("@");
+      const idx = parseInt(idxStr, 10);
+      if (Number.isInteger(idx) && idx >= 0 && idx < state.catalog.length) {
+        const item = state.catalog[idx];
+        newSelected.add(item.id);
+        if (yymm) {
+          const mo = yymmToMonth(yymm);
+          if (mo && mo !== item.primary_month) {
+            newOverrides.set(item.id, mo);
+          }
+        }
+      }
+    });
+
+    const newCustom = [];
+    if (customPart) {
+      const parsed = JSON.parse(fromBase64Url(customPart));
+      if (Array.isArray(parsed)) {
+        parsed.forEach((row, i) => {
+          if (Array.isArray(row) && row[1]) {
+            newCustom.push({
+              id: `custom-${Date.now()}-${i}`,
+              month: yymmToMonth(row[0]) || "2027-01",
+              name: String(row[1]),
+              donation_jpy: Number(row[2]) || 0,
+              retail_jpy: Number(row[3]) || 0,
+              municipality: String(row[4] || "")
+            });
+          }
+        });
+      }
+    }
+
+    state.selectedIds = newSelected;
+    state.monthOverrides = newOverrides;
+    state.customItems = newCustom;
+    recomputeCustomizedFlag();
+    renderAll();
+  }
+
+  async function openShareModal(autoCopy = false) {
+    const code = encodeShareCode();
+    document.getElementById("share-code-display").textContent = code;
+    document.getElementById("share-code-input").value = "";
+    document.getElementById("share-load-error").classList.add("is-hidden");
+    document.getElementById("share-modal-backdrop").classList.add("is-open");
+    document.getElementById("share-modal").classList.add("is-open");
+    document.getElementById("share-modal").setAttribute("aria-hidden", "false");
+    if (autoCopy) {
+      try {
+        await navigator.clipboard.writeText(code);
+        showToast("共有コードをコピーしました");
+      } catch {
+        // User can copy from modal
+      }
+    }
+  }
+
+  function closeShareModal() {
+    document.getElementById("share-modal-backdrop").classList.remove("is-open");
+    document.getElementById("share-modal").classList.remove("is-open");
+    document.getElementById("share-modal").setAttribute("aria-hidden", "true");
   }
 
   function buildShoppingListText() {
@@ -781,7 +1086,19 @@
       }
     });
 
+    if (state.customItems.length > 0) {
+      lines.push(``, `【カスタム追加項目 (${state.customItems.length}件)】`);
+      state.customItems.forEach((ci, i) => {
+        lines.push(
+          `${i + 1}. ${ci.name}${ci.municipality ? `（${ci.municipality}）` : ""} / お届け月: ${ci.month}${ci.donation_jpy > 0 ? ` / 寄付額: ${fmtJPY(ci.donation_jpy)}` : ""}`
+        );
+      });
+    }
+
     lines.push(
+      ``,
+      `【共有コード】`,
+      `${encodeShareCode()}`,
       ``,
       `【リマインダー】`,
       `- 2027年6月のお引越し前後に届く返礼品は、発送前に自治体またはふるなびマイページより住所変更を行ってください。`
@@ -842,6 +1159,31 @@
         toggleItem(toggleBtn.dataset.toggleItem);
         return;
       }
+      const calRemoveItem = e.target.closest("[data-cal-remove-item]");
+      if (calRemoveItem) {
+        removeItemFromCalendar(calRemoveItem.dataset.calRemoveItem);
+        return;
+      }
+      const calRemoveCustom = e.target.closest("[data-cal-remove-custom]");
+      if (calRemoveCustom) {
+        removeCustomItem(calRemoveCustom.dataset.calRemoveCustom);
+        return;
+      }
+      const calAddMonth = e.target.closest("[data-cal-add-month]");
+      if (calAddMonth) {
+        openMonthModal(calAddMonth.dataset.calAddMonth);
+        return;
+      }
+      const slotBtn = e.target.closest("[data-slot-item]");
+      if (slotBtn && state.activePickerMonth) {
+        slotItemIntoMonth(slotBtn.dataset.slotItem, state.activePickerMonth);
+        return;
+      }
+      const monthTab = e.target.closest("[data-month-tab]");
+      if (monthTab) {
+        switchMonthModalTab(monthTab.dataset.monthTab);
+        return;
+      }
       const catBtn = e.target.closest("[data-cat]");
       if (catBtn) {
         state.filters.category = catBtn.dataset.cat;
@@ -886,6 +1228,71 @@
       renderVault();
     });
 
+    document.getElementById("btn-share-header").addEventListener("click", () => openShareModal(true));
+    document.getElementById("btn-close-share-modal").addEventListener("click", closeShareModal);
+    document.getElementById("share-modal-backdrop").addEventListener("click", closeShareModal);
+    document.getElementById("btn-copy-share-code").addEventListener("click", async () => {
+      const code = encodeShareCode();
+      try {
+        await navigator.clipboard.writeText(code);
+        showToast("共有コードをコピーしました");
+      } catch {
+        showToast("コードを選択してコピーしてください");
+      }
+    });
+    document.getElementById("btn-copy-share-url").addEventListener("click", async () => {
+      const url = new URL(window.location.href);
+      url.searchParams.set("code", encodeShareCode());
+      try {
+        await navigator.clipboard.writeText(url.toString());
+        showToast("共有URLをコピーしました");
+      } catch {
+        showToast("URLのコピーに失敗しました");
+      }
+    });
+    document.getElementById("btn-load-share-code").addEventListener("click", () => {
+      const input = document.getElementById("share-code-input").value;
+      const errEl = document.getElementById("share-load-error");
+      try {
+        decodeAndApplyShareCode(input);
+        errEl.classList.add("is-hidden");
+        closeShareModal();
+        showToast("共有コードからプランを復元しました");
+      } catch (err) {
+        errEl.textContent = err.message;
+        errEl.classList.remove("is-hidden");
+      }
+    });
+
+    document.getElementById("btn-close-month-modal").addEventListener("click", closeMonthModal);
+    document.getElementById("month-modal-backdrop").addEventListener("click", closeMonthModal);
+    document.getElementById("month-picker-search-input").addEventListener("input", (e) => {
+      state.monthPickerSearch = e.target.value;
+      renderMonthPicker();
+    });
+    document.getElementById("custom-delivery-form").addEventListener("submit", (e) => {
+      e.preventDefault();
+      if (!state.activePickerMonth) return;
+      const name = document.getElementById("custom-item-name").value.trim();
+      if (!name) return;
+      const municipality = document.getElementById("custom-item-muni").value.trim();
+      const donation_jpy = Number(document.getElementById("custom-item-donation").value) || 0;
+      const retail_jpy = Number(document.getElementById("custom-item-retail").value) || 0;
+      state.customItems.push({
+        id: `custom-${Date.now()}`,
+        month: state.activePickerMonth,
+        name,
+        municipality,
+        donation_jpy,
+        retail_jpy
+      });
+      e.target.reset();
+      recomputeCustomizedFlag();
+      renderAll();
+      closeMonthModal();
+      showToast(`${name} をカレンダーに追加しました`);
+    });
+
     document.getElementById("btn-export-header").addEventListener("click", copyShoppingList);
     document.getElementById("btn-copy-export").addEventListener("click", copyShoppingList);
     document.getElementById("btn-preview-export").addEventListener("click", openExportModal);
@@ -898,6 +1305,8 @@
       if (e.key === "Escape") {
         closeDrawer();
         closeExportModal();
+        closeMonthModal();
+        closeShareModal();
       }
     });
   }
@@ -926,11 +1335,21 @@
       state.existingOrders = (data.existing_orders || []).map(normalizeExistingOrder);
       state.catalog = (data.catalog || []).map(normalizeCatalogItem);
       state.catalogById = new Map(state.catalog.map((i) => [i.id, i]));
+      state.catalogIndexById = new Map(state.catalog.map((i, idx) => [i.id, idx]));
       state.plans = (data.plans || []).map(normalizePlan);
 
       if (state.plans.length > 0) {
         state.activePlanId = state.plans[0].id;
         state.selectedIds = new Set(state.plans[0].item_ids);
+      }
+
+      const urlCode = new URLSearchParams(window.location.search).get("code");
+      if (urlCode) {
+        try {
+          decodeAndApplyShareCode(urlCode);
+        } catch {
+          // Ignore malformed code in URL
+        }
       }
 
       banner.classList.add("is-hidden");

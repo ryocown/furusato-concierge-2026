@@ -49,6 +49,9 @@
         <a href="#plans" class="nav-link">ご提案プラン</a>
         <a href="#timeline" class="nav-link">お届け暦</a>
         <a href="#vault" class="nav-link">特選カタログ</a>
+        <button type="button" class="btn-outline-sm" id="btn-share-header" title="Copy or Load Compact Share Code">
+          <span>共有コード</span>
+        </button>
         <button type="button" class="btn-gold-sm" id="btn-export-header">
           <span>リストをコピー</span>
         </button>
@@ -388,6 +391,86 @@
       <!-- Rendered by JS -->
     </div>
   </aside>
+
+  <!-- Month Quick-Pick Modal (Editable Calendar) -->
+  <div class="modal-backdrop" id="month-modal-backdrop" aria-hidden="true"></div>
+  <div class="modal" id="month-modal" role="dialog" aria-modal="true" aria-labelledby="month-modal-title" aria-hidden="true">
+    <div class="modal-header">
+      <div>
+        <span class="drawer-eyebrow" id="month-modal-eyebrow">ADD DELIVERY</span>
+        <h3 class="drawer-title" id="month-modal-title">お届けを追加</h3>
+      </div>
+      <button type="button" class="icon-close" id="btn-close-month-modal" aria-label="Close modal">✕</button>
+    </div>
+    <div class="modal-tabs" role="tablist">
+      <button type="button" class="modal-tab is-active" id="tab-month-catalog" data-month-tab="catalog" role="tab" aria-selected="true">特選カタログから選ぶ</button>
+      <button type="button" class="modal-tab" id="tab-month-custom" data-month-tab="custom" role="tab" aria-selected="false">カスタム項目を追加</button>
+    </div>
+    <div class="modal-body" id="month-modal-body-catalog">
+      <div class="month-picker-search">
+        <input type="search" id="month-picker-search-input" class="luxury-input" placeholder="品名・自治体・カテゴリで検索…" />
+      </div>
+      <div class="month-picker-list" id="month-picker-list">
+        <!-- Rendered by JS -->
+      </div>
+    </div>
+    <div class="modal-body is-hidden" id="month-modal-body-custom">
+      <form id="custom-delivery-form" class="custom-form">
+        <div class="form-field">
+          <label for="custom-item-name">返礼品名 / メモ <span class="req">*</span></label>
+          <input type="text" id="custom-item-name" class="luxury-input" placeholder="例: 静岡クラウンメロン 1玉 / 季節のフルーツ枠" required />
+        </div>
+        <div class="form-field">
+          <label for="custom-item-muni">自治体・備考（任意）</label>
+          <input type="text" id="custom-item-muni" class="luxury-input" placeholder="例: 静岡県袋井市" />
+        </div>
+        <div class="form-row-2">
+          <div class="form-field">
+            <label for="custom-item-donation">寄付額（円・任意）</label>
+            <input type="number" id="custom-item-donation" class="luxury-input" min="0" step="500" placeholder="0" />
+          </div>
+          <div class="form-field">
+            <label for="custom-item-retail">実勢価格目安（円・任意）</label>
+            <input type="number" id="custom-item-retail" class="luxury-input" min="0" step="500" placeholder="0" />
+          </div>
+        </div>
+        <div class="form-actions">
+          <button type="submit" class="btn-gold">この月に追加する</button>
+        </div>
+      </form>
+    </div>
+  </div>
+
+  <!-- Compact Share Code Modal -->
+  <div class="modal-backdrop" id="share-modal-backdrop" aria-hidden="true"></div>
+  <div class="modal modal-sm" id="share-modal" role="dialog" aria-modal="true" aria-labelledby="share-modal-title" aria-hidden="true">
+    <div class="modal-header">
+      <div>
+        <span class="drawer-eyebrow">COMPACT SHARE CODE</span>
+        <h3 class="drawer-title" id="share-modal-title">プラン共有コード</h3>
+      </div>
+      <button type="button" class="icon-close" id="btn-close-share-modal" aria-label="Close modal">✕</button>
+    </div>
+    <div class="modal-body">
+      <p class="share-desc">
+        現在の選択プラン・お届け月アレンジを短いコードに圧縮しました。チャットやメモに貼り付けて共有・後日復元できます。
+      </p>
+      <div class="share-code-box">
+        <code id="share-code-display">FC26:A:</code>
+      </div>
+      <div class="share-actions-row">
+        <button type="button" class="btn-gold" id="btn-copy-share-code">コードをコピー</button>
+        <button type="button" class="btn-outline" id="btn-copy-share-url">共有URLをコピー</button>
+      </div>
+      <hr class="share-divider" />
+      <label class="share-load-label" for="share-code-input">共有コードを読み込む（Load Code）</label>
+      <div class="share-load-row">
+        <input type="text" id="share-code-input" class="luxury-input" placeholder="FC26:C:0,3,7@2701,12..." />
+        <button type="button" class="btn-outline" id="btn-load-share-code">復元する</button>
+      </div>
+      <p class="share-error is-hidden" id="share-load-error"></p>
+    </div>
+  </div>
 
   <!-- Export Preview Modal -->
   <div class="modal-backdrop" id="export-modal-backdrop" aria-hidden="true"></div>
