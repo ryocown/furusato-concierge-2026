@@ -1,0 +1,2796 @@
+{
+  "generated_at": "2026-12-07",
+  "budget": {
+    "total_cap_jpy": 1000000,
+    "spent_jpy": 108500,
+    "remaining_jpy": 891500,
+    "yahoo_voucher_cost_jpy": 100000,
+    "yahoo_voucher_credit_jpy": 106200,
+    "yahoo_bonus_jpy": 6200,
+    "furunavi_instant_bonus_pct": 5,
+    "furunavi_deferred_bonus_jpy": 14000,
+    "move_month": "2027-06"
+  },
+  "existing_orders": [
+    {
+      "id": 1,
+      "name": "ふるさと納税 勝山市 羽二重くるみ(20個入り)",
+      "item": "ふるさと納税 勝山市 羽二重くるみ(20個入り)",
+      "municipality": "福井県勝山市",
+      "fn_platform": "Yahoo!ふるさと納税",
+      "fn_price_jpy": 9500,
+      "retail_price_jpy": 2800,
+      "retail_platform": "金花堂はや川 公式オンラインショップ",
+      "retail_rebate_pct": 29.47,
+      "delivery_start_date": "2026-12-13",
+      "delivery_end_date": null,
+      "delivery_months": [
+        "2026-12"
+      ],
+      "delivery_note": "Regular delivery; short shelf life (4 days from shipping date); time slot can be specified (no delivery to Hokkaido, Okinawa, or remote islands)",
+      "move_alert": false,
+      "move_note": null
+    },
+    {
+      "id": 2,
+      "name": "ふるさと納税 宮崎市 フルーツソムリエが選んだ 宮崎完熟マンゴー2玉【宮崎市】(R9年4月上旬以降順次発送)",
+      "item": "ふるさと納税 宮崎市 フルーツソムリエが選んだ 宮崎完熟マンゴー2玉【宮崎市】(R9年4月上旬以降順次発送)",
+      "municipality": "宮崎県宮崎市",
+      "fn_platform": "Yahoo!ふるさと納税",
+      "fn_price_jpy": 16000,
+      "retail_price_jpy": 4500,
+      "retail_platform": "産直・通販 (2L×2玉目安下限)",
+      "retail_rebate_pct": 28.13,
+      "delivery_start_date": "2027-04-01",
+      "delivery_end_date": "2027-07-31",
+      "delivery_months": [
+        "2027-04",
+        "2027-05",
+        "2027-06",
+        "2027-07"
+      ],
+      "delivery_note": "Chilled delivery; short shelf life (5 days from shipping date, arrives already ripe); time slot can be specified",
+      "move_alert": true,
+      "move_note": "Mid-Year Relocation Window (2027-06) overlap — update shipping address with municipality before dispatch."
+    },
+    {
+      "id": 3,
+      "name": "ふるさと納税 上山市 さくらんぼ 紅秀峰 1.2kg ご家庭用 フルーツ 果物 山形 0047-2703",
+      "item": "ふるさと納税 上山市 さくらんぼ 紅秀峰 1.2kg ご家庭用 フルーツ 果物 山形 0047-2703",
+      "municipality": "山形県上山市",
+      "fn_platform": "Yahoo!ふるさと納税",
+      "fn_price_jpy": 17000,
+      "retail_price_jpy": 7000,
+      "retail_platform": "産直・果樹園直販 (目安下限)",
+      "retail_rebate_pct": 41.18,
+      "delivery_start_date": "2027-06",
+      "delivery_end_date": "2027-06",
+      "delivery_months": [
+        "2027-06"
+      ],
+      "delivery_note": "Chilled delivery; very short shelf life (4 days including shipping date); cannot specify delivery month/date/day/time or use drop-off/delivery boxes",
+      "move_alert": true,
+      "move_note": "Mid-Year Relocation Window (2027-06) overlap — update shipping address with municipality before dispatch."
+    },
+    {
+      "id": 4,
+      "name": "ふるさと納税 愛南町 【紅まどんなと同品種】夢まどんな3kg  訳あり みかん 愛南町 みかん職人武田屋",
+      "item": "ふるさと納税 愛南町 【紅まどんなと同品種】夢まどんな3kg  訳あり みかん 愛南町 みかん職人武田屋",
+      "municipality": "愛媛県愛南町",
+      "fn_platform": "Yahoo!ふるさと納税",
+      "fn_price_jpy": 12000,
+      "retail_price_jpy": 3000,
+      "retail_platform": "楽天市場 (訳あり3kg目安下限)",
+      "retail_rebate_pct": 25.0,
+      "delivery_start_date": "2026-12-07",
+      "delivery_end_date": null,
+      "delivery_months": [
+        "2026-12"
+      ],
+      "delivery_note": "Regular delivery; 7 days room temperature shelf life; no delivery date specification (time slot only)",
+      "move_alert": false,
+      "move_note": null
+    },
+    {
+      "id": 5,
+      "name": "ふるさと納税 石垣市 【訳あり】石垣島産 パイナップル 詰め合わせ 約4kg (3〜10個)《2027年5月から順次発送》",
+      "item": "ふるさと納税 石垣市 【訳あり】石垣島産 パイナップル 詰め合わせ 約4kg (3〜10個)《2027年5月から順次発送》",
+      "municipality": "沖縄県石垣市",
+      "fn_platform": "Yahoo!ふるさと納税",
+      "fn_price_jpy": 12000,
+      "retail_price_jpy": null,
+      "retail_platform": null,
+      "retail_rebate_pct": null,
+      "delivery_start_date": "2027-05",
+      "delivery_end_date": null,
+      "delivery_months": [
+        "2027-05"
+      ],
+      "delivery_note": "Chilled delivery; 5–7 days refrigerated shelf life; delivery date/day cannot be specified (time slot only)",
+      "move_alert": false,
+      "move_note": null
+    },
+    {
+      "id": 6,
+      "name": "ふるさと納税 大野城市 【2027年発送先行受付】フルーツ専門店が選んだ「あまおう苺」春250g×6パック(大野城市)",
+      "item": "ふるさと納税 大野城市 【2027年発送先行受付】フルーツ専門店が選んだ「あまおう苺」春250g×6パック(大野城市)",
+      "municipality": "福岡県大野城市",
+      "fn_platform": "Yahoo!ふるさと納税",
+      "fn_price_jpy": 15000,
+      "retail_price_jpy": 10000,
+      "retail_platform": "食べチョク・産直通販 (目安下限)",
+      "retail_rebate_pct": 66.67,
+      "delivery_start_date": "2027-02-01",
+      "delivery_end_date": "2027-04-15",
+      "delivery_months": [
+        "2027-02",
+        "2027-03",
+        "2027-04"
+      ],
+      "delivery_note": "Chilled delivery; short shelf life (5 days from shipping date); time slot can be specified",
+      "move_alert": false,
+      "move_note": null
+    },
+    {
+      "id": 7,
+      "name": "ふるさと納税 名古屋市 栗りん 栗千本 黄金 モンブラン 大福 1箱 9個入り Serge源s",
+      "item": "ふるさと納税 名古屋市 栗りん 栗千本 黄金 モンブラン 大福 1箱 9個入り Serge源s",
+      "municipality": "愛知県名古屋市",
+      "fn_platform": "Yahoo!ふるさと納税",
+      "fn_price_jpy": 9000,
+      "retail_price_jpy": 3980,
+      "retail_platform": "Serge源s公式オンラインショップ",
+      "retail_rebate_pct": 44.22,
+      "delivery_start_date": "2026-12-07",
+      "delivery_end_date": "2026-12-21",
+      "delivery_months": [
+        "2026-12"
+      ],
+      "delivery_note": "Frozen delivery (-18°C); 20 days frozen shelf life (consume within 2 days after thawing); time slot can be specified",
+      "move_alert": false,
+      "move_note": null
+    },
+    {
+      "id": 8,
+      "name": "ふるさと納税 富良野市 【2027年発送先行受付】富良野メロン赤肉　厳選　2玉(大玉) 　富良野市人気のおいしいフルーツ",
+      "item": "ふるさと納税 富良野市 【2027年発送先行受付】富良野メロン赤肉　厳選　2玉(大玉) 　富良野市人気のおいしいフルーツ",
+      "municipality": "北海道富良野市",
+      "fn_platform": "Yahoo!ふるさと納税",
+      "fn_price_jpy": 18000,
+      "retail_price_jpy": 6700,
+      "retail_platform": "楽天市場 / Amazon / Yahoo! (目安下限)",
+      "retail_rebate_pct": 37.22,
+      "delivery_start_date": "2027-06-25",
+      "delivery_end_date": "2027-10-15",
+      "delivery_months": [
+        "2027-06",
+        "2027-07",
+        "2027-08",
+        "2027-09",
+        "2027-10"
+      ],
+      "delivery_note": "Regular delivery; requires ~6–10 days room-temperature ripening after harvest/arrival (10-day shelf life from shipping, extendable 10–15 days if refrigerated once ripe); time slot can be specified",
+      "move_alert": true,
+      "move_note": "Mid-Year Relocation Window (2027-06) overlap — update shipping address with municipality before dispatch."
+    }
+  ],
+  "catalog": [
+    {
+      "id": "disc-koshu-goose-duvet-queen",
+      "source_type": "discovery",
+      "name": "甲州羽毛合い掛けふとん ポーランドプレミアムマザーグース95% 超長綿 クイーン (お任せカバー付)",
+      "municipality": "山梨県富士吉田市",
+      "platform": "Furunavi",
+      "category": "極上寝具 / Luxury Sleep",
+      "fn_price_jpy": 230000,
+      "donation_jpy": 230000,
+      "retail_price_jpy": 168300,
+      "retail_price_range": "",
+      "rebate_pct": 73.2,
+      "retail_source": "楽天市場 寝具専門店 (甲州羽毛ふとん ポーランド産ホワイトマザーグース95% クイーン合掛け 440dp 実売 ¥168,300)",
+      "delivery_months": [
+        "2027-01"
+      ],
+      "delivery_flexible": true,
+      "delivery_window": "Flexible (2–3 wks) — Recommended: 2027-01",
+      "move_alert": false,
+      "short_shelf_life": false,
+      "shelf_life_warning": "Durable bedding (made-to-order, ships in 2-3 weeks; 3-season mid-weight 1.1kg down ideal for modern insulated apartments)",
+      "concierge_note": "Five-star ryokan sleep every single night: 440dp Polish White Mother Goose 95% down wrapped in 100-count super-long cotton for a queen bed, at an absurd 73% real street rebate.",
+      "furunavi_url": "https://furunavi.jp/product_detail.aspx?pid=651062",
+      "url": "https://furunavi.jp/product_detail.aspx?pid=651062",
+      "image_url": "https://cf.furunavi.jp/Api/ProductImages/v1?ProductId=651062&DisplayOrder=1"
+    },
+    {
+      "id": "disc-airweave-topper-queen",
+      "source_type": "discovery",
+      "name": "エアウィーヴ マットレストッパー 1.0 クイーン",
+      "municipality": "愛知県大府市",
+      "platform": "Furunavi",
+      "category": "極上寝具 / Luxury Sleep",
+      "fn_price_jpy": 329000,
+      "donation_jpy": 329000,
+      "retail_price_jpy": 112200,
+      "retail_price_range": "",
+      "rebate_pct": 34.1,
+      "retail_source": "エアウィーヴ公式オンラインストア / 楽天市場公式店 (税込 ¥112,200 定価販売)",
+      "delivery_months": [
+        "2027-07"
+      ],
+      "delivery_flexible": true,
+      "delivery_window": "Flexible (ships from Obu) — Recommended: 2027-07 (post-move)",
+      "move_alert": false,
+      "short_shelf_life": false,
+      "shelf_life_warning": "Durable bedding (washable Airfiber core & removable cover; ships from Obu factory)",
+      "concierge_note": "The exact queen-size Airweave upgrade you would never casually drop ¥112k cash on—zero-discount retail brand, and Obu-shi undercuts Koda-cho by ¥31,000 in donation cost.",
+      "furunavi_url": "https://furunavi.jp/product_detail.aspx?pid=2090515",
+      "url": "https://furunavi.jp/product_detail.aspx?pid=2090515",
+      "image_url": "https://cf.furunavi.jp/Api/ProductImages/v1?ProductId=2090515&DisplayOrder=1"
+    },
+    {
+      "id": "disc-izumiotsu-cashmere-blanket",
+      "source_type": "discovery",
+      "name": "泉大津産 カシミヤ毛布 シングル (140×200cm) [3935]",
+      "municipality": "大阪府泉大津市",
+      "platform": "Furunavi",
+      "category": "極上寝具 / Luxury Sleep",
+      "fn_price_jpy": 83000,
+      "donation_jpy": 83000,
+      "retail_price_jpy": 35000,
+      "retail_price_range": "",
+      "rebate_pct": 42.2,
+      "retail_source": "楽天市場 寝具専門店 (泉大津産 毛羽部分カシミヤ100%シングル毛布 市場実売 ¥30,000-¥77,000 保守的実売 ¥35,000)",
+      "delivery_months": [
+        "2027-01"
+      ],
+      "delivery_flexible": true,
+      "delivery_window": "Flexible (within 14 days) — Recommended: 2027-01",
+      "move_alert": false,
+      "short_shelf_life": false,
+      "shelf_life_warning": "Durable textile (ships within 14 days; heirloom-grade winter couch throw or bed blanket)",
+      "concierge_note": "Woven in Japan's blanket capital Izumiotsu, a feather-light 100% cashmere-pile blanket feels outrageously decadent for winter sofa nights or layering over a duvet.",
+      "furunavi_url": "https://furunavi.jp/product_detail.aspx?pid=498631",
+      "url": "https://furunavi.jp/product_detail.aspx?pid=498631",
+      "image_url": "https://cf.furunavi.jp/Api/ProductImages/v1?ProductId=498631&DisplayOrder=1"
+    },
+    {
+      "id": "disc-balmuda-plate-pro",
+      "source_type": "discovery",
+      "name": "バルミューダ BALMUDA The Plate Pro ブラック (K10A-BK/JP)",
+      "municipality": "東京都武蔵野市",
+      "platform": "Furunavi",
+      "category": "家電・工芸 / Craft & Tech",
+      "fn_price_jpy": 137000,
+      "donation_jpy": 137000,
+      "retail_price_jpy": 41400,
+      "retail_price_range": "",
+      "rebate_pct": 30.2,
+      "retail_source": "価格.com / Amazon JP 実売 ¥41,400 (正規取扱店定価 ¥44,550)",
+      "delivery_months": [
+        "2027-02"
+      ],
+      "delivery_flexible": true,
+      "delivery_window": "Flexible (2–3 wks) — Recommended: 2027-02",
+      "move_alert": false,
+      "short_shelf_life": false,
+      "shelf_life_warning": "Durable kitchen appliance (ships in 2-3 weeks; 6.6mm 3-layer clad stainless steel plate)",
+      "concierge_note": "Nobody rationally pays ¥44,550 for a hotplate, which makes this 6.6mm clad-steel precision teppanyaki grill the ultimate furusato splurge—turns date-night steaks and okonomiyaki into a live counter show.",
+      "furunavi_url": "https://furunavi.jp/product_detail.aspx?pid=1697486",
+      "url": "https://furunavi.jp/product_detail.aspx?pid=1697486",
+      "image_url": "https://cf.furunavi.jp/Api/ProductImages/v1?ProductId=1697486&DisplayOrder=1"
+    },
+    {
+      "id": "disc-sengoku-aladdin-stove",
+      "source_type": "discovery",
+      "name": "センゴクアラジン ポータブルガスストーブ ホワイト (SAG-BF02FW)",
+      "municipality": "兵庫県加西市",
+      "platform": "Furunavi",
+      "category": "家電・工芸 / Craft & Tech",
+      "fn_price_jpy": 103000,
+      "donation_jpy": 103000,
+      "retail_price_jpy": 34000,
+      "retail_price_range": "",
+      "rebate_pct": 33.0,
+      "retail_source": "価格.com / 楽天市場 実売 ¥33,000-¥35,000 (現行同等モデル実売中央値 ¥34,000)",
+      "delivery_months": [
+        "2027-11"
+      ],
+      "delivery_flexible": true,
+      "delivery_window": "Flexible (~1 mo) — Recommended: 2027-11 (winter prep)",
+      "move_alert": false,
+      "short_shelf_life": false,
+      "shelf_life_warning": "Durable appliance (ships in ~1 month; runs on standard CB cassette gas canisters, includes storage bag)",
+      "concierge_note": "Iconic retro Blue Flame design shrunk into a cordless cassette-gas heater: cozy living-room centerpiece, balcony/glamping companion, and power-outage backup all in one.",
+      "furunavi_url": "https://furunavi.jp/product_detail.aspx?pid=264409",
+      "url": "https://furunavi.jp/product_detail.aspx?pid=264409",
+      "image_url": "https://cf.furunavi.jp/Api/ProductImages/v1?ProductId=264409&DisplayOrder=1"
+    },
+    {
+      "id": "disc-nanbu-tekki-oishun-tetsubin",
+      "source_type": "discovery",
+      "name": "南部鉄器 鉄瓶 姥口アラレ 1.2L 【及春鋳造所 作】 (IH対応)",
+      "municipality": "岩手県奥州市",
+      "platform": "Furunavi",
+      "category": "家電・工芸 / Craft & Tech",
+      "fn_price_jpy": 48000,
+      "donation_jpy": 48000,
+      "retail_price_jpy": 18700,
+      "retail_price_range": "",
+      "rebate_pct": 39.0,
+      "retail_source": "楽天市場 南部宝星堂取扱店 実売 ¥18,700-¥20,020 (専門店定価 ¥23,100)",
+      "delivery_months": [
+        "2027-08"
+      ],
+      "delivery_flexible": false,
+      "delivery_window": "2027-08",
+      "move_alert": false,
+      "short_shelf_life": false,
+      "shelf_life_warning": "Lifetime heirloom craft (made-to-order, ships within 8 months of order; unlined traditional kamayaki cast iron, IH & gas compatible)",
+      "concierge_note": "Oshu's #1 artisan cast-iron kettle for 7 straight years: unlined iron naturally softens water for tea and morning hot water, and the 8-month artisan waitlist makes its arrival feel like a bespoke commission.",
+      "furunavi_url": "https://furunavi.jp/product_detail.aspx?pid=176944",
+      "url": "https://furunavi.jp/product_detail.aspx?pid=176944",
+      "image_url": "https://cf.furunavi.jp/Api/ProductImages/v1?ProductId=176944&DisplayOrder=1"
+    },
+    {
+      "id": "disc-maeda-lean-chateaubriand-1kg",
+      "source_type": "discovery",
+      "name": "大田原 前田牧場直送 赤身牛 ヒレブロック シャトーブリアン 1kg",
+      "municipality": "栃木県大田原市",
+      "platform": "Furunavi",
+      "category": "美食・精肉 / Gourmet Meat",
+      "fn_price_jpy": 67000,
+      "donation_jpy": 67000,
+      "retail_price_jpy": 28800,
+      "retail_price_range": "",
+      "rebate_pct": 43.0,
+      "retail_source": "前田牧場 赤身牛フィレステーキ 300g (150g×2) 一般通販参考価格 ¥8,640 (¥2,880/100g換算で1kg ¥28,800)",
+      "delivery_months": [
+        "2027-02"
+      ],
+      "delivery_flexible": true,
+      "delivery_window": "Flexible (~1 mo, frozen 60–90d) — Recommended: 2027-02",
+      "move_alert": false,
+      "short_shelf_life": false,
+      "shelf_life_warning": "Frozen (-18°C), 60-90 days from shipment (ships in ~1 month; whole block or 500g×2 split)",
+      "concierge_note": "A full 1kg whole tenderloin/chateaubriand block of Maeda Farm's zero-grease domestic red-meat beef (non-wagyu lean Holstein)—slice your own 4cm restaurant steaks with zero heavy marbling.",
+      "furunavi_url": "https://furunavi.jp/product_detail.aspx?pid=1157030",
+      "url": "https://furunavi.jp/product_detail.aspx?pid=1157030",
+      "image_url": "https://cf.furunavi.jp/Api/ProductImages/v1?ProductId=1157030&DisplayOrder=1"
+    },
+    {
+      "id": "disc-hamon-minakami-mini-leg",
+      "source_type": "discovery",
+      "name": "長期熟成生ハム「はもんみなかみ」ミニ原木 1〜1.2kg (育風堂精肉店)",
+      "municipality": "群馬県みなかみ町",
+      "platform": "Furunavi",
+      "category": "美食・精肉 / Gourmet Meat",
+      "fn_price_jpy": 45000,
+      "donation_jpy": 45000,
+      "retail_price_jpy": 15444,
+      "retail_price_range": "",
+      "rebate_pct": 34.3,
+      "retail_source": "育風堂公式オンラインショップ 量り売り ¥1,404/100g × 平均1.1kg (500g単体公式 ¥7,776)",
+      "delivery_months": [
+        "2027-02"
+      ],
+      "delivery_flexible": true,
+      "delivery_window": "Flexible (~1 mo, chilled block) — Recommended: 2027-02",
+      "move_alert": false,
+      "short_shelf_life": false,
+      "shelf_life_warning": "Chilled whole cured block (ships in ~1 month; fits home fridge and keeps several weeks wrapped tightly after slicing)",
+      "concierge_note": "A 12-month mountain-aged Japanese jamon mini-leg you carve fresh off the block at home—all the drama and nutty umami of a Spanish jamon leg without needing a 7kg dining-room stand.",
+      "furunavi_url": "https://furunavi.jp/product_detail.aspx?pid=2129695",
+      "url": "https://furunavi.jp/product_detail.aspx?pid=2129695",
+      "image_url": "https://cf.furunavi.jp/Api/ProductImages/v1?ProductId=2129695&DisplayOrder=1"
+    },
+    {
+      "id": "disc-yokoze-amarin-awayuki-strawberry",
+      "source_type": "discovery",
+      "name": "紅白いちご「あまりん（赤）」と「淡雪（白）」各250g 計500g (おきうね農園)",
+      "municipality": "埼玉県横瀬町",
+      "platform": "Furunavi",
+      "category": "旬の果実 / Seasonal Fruit",
+      "fn_price_jpy": 15000,
+      "donation_jpy": 15000,
+      "retail_price_jpy": 7500,
+      "retail_price_range": "",
+      "rebate_pct": 50.0,
+      "retail_source": "楽天市場 フルーツ専門店 (あまりん＆淡雪 紅白2パック計500g 相場 ¥7,500-¥11,000 保守的下限)",
+      "delivery_months": [
+        "2027-01",
+        "2027-02"
+      ],
+      "delivery_flexible": false,
+      "delivery_window": "2027-01 〜 2027-02",
+      "move_alert": false,
+      "short_shelf_life": true,
+      "shelf_life_warning": "Fresh chilled, 3 days from shipment (farm-direct from late Jan onward; couple-sized 500g box)",
+      "concierge_note": "Saitama's trophy-winning candy-sweet Amarin paired with pale-pink Awayuki white strawberries—an outrageous ¥7,500+ luxury fruit box for two that hits 50% street rebate.",
+      "furunavi_url": "https://furunavi.jp/product_detail.aspx?pid=693754",
+      "url": "https://furunavi.jp/product_detail.aspx?pid=693754",
+      "image_url": "https://cf.furunavi.jp/Api/ProductImages/v1?ProductId=693754&DisplayOrder=1"
+    },
+    {
+      "id": "disc-yuasa-setoka-giftbox",
+      "source_type": "discovery",
+      "name": "【2027年先行予約】和歌山県湯浅町産 せとか 11〜15玉 化粧箱入り秀品",
+      "municipality": "和歌山県湯浅町",
+      "platform": "Furunavi",
+      "category": "旬の果実 / Seasonal Fruit",
+      "fn_price_jpy": 15000,
+      "donation_jpy": 15000,
+      "retail_price_jpy": 5500,
+      "retail_price_range": "",
+      "rebate_pct": 36.7,
+      "retail_source": "楽天市場 / 産地直送 (和歌山産せとか 秀品化粧箱 約2.5-3kg 相場 ¥4,500-¥8,500 保守的実売 ¥5,500)",
+      "delivery_months": [
+        "2027-02",
+        "2027-03"
+      ],
+      "delivery_flexible": false,
+      "delivery_window": "2027-02 〜 2027-03",
+      "move_alert": false,
+      "short_shelf_life": true,
+      "shelf_life_warning": "Room temp/cool storage, ~10 days from shipment (peak Feb-Mar harvest)",
+      "concierge_note": "Known as the 'Otoro of Citrus' for its paper-thin skin and melting, ultra-fragrant juice—hand-selected gift-box Setoka timed right for the dead of winter in Feb 2027.",
+      "furunavi_url": "https://furunavi.jp/product_detail.aspx?pid=1262980",
+      "url": "https://furunavi.jp/product_detail.aspx?pid=1262980",
+      "image_url": "https://cf.furunavi.jp/Api/ProductImages/v1?ProductId=1262980&DisplayOrder=1"
+    },
+    {
+      "id": "disc-ibara-shimizu-hakuto-peach",
+      "source_type": "discovery",
+      "name": "岡山県産「清水白桃」約1.3kg（5〜6玉）化粧箱【2027年7月下旬〜8月上旬発送】",
+      "municipality": "岡山県井原市",
+      "platform": "Furunavi",
+      "category": "旬の果実 / Seasonal Fruit",
+      "fn_price_jpy": 27500,
+      "donation_jpy": 27500,
+      "retail_price_jpy": 8800,
+      "retail_price_range": "",
+      "rebate_pct": 32.0,
+      "retail_source": "楽天市場 / JAタウン (岡山産清水白桃 化粧箱5-6玉 約1.3-1.5kg 相場 ¥6,800-¥13,000 中央下限 ¥8,800)",
+      "delivery_months": [
+        "2027-07",
+        "2027-08"
+      ],
+      "delivery_flexible": false,
+      "delivery_window": "2027-07 〜 2027-08",
+      "move_alert": false,
+      "short_shelf_life": true,
+      "shelf_life_warning": "Fresh chilled, 5 days from shipment (ultra-short 2-week harvest window in late Jul to early Aug 2027)",
+      "concierge_note": "The 'Queen of Peaches': porcelain-white, impossibly aromatic Okayama Shimizu Hakuto that department stores sell for ¥1,500+ per peach, locked in for August 2027.",
+      "furunavi_url": "https://furunavi.jp/product_detail.aspx?pid=1159352",
+      "url": "https://furunavi.jp/product_detail.aspx?pid=1159352",
+      "image_url": "https://cf.furunavi.jp/Api/ProductImages/v1?ProductId=1159352&DisplayOrder=1"
+    },
+    {
+      "id": "disc-ibara-hareoh-shine-muscat",
+      "source_type": "discovery",
+      "name": "岡山県産 シャインマスカット「晴王」1房【2027年9月中旬〜10月下旬発送】",
+      "municipality": "岡山県井原市",
+      "platform": "Furunavi",
+      "category": "旬の果実 / Seasonal Fruit",
+      "fn_price_jpy": 14500,
+      "donation_jpy": 14500,
+      "retail_price_jpy": 5000,
+      "retail_price_range": "",
+      "rebate_pct": 34.5,
+      "retail_source": "JAタウン JA全農おかやま公式 (晴王 1房化粧箱 約¥5,000)",
+      "delivery_months": [
+        "2027-09",
+        "2027-10"
+      ],
+      "delivery_flexible": false,
+      "delivery_window": "2027-09 〜 2027-10",
+      "move_alert": false,
+      "short_shelf_life": true,
+      "shelf_life_warning": "Fresh chilled, ~5 days from shipment (single high-grade cluster, zero waste for a couple)",
+      "concierge_note": "Only Okayama's top-tier, high-Brix Shine Muscat earns the 'Hareoh' crown—one pristine gift cluster sized cleanly for two, filling the Sep-Oct 2027 slot.",
+      "furunavi_url": "https://furunavi.jp/product_detail.aspx?pid=548675",
+      "url": "https://furunavi.jp/product_detail.aspx?pid=548675",
+      "image_url": "https://cf.furunavi.jp/Api/ProductImages/v1?ProductId=548675&DisplayOrder=1"
+    },
+    {
+      "id": "disc-saijo-madonna-3kg-giftbox",
+      "source_type": "discovery",
+      "name": "愛媛県西条市産 まどんな（紅まどんな同品種）約3kg 秀品・化粧箱",
+      "municipality": "愛媛県西条市",
+      "platform": "Furunavi",
+      "category": "旬の果実 / Seasonal Fruit",
+      "fn_price_jpy": 21500,
+      "donation_jpy": 21500,
+      "retail_price_jpy": 7500,
+      "retail_price_range": "",
+      "rebate_pct": 34.9,
+      "retail_source": "JAタウン / 楽天市場 (愛媛産紅まどんな 秀品化粧箱3kg 相場 ¥6,000-¥8,500 実売 ¥7,500)",
+      "delivery_months": [
+        "2026-12",
+        "2027-01"
+      ],
+      "delivery_flexible": false,
+      "delivery_window": "2026-12 〜 2027-01",
+      "move_alert": false,
+      "short_shelf_life": true,
+      "shelf_life_warning": "Fresh cool storage, best within 7 days of shipment (late Nov to early Jan seasonal harvest)",
+      "concierge_note": "Spoonable, jelly-textured Ehime Madonna citrus in a 3kg presentation box—tastes like a high-end patisserie gelee straight off the tree.",
+      "furunavi_url": "https://furunavi.jp/product_detail.aspx?pid=620189",
+      "url": "https://furunavi.jp/product_detail.aspx?pid=620189",
+      "image_url": "https://cf.furunavi.jp/Api/ProductImages/v1?ProductId=620189&DisplayOrder=1"
+    },
+    {
+      "id": "disc-fukuroi-crown-melon-shiro",
+      "source_type": "discovery",
+      "name": "静岡県袋井市産 クラウンメロン 白上級 1玉入",
+      "municipality": "静岡県袋井市",
+      "platform": "Furunavi",
+      "category": "旬の果実 / Seasonal Fruit",
+      "fn_price_jpy": 12000,
+      "donation_jpy": 12000,
+      "retail_price_jpy": 5800,
+      "retail_price_range": "",
+      "rebate_pct": 48.3,
+      "retail_source": "メロンショップマエシマ / 楽天市場 (静岡クラウンメロン 白等級1玉 ¥5,800-¥6,800 保守的下限)",
+      "delivery_months": [
+        "2027-11"
+      ],
+      "delivery_flexible": true,
+      "delivery_window": "Flexible year-round — Recommended: 2027-11",
+      "move_alert": false,
+      "short_shelf_life": true,
+      "shelf_life_warning": "Ripen at room temp 2-5 days until bottom yields slightly, then chill 2-3 hours before eating",
+      "concierge_note": "One vine, one fruit: Shizuoka's iconic greenhouse Crown Melon at a 48% real street rebate—an effortless ¥12k luxury treat you can drop into any quiet month.",
+      "furunavi_url": "https://furunavi.jp/product_detail.aspx?pid=136716",
+      "url": "https://furunavi.jp/product_detail.aspx?pid=136716",
+      "image_url": "https://cf.furunavi.jp/Api/ProductImages/v1?ProductId=136716&DisplayOrder=1"
+    },
+    {
+      "id": "disc-kyoto-nihon-mitsubachi-honey",
+      "source_type": "discovery",
+      "name": "京都府産 希少 日本ミツバチ 非加熱・無添加 生はちみつ 220g (喜八)",
+      "municipality": "京都府",
+      "platform": "Furunavi",
+      "category": "スイーツ・逸品 / Sweets & Pantry",
+      "fn_price_jpy": 15000,
+      "donation_jpy": 15000,
+      "retail_price_jpy": 4900,
+      "retail_price_range": "",
+      "rebate_pct": 32.7,
+      "retail_source": "楽天市場 (国産ニホンミツバチ非加熱生はちみつ 220g 化粧箱 ¥4,374-¥4,924)",
+      "delivery_months": [
+        "2027-03"
+      ],
+      "delivery_flexible": true,
+      "delivery_window": "Flexible (2-yr shelf life) — Recommended: 2027-03",
+      "move_alert": false,
+      "short_shelf_life": false,
+      "shelf_life_warning": "2 years at room temperature (zero fridge space needed)",
+      "concierge_note": "Wild-foraged native Japanese honeybee ('hundred-flower') raw honey accounts for <1% of Japan's honey—deeply floral, slightly tangy, and shelf-stable for 2 years.",
+      "furunavi_url": "https://furunavi.jp/product_detail.aspx?pid=1351550",
+      "url": "https://furunavi.jp/product_detail.aspx?pid=1351550",
+      "image_url": "https://cf.furunavi.jp/Api/ProductImages/v1?ProductId=1351550&DisplayOrder=1"
+    },
+    {
+      "id": "fav-koshu-honkake-queen",
+      "source_type": "favorite",
+      "name": "甲州羽毛本掛けふとん (クイーン) ポーランド産マザーグース95% 440dp",
+      "municipality": "山梨県富士吉田市",
+      "platform": "Furunavi",
+      "category": "極上寝具 / Luxury Sleep",
+      "fn_price_jpy": 580000,
+      "donation_jpy": 580000,
+      "retail_price_jpy": 225000,
+      "retail_price_range": "¥200,000〜¥250,000",
+      "rebate_pct": 38.8,
+      "retail_source": "甲州羽毛ふとん 専門店実売相場 (クイーン本掛け ポーランド産マザーグース95% 440dp ¥200k–¥250k)",
+      "delivery_months": [
+        "2027-01"
+      ],
+      "delivery_flexible": true,
+      "delivery_window": "Flexible (made-to-order) — Recommended: 2027-01",
+      "move_alert": false,
+      "short_shelf_life": false,
+      "shelf_life_warning": "Heirloom winter down duvet (10+ year lifespan; queen size, ultra-lofty 440dp).",
+      "concierge_note": "The ultimate winter sleep sanctuary: full-weight Polish Mother Goose 95% (440dp) queen duvet crafted in Fujiyoshida—an heirloom splurge you would never buy out of pocket.",
+      "furunavi_url": "https://furunavi.jp/Product/Search?keyword=%E7%94%B2%E5%B7%9E%E7%BE%BD%E6%AF%9B%E6%9C%AC%E6%8E%9B%E3%81%91+%E3%82%AF%E3%82%A4%E3%83%BC%E3%83%B3+%E3%83%9E%E3%82%B6%E3%83%BC%E3%82%B0%E3%83%BC%E3%82%B995",
+      "url": "https://furunavi.jp/Product/Search?keyword=%E7%94%B2%E5%B7%9E%E7%BE%BD%E6%AF%9B%E6%9C%AC%E6%8E%9B%E3%81%91+%E3%82%AF%E3%82%A4%E3%83%BC%E3%83%B3+%E3%83%9E%E3%82%B6%E3%83%BC%E3%82%B0%E3%83%BC%E3%82%B995",
+      "image_url": ""
+    },
+    {
+      "id": "fav-koshu-hadakake-queen",
+      "source_type": "favorite",
+      "name": "甲州羽毛肌掛けふとん (クイーン) ポーランド産マザーグース95%",
+      "municipality": "山梨県富士吉田市",
+      "platform": "Furunavi",
+      "category": "極上寝具 / Luxury Sleep",
+      "fn_price_jpy": 240000,
+      "donation_jpy": 240000,
+      "retail_price_jpy": 82500,
+      "retail_price_range": "¥75,000〜¥90,000",
+      "rebate_pct": 34.4,
+      "retail_source": "甲州羽毛ふとん 専門店実売相場 (クイーン肌掛け マザーグース95% ¥75k–¥90k)",
+      "delivery_months": [
+        "2027-04"
+      ],
+      "delivery_flexible": true,
+      "delivery_window": "Flexible (made-to-order) — Recommended: 2027-04 (spring/summer)",
+      "move_alert": false,
+      "short_shelf_life": false,
+      "shelf_life_warning": "Durable lightweight summer down quilt (queen size).",
+      "concierge_note": "Weightless cloud-like summer down quilt in Polish Mother Goose 95%—turns air-conditioned summer nights into a five-star hotel bed.",
+      "furunavi_url": "https://furunavi.jp/Product/Search?keyword=%E7%94%B2%E5%B7%9E%E7%BE%BD%E6%AF%9B%E8%82%8C%E6%8E%9B%E3%81%91+%E3%82%AF%E3%82%A4%E3%83%BC%E3%83%B3+%E3%83%9E%E3%82%B6%E3%83%BC%E3%82%B0%E3%83%BC%E3%82%B995",
+      "url": "https://furunavi.jp/Product/Search?keyword=%E7%94%B2%E5%B7%9E%E7%BE%BD%E6%AF%9B%E8%82%8C%E6%8E%9B%E3%81%91+%E3%82%AF%E3%82%A4%E3%83%BC%E3%83%B3+%E3%83%9E%E3%82%B6%E3%83%BC%E3%82%B0%E3%83%BC%E3%82%B995",
+      "image_url": ""
+    },
+    {
+      "id": "fav-airweave-smart01-queen",
+      "source_type": "favorite",
+      "name": "エアウィーヴ スマート01 (クイーン)",
+      "municipality": "愛知県幸田町",
+      "platform": "Furunavi",
+      "category": "極上寝具 / Luxury Sleep",
+      "fn_price_jpy": 190000,
+      "donation_jpy": 190000,
+      "retail_price_jpy": 62000,
+      "retail_price_range": "¥58,000〜¥66,000",
+      "rebate_pct": 32.6,
+      "retail_source": "エアウィーヴ公式ストア実売 (スマート01 クイーン/ダブル帯 ¥58k–¥66k)",
+      "delivery_months": [
+        "2027-07"
+      ],
+      "delivery_flexible": true,
+      "delivery_window": "Flexible — Recommended: 2027-07 (post-move bedroom upgrade)",
+      "move_alert": false,
+      "short_shelf_life": false,
+      "shelf_life_warning": "Durable washable Airfiber mattress pad; rolls compactly.",
+      "concierge_note": "Accessible entry into Airweave's signature high-resilience Airfiber sleep surface for a queen bed—zero-discount retail brand, ideal to unroll right after the June 2027 move.",
+      "furunavi_url": "https://furunavi.jp/Product/Search?keyword=%E3%82%A8%E3%82%A2%E3%82%A6%E3%82%A3%E3%83%BC%E3%83%B4+%E3%82%B9%E3%83%9E%E3%83%BC%E3%83%8801+%E3%82%AF%E3%82%A4%E3%83%BC%E3%83%B3",
+      "url": "https://furunavi.jp/Product/Search?keyword=%E3%82%A8%E3%82%A2%E3%82%A6%E3%82%A3%E3%83%BC%E3%83%B4+%E3%82%B9%E3%83%9E%E3%83%BC%E3%83%8801+%E3%82%AF%E3%82%A4%E3%83%BC%E3%83%B3",
+      "image_url": ""
+    },
+    {
+      "id": "fav-crown-melon-yama-2",
+      "source_type": "favorite",
+      "name": "静岡クラウンメロン 山等級 2玉",
+      "municipality": "静岡県袋井市",
+      "platform": "Furunavi",
+      "category": "旬の果実 / Seasonal Fruit",
+      "fn_price_jpy": 46000,
+      "donation_jpy": 46000,
+      "retail_price_jpy": 17500,
+      "retail_price_range": "¥15,000〜¥20,000",
+      "rebate_pct": 38.0,
+      "retail_source": "千疋屋・専門店実売相場 (静岡クラウンメロン 山等級 2玉化粧箱 ¥15k–¥20k)",
+      "delivery_months": [
+        "2027-11"
+      ],
+      "delivery_flexible": true,
+      "delivery_window": "Flexible year-round — Recommended: 2027-11",
+      "move_alert": false,
+      "short_shelf_life": true,
+      "shelf_life_warning": "Ripen 2–5 days at room temp until aromatic; eat within 2 days of peak ripeness.",
+      "concierge_note": "Yama-grade (top ~5% of all Crown Melons): department-store gift-tier perfume and honeyed flesh, timed to crown the otherwise empty November calendar.",
+      "furunavi_url": "https://furunavi.jp/Product/Search?keyword=%E3%82%AF%E3%83%A9%E3%82%A6%E3%83%B3%E3%83%A1%E3%83%AD%E3%83%B3+%E5%B1%B1%E7%AD%89%E7%B4%9A+2%E7%8E%89+%E8%A2%8B%E4%BA%95%E5%B8%82",
+      "url": "https://furunavi.jp/Product/Search?keyword=%E3%82%AF%E3%83%A9%E3%82%A6%E3%83%B3%E3%83%A1%E3%83%AD%E3%83%B3+%E5%B1%B1%E7%AD%89%E7%B4%9A+2%E7%8E%89+%E8%A2%8B%E4%BA%95%E5%B8%82",
+      "image_url": ""
+    },
+    {
+      "id": "fav-crown-melon-shiro-2",
+      "source_type": "favorite",
+      "name": "静岡クラウンメロン 白等級 2玉",
+      "municipality": "静岡県袋井市",
+      "platform": "Furunavi",
+      "category": "旬の果実 / Seasonal Fruit",
+      "fn_price_jpy": 33000,
+      "donation_jpy": 33000,
+      "retail_price_jpy": 12000,
+      "retail_price_range": "¥10,000〜¥14,000",
+      "rebate_pct": 36.4,
+      "retail_source": "専門店実売相場 (静岡クラウンメロン 白等級 2玉 ¥10k–¥14k)",
+      "delivery_months": [
+        "2027-09"
+      ],
+      "delivery_flexible": true,
+      "delivery_window": "Flexible year-round — Recommended: 2027-09",
+      "move_alert": false,
+      "short_shelf_life": true,
+      "shelf_life_warning": "Ripen 2–5 days at room temp; eat within 2 days once ripe.",
+      "concierge_note": "Standard-setting Shiro-grade greenhouse Crown Melons (pair of 2) with 36.4% street rebate—ideal for an early-autumn weekend splurge.",
+      "furunavi_url": "https://furunavi.jp/Product/Search?keyword=%E3%82%AF%E3%83%A9%E3%82%A6%E3%83%B3%E3%83%A1%E3%83%AD%E3%83%B3+%E7%99%BD%E7%AD%89%E7%B4%9A+2%E7%8E%89+%E8%A2%8B%E4%BA%95%E5%B8%82",
+      "url": "https://furunavi.jp/Product/Search?keyword=%E3%82%AF%E3%83%A9%E3%82%A6%E3%83%B3%E3%83%A1%E3%83%AD%E3%83%B3+%E7%99%BD%E7%AD%89%E7%B4%9A+2%E7%8E%89+%E8%A2%8B%E4%BA%95%E5%B8%82",
+      "image_url": ""
+    },
+    {
+      "id": "fav-aika28-5kg",
+      "source_type": "favorite",
+      "name": "愛果28号 訳あり 5kg (紅まどんな同品種)",
+      "municipality": "愛媛県松山市",
+      "platform": "Furunavi",
+      "category": "旬の果実 / Seasonal Fruit",
+      "fn_price_jpy": 14000,
+      "donation_jpy": 14000,
+      "retail_price_jpy": 7250,
+      "retail_price_range": "¥6,500〜¥8,000",
+      "rebate_pct": 51.8,
+      "retail_source": "産直・楽天市場実売相場 (愛果28号 5kg ¥6,500–¥8,000)",
+      "delivery_months": [
+        "2027-01"
+      ],
+      "delivery_flexible": false,
+      "delivery_window": "2026-12 〜 2027-01",
+      "move_alert": false,
+      "short_shelf_life": true,
+      "shelf_life_warning": "Fresh citrus; keep cool and enjoy within 7–10 days.",
+      "concierge_note": "51.8% street rebate on 5kg of jelly-like Ehime Aika 28—pure winter citrus abundance for two.",
+      "furunavi_url": "https://furunavi.jp/Product/Search?keyword=%E6%84%9B%E6%9E%9C28%E5%8F%B7+%E8%A8%B3%E3%81%82%E3%82%8A+5kg+%E6%9D%BE%E5%B1%B1%E5%B8%82",
+      "url": "https://furunavi.jp/Product/Search?keyword=%E6%84%9B%E6%9E%9C28%E5%8F%B7+%E8%A8%B3%E3%81%82%E3%82%8A+5kg+%E6%9D%BE%E5%B1%B1%E5%B8%82",
+      "image_url": ""
+    },
+    {
+      "id": "fav-shimizu-hakuto-hoshino",
+      "source_type": "favorite",
+      "name": "岡山 清水白桃 三つ星 星乃桃園 1.5kg",
+      "municipality": "岡山県津山市",
+      "platform": "Furunavi",
+      "category": "旬の果実 / Seasonal Fruit",
+      "fn_price_jpy": 20000,
+      "donation_jpy": 20000,
+      "retail_price_jpy": 8000,
+      "retail_price_range": "¥7,000〜¥9,000",
+      "rebate_pct": 40.0,
+      "retail_source": "産直・果樹園直販相場 (清水白桃 三つ星 1.5kg ¥7,000–¥9,000)",
+      "delivery_months": [
+        "2027-07",
+        "2027-08"
+      ],
+      "delivery_flexible": false,
+      "delivery_window": "2027-07 〜 2027-08",
+      "move_alert": false,
+      "short_shelf_life": true,
+      "shelf_life_warning": "Chilled fresh peaches; delicate 4–5 day window from shipment.",
+      "concierge_note": "Three-star orchard-direct Shimizu Hakuto at a sharp 40% rebate—porcelain skin, floral aroma, and dripping summer nectar in Aug 2027.",
+      "furunavi_url": "https://furunavi.jp/Product/Search?keyword=%E6%B8%85%E6%B0%B4%E7%99%BD%E6%A1%83+%E6%98%9F%E4%B9%83%E6%A1%83%E5%9C%92+%E6%B4%A5%E5%B1%B1%E5%B8%82",
+      "url": "https://furunavi.jp/Product/Search?keyword=%E6%B8%85%E6%B0%B4%E7%99%BD%E6%A1%83+%E6%98%9F%E4%B9%83%E6%A1%83%E5%9C%92+%E6%B4%A5%E5%B1%B1%E5%B8%82",
+      "image_url": ""
+    },
+    {
+      "id": "fav-taiyo-no-tamago-3l-2",
+      "source_type": "favorite",
+      "name": "太陽のタマゴ 3L×2玉 (宮崎完熟マンゴー最高峰)",
+      "municipality": "宮崎県西都市",
+      "platform": "Furunavi",
+      "category": "旬の果実 / Seasonal Fruit",
+      "fn_price_jpy": 32000,
+      "donation_jpy": 32000,
+      "retail_price_jpy": 11900,
+      "retail_price_range": "¥9,800〜¥14,000",
+      "rebate_pct": 37.2,
+      "retail_source": "百貨店・産直相場 (JA宮崎 太陽のタマゴ 3L×2玉 ¥9,800–¥14,000)",
+      "delivery_months": [
+        "2027-04",
+        "2027-05",
+        "2027-06"
+      ],
+      "delivery_flexible": false,
+      "delivery_window": "2027-04 〜 2027-06 (Move-month alert if June)",
+      "move_alert": true,
+      "short_shelf_life": true,
+      "shelf_life_warning": "Arrives tree-ripened & chilled (5 days); notify Saito-shi if moving in June 2027.",
+      "concierge_note": "Certified Taiyo no Tamago (Brix 15+, 3L giants): the trophy-grade Miyazaki mango that retails for ¥6,000+ per fruit at Takashimaya.",
+      "furunavi_url": "https://furunavi.jp/Product/Search?keyword=%E5%A4%AA%E9%99%BD%E3%81%AE%E3%82%BF%E3%83%9E%E3%82%B4+3L+2%E7%8E%89+%E8%A5%BF%E9%83%BD%E5%B8%82",
+      "url": "https://furunavi.jp/Product/Search?keyword=%E5%A4%AA%E9%99%BD%E3%81%AE%E3%82%BF%E3%83%9E%E3%82%B4+3L+2%E7%8E%89+%E8%A5%BF%E9%83%BD%E5%B8%82",
+      "image_url": ""
+    },
+    {
+      "id": "fav-lamb-rack-1kg",
+      "source_type": "favorite",
+      "name": "下味付きラムラック 1kg (骨付き子羊肉ブロック)",
+      "municipality": "北海道室蘭市",
+      "platform": "Furunavi",
+      "category": "美食・精肉 / Gourmet Meat",
+      "fn_price_jpy": 28000,
+      "donation_jpy": 28000,
+      "retail_price_jpy": 10250,
+      "retail_price_range": "¥8,500〜¥12,000",
+      "rebate_pct": 36.6,
+      "retail_source": "精肉通販相場 (フレンチラムラック 1kg ¥8,500–¥12,000)",
+      "delivery_months": [
+        "2027-09"
+      ],
+      "delivery_flexible": true,
+      "delivery_window": "Flexible (frozen) — Recommended: 2027-09",
+      "move_alert": false,
+      "short_shelf_life": false,
+      "shelf_life_warning": "Frozen delivery (-18°C); keeps 60+ days in freezer.",
+      "concierge_note": "Whole bone-in French-trimmed lamb rack seasoned for high-heat roasting—zero-fuss bistronomy centerpiece for an autumn date night.",
+      "furunavi_url": "https://furunavi.jp/Product/Search?keyword=%E3%83%A9%E3%83%A0%E3%83%A9%E3%83%83%E3%82%AF+1kg+%E5%AE%A4%E8%98%AD%E5%B8%82",
+      "url": "https://furunavi.jp/Product/Search?keyword=%E3%83%A9%E3%83%A0%E3%83%A9%E3%83%83%E3%82%AF+1kg+%E5%AE%A4%E8%98%AD%E5%B8%82",
+      "image_url": ""
+    },
+    {
+      "id": "fav-hidagyu-chateaubriand",
+      "source_type": "favorite",
+      "name": "飛騨牛 シャトーブリアン 200g×2枚 (厚切り赤身ヒレ)",
+      "municipality": "岐阜県高山市",
+      "platform": "Furunavi",
+      "category": "美食・精肉 / Gourmet Meat",
+      "fn_price_jpy": 41000,
+      "donation_jpy": 41000,
+      "retail_price_jpy": 16000,
+      "retail_price_range": "¥14,000〜¥18,000",
+      "rebate_pct": 39.0,
+      "retail_source": "飛騨牛専門店実売相場 (シャトーブリアン 400g ¥14,000–¥18,000)",
+      "delivery_months": [
+        "2027-03"
+      ],
+      "delivery_flexible": true,
+      "delivery_window": "Flexible (frozen) — Recommended: 2027-03",
+      "move_alert": false,
+      "short_shelf_life": false,
+      "shelf_life_warning": "Frozen vacuum-packed thick steaks (200g × 2); 30–60 days frozen.",
+      "concierge_note": "Two thick 200g center-cut Hida-gyu Chateaubriand steaks—the leanest, most tender cut of the steer without heavy sirloin grease.",
+      "furunavi_url": "https://furunavi.jp/Product/Search?keyword=%E9%A3%9B%E9%A8%A8%E7%89%9B+%E3%82%B7%E3%83%A3%E3%83%88%E3%83%BC%E3%83%96%E3%83%AA%E3%82%A2%E3%83%B3+200g+2%E6%9E%9A",
+      "url": "https://furunavi.jp/Product/Search?keyword=%E9%A3%9B%E9%A8%A8%E7%89%9B+%E3%82%B7%E3%83%A3%E3%83%88%E3%83%BC%E3%83%96%E3%83%AA%E3%82%A2%E3%83%B3+200g+2%E6%9E%9A",
+      "image_url": ""
+    },
+    {
+      "id": "fav-hamon-minakami-party-set",
+      "source_type": "favorite",
+      "name": "はもんみなかみ 生ハム ミニ原木 パーティーセット 500g (台・ナイフ付き)",
+      "municipality": "群馬県みなかみ町",
+      "platform": "Furunavi",
+      "category": "美食・精肉 / Gourmet Meat",
+      "fn_price_jpy": 45000,
+      "donation_jpy": 45000,
+      "retail_price_jpy": 12000,
+      "retail_price_range": "¥12,000",
+      "rebate_pct": 26.7,
+      "retail_source": "育風堂精肉店 公式価格 (500gミニ原木＋専用台・ナイフセット ~¥12,000)",
+      "delivery_months": [
+        "2027-02"
+      ],
+      "delivery_flexible": true,
+      "delivery_window": "Flexible (chilled) — Recommended: 2027-02",
+      "move_alert": false,
+      "short_shelf_life": false,
+      "shelf_life_warning": "Chilled cured jamon; keeps weeks refrigerated once wrapped.",
+      "concierge_note": "Includes the dedicated wooden jamonero stand & carving knife so you can carve paper-thin ribbons of 12-month Gunma mountain-cured jamon right at the dining table.",
+      "furunavi_url": "https://furunavi.jp/Product/Search?keyword=%E3%81%AF%E3%82%82%E3%82%93%E3%81%BF%E3%81%AA%E3%81%8B%E3%81%BF+%E3%83%91%E3%83%BC%E3%83%86%E3%82%A3%E3%83%BC%E3%82%BB%E3%83%83%E3%83%88",
+      "url": "https://furunavi.jp/Product/Search?keyword=%E3%81%AF%E3%82%82%E3%82%93%E3%81%BF%E3%81%AA%E3%81%8B%E3%81%BF+%E3%83%91%E3%83%BC%E3%83%86%E3%82%A3%E3%83%BC%E3%82%BB%E3%83%83%E3%83%88",
+      "image_url": ""
+    },
+    {
+      "id": "fav-letao-double-fromage",
+      "source_type": "favorite",
+      "name": "ルタオ ドゥーブルフロマージュ 食べ比べ2個セット",
+      "municipality": "北海道千歳市",
+      "platform": "Furunavi",
+      "category": "スイーツ・逸品 / Sweets & Pantry",
+      "fn_price_jpy": 21500,
+      "donation_jpy": 21500,
+      "retail_price_jpy": 7000,
+      "retail_price_range": "¥7,000",
+      "rebate_pct": 32.6,
+      "retail_source": "ルタオ公式オンラインショップ (2個セット送料込目安 ~¥7,000)",
+      "delivery_months": [
+        "2027-11"
+      ],
+      "delivery_flexible": true,
+      "delivery_window": "Flexible (frozen) — Recommended: 2027-11",
+      "move_alert": false,
+      "short_shelf_life": false,
+      "shelf_life_warning": "Frozen delivery; thaw 5–8 hrs in fridge and enjoy within 48 hrs.",
+      "concierge_note": "Hokkaido's cult-favorite baked + no-bake mascarpone cheesecake duo—zero-stress frozen arrival to sweeten November.",
+      "furunavi_url": "https://furunavi.jp/Product/Search?keyword=%E3%83%AB%E3%82%BF%E3%82%AA+%E3%83%89%E3%82%A5%E3%83%BC%E3%83%96%E3%83%AB%E3%83%95%E3%83%AD%E3%83%9E%E3%83%BC%E3%82%B8%E3%83%A5+%E5%8D%83%E6%AD%B3%E5%B8%82",
+      "url": "https://furunavi.jp/Product/Search?keyword=%E3%83%AB%E3%82%BF%E3%82%AA+%E3%83%89%E3%82%A5%E3%83%BC%E3%83%96%E3%83%AB%E3%83%95%E3%83%AD%E3%83%9E%E3%83%BC%E3%82%B8%E3%83%A5+%E5%8D%83%E6%AD%B3%E5%B8%82",
+      "image_url": ""
+    },
+    {
+      "id": "fav-kawachi-duck-tataki-800g",
+      "source_type": "favorite",
+      "name": "河内鴨 ツムラ本店 鴨肉ロースたたき 800g",
+      "municipality": "大阪府松原市",
+      "platform": "Furunavi",
+      "category": "美食・精肉 / Gourmet Meat",
+      "fn_price_jpy": 64000,
+      "donation_jpy": 64000,
+      "retail_price_jpy": 20000,
+      "retail_price_range": "¥18,000〜¥22,000",
+      "rebate_pct": 31.2,
+      "retail_source": "ツムラ本店 専門店相場 (河内鴨ロースたたき 800g ¥18,000–¥22,000)",
+      "delivery_months": [
+        "2027-08"
+      ],
+      "delivery_flexible": true,
+      "delivery_window": "Flexible (frozen/chilled) — Recommended: 2027-08",
+      "move_alert": false,
+      "short_shelf_life": false,
+      "shelf_life_warning": "Vacuum-packed seared duck loin blocks; slice chilled with yuzu kosho or sea salt.",
+      "concierge_note": "Served at Michelin-starred kaiseki counters across Osaka & Kyoto—Tsumura Honten's prized Kawachi duck loin tataki, deeply savory and remarkably lean.",
+      "furunavi_url": "https://furunavi.jp/Product/Search?keyword=%E6%B2%B3%E5%86%85%E9%B4%A8+%E3%83%84%E3%83%A0%E3%83%A9%E6%9C%AC%E5%BA%97+%E3%81%9F%E3%81%9F%E3%81%8D+%E6%9D%BE%E5%8E%9F%E5%B8%82",
+      "url": "https://furunavi.jp/Product/Search?keyword=%E6%B2%B3%E5%86%85%E9%B4%A8+%E3%83%84%E3%83%A0%E3%83%A9%E6%9C%AC%E5%BA%97+%E3%81%9F%E3%81%9F%E3%81%8D+%E6%9D%BE%E5%8E%9F%E5%B8%82",
+      "image_url": ""
+    },
+    {
+      "id": "fav-kinokawa-persimmon-2kg",
+      "source_type": "favorite",
+      "name": "紀の川柿 2kg 秀品 (黒あま木熟柿)",
+      "municipality": "和歌山県かつらぎ町",
+      "platform": "Furunavi",
+      "category": "旬の果実 / Seasonal Fruit",
+      "fn_price_jpy": 12000,
+      "donation_jpy": 12000,
+      "retail_price_jpy": 3550,
+      "retail_price_range": "¥2,900〜¥4,200",
+      "rebate_pct": 29.6,
+      "retail_source": "産直・楽天市場実売相場 (紀の川柿 2kg秀品 ¥2,900–¥4,200)",
+      "delivery_months": [
+        "2027-10",
+        "2027-11"
+      ],
+      "delivery_flexible": false,
+      "delivery_window": "2027-10 〜 2027-11",
+      "move_alert": false,
+      "short_shelf_life": true,
+      "shelf_life_warning": "Tree-ripened fresh persimmons; enjoy within 5–7 days.",
+      "concierge_note": "Individually bagged on the branch until the flesh turns sesame-speckled obsidian—crisp, brown-sugar sweet autumn rarity filling Oct–Nov.",
+      "furunavi_url": "https://furunavi.jp/Product/Search?keyword=%E7%B4%80%E3%81%AE%E5%B7%9D%E6%9F%BF+2kg+%E3%81%8B%E3%81%A4%E3%82%89%E3%81%8E%E7%94%BA",
+      "url": "https://furunavi.jp/Product/Search?keyword=%E7%B4%80%E3%81%AE%E5%B7%9D%E6%9F%BF+2kg+%E3%81%8B%E3%81%A4%E3%82%89%E3%81%8E%E7%94%BA",
+      "image_url": ""
+    }
+  ],
+  "plans": [
+    {
+      "id": "plan-a-sanctuary",
+      "code": "PLAN A",
+      "title_jp": "極上の眠りと美食",
+      "title_en": "The Ultimate Sanctuary",
+      "rationale": "Anchors your 2026 allowance with the flagship Queen Koshu 95% Polish Mother Goose Honkake Duvet (¥580k) — a once-a-decade bedroom upgrade you would never casually buy with cash — then weaves a zero-waste gourmet calendar filling every single open month (Jan, Feb, Aug, Sep, Oct, Nov) with Amarin/Awayuki strawberries, mountain-cured jamón, 1kg lean Chateaubriand, Shimizu white peaches, Muroran lamb rack, Hareoh Shine Muscat, Kinokawa persimmons, and Yama-grade Crown Melons. Zero new June 2027 move-month perishables.",
+      "item_ids": [
+        "fav-koshu-honkake-queen",
+        "disc-yokoze-amarin-awayuki-strawberry",
+        "disc-hamon-minakami-mini-leg",
+        "disc-yuasa-setoka-giftbox",
+        "disc-maeda-lean-chateaubriand-1kg",
+        "fav-shimizu-hakuto-hoshino",
+        "fav-lamb-rack-1kg",
+        "disc-ibara-hareoh-shine-muscat",
+        "fav-kinokawa-persimmon-2kg",
+        "disc-kyoto-nihon-mitsubachi-honey",
+        "fav-crown-melon-yama-2",
+        "fav-letao-double-fromage"
+      ],
+      "item_count": 12,
+      "total_donation_jpy": 879000,
+      "grand_total_donation_jpy": 987500,
+      "remaining_under_cap_jpy": 12500,
+      "out_of_pocket_jpy": 837143,
+      "furunavi_instant_bonus_jpy": 41857,
+      "net_out_of_pocket_after_bonuses_jpy": 925443,
+      "total_retail_value_jpy": 338444,
+      "grand_total_retail_value_jpy": 376424,
+      "effective_rebate_pct": 38.5,
+      "blended_rebate_pct": 38.1,
+      "months_covered": 12,
+      "monthly_schedule": {
+        "2026-12": {
+          "month": "2026-12",
+          "is_move_month": false,
+          "move_month_alert": false,
+          "existing_orders": [
+            {
+              "id": "yahoo-1",
+              "name": "ふるさと納税 勝山市 羽二重くるみ(20個入り)",
+              "municipality": "福井県勝山市",
+              "source": "Yahoo! (Ordered)",
+              "move_alert": false
+            },
+            {
+              "id": "yahoo-4",
+              "name": "ふるさと納税 愛南町 【紅まどんなと同品種】夢まどんな3kg  訳あり みかん 愛南町 みかん職人武田屋",
+              "municipality": "愛媛県愛南町",
+              "source": "Yahoo! (Ordered)",
+              "move_alert": false
+            },
+            {
+              "id": "yahoo-7",
+              "name": "ふるさと納税 名古屋市 栗りん 栗千本 黄金 モンブラン 大福 1箱 9個入り Serge源s",
+              "municipality": "愛知県名古屋市",
+              "source": "Yahoo! (Ordered)",
+              "move_alert": false
+            }
+          ],
+          "planned_items": [],
+          "total_deliveries": 3
+        },
+        "2027-01": {
+          "month": "2027-01",
+          "is_move_month": false,
+          "move_month_alert": false,
+          "existing_orders": [],
+          "planned_items": [
+            {
+              "id": "fav-koshu-honkake-queen",
+              "name": "甲州羽毛本掛けふとん (クイーン) ポーランド産マザーグース95% 440dp",
+              "municipality": "山梨県富士吉田市",
+              "source": "Furunavi (Planned)",
+              "delivery_flexible": true,
+              "move_alert": false
+            },
+            {
+              "id": "disc-yokoze-amarin-awayuki-strawberry",
+              "name": "紅白いちご「あまりん（赤）」と「淡雪（白）」各250g 計500g (おきうね農園)",
+              "municipality": "埼玉県横瀬町",
+              "source": "Furunavi (Planned)",
+              "delivery_flexible": false,
+              "move_alert": false
+            }
+          ],
+          "total_deliveries": 2
+        },
+        "2027-02": {
+          "month": "2027-02",
+          "is_move_month": false,
+          "move_month_alert": false,
+          "existing_orders": [
+            {
+              "id": "yahoo-6",
+              "name": "ふるさと納税 大野城市 【2027年発送先行受付】フルーツ専門店が選んだ「あまおう苺」春250g×6パック(大野城市)",
+              "municipality": "福岡県大野城市",
+              "source": "Yahoo! (Ordered)",
+              "move_alert": false
+            }
+          ],
+          "planned_items": [
+            {
+              "id": "disc-yokoze-amarin-awayuki-strawberry",
+              "name": "紅白いちご「あまりん（赤）」と「淡雪（白）」各250g 計500g (おきうね農園)",
+              "municipality": "埼玉県横瀬町",
+              "source": "Furunavi (Planned)",
+              "delivery_flexible": false,
+              "move_alert": false
+            },
+            {
+              "id": "disc-hamon-minakami-mini-leg",
+              "name": "長期熟成生ハム「はもんみなかみ」ミニ原木 1〜1.2kg (育風堂精肉店)",
+              "municipality": "群馬県みなかみ町",
+              "source": "Furunavi (Planned)",
+              "delivery_flexible": true,
+              "move_alert": false
+            },
+            {
+              "id": "disc-yuasa-setoka-giftbox",
+              "name": "【2027年先行予約】和歌山県湯浅町産 せとか 11〜15玉 化粧箱入り秀品",
+              "municipality": "和歌山県湯浅町",
+              "source": "Furunavi (Planned)",
+              "delivery_flexible": false,
+              "move_alert": false
+            },
+            {
+              "id": "disc-maeda-lean-chateaubriand-1kg",
+              "name": "大田原 前田牧場直送 赤身牛 ヒレブロック シャトーブリアン 1kg",
+              "municipality": "栃木県大田原市",
+              "source": "Furunavi (Planned)",
+              "delivery_flexible": true,
+              "move_alert": false
+            }
+          ],
+          "total_deliveries": 5
+        },
+        "2027-03": {
+          "month": "2027-03",
+          "is_move_month": false,
+          "move_month_alert": false,
+          "existing_orders": [
+            {
+              "id": "yahoo-6",
+              "name": "ふるさと納税 大野城市 【2027年発送先行受付】フルーツ専門店が選んだ「あまおう苺」春250g×6パック(大野城市)",
+              "municipality": "福岡県大野城市",
+              "source": "Yahoo! (Ordered)",
+              "move_alert": false
+            }
+          ],
+          "planned_items": [
+            {
+              "id": "disc-yuasa-setoka-giftbox",
+              "name": "【2027年先行予約】和歌山県湯浅町産 せとか 11〜15玉 化粧箱入り秀品",
+              "municipality": "和歌山県湯浅町",
+              "source": "Furunavi (Planned)",
+              "delivery_flexible": false,
+              "move_alert": false
+            },
+            {
+              "id": "disc-kyoto-nihon-mitsubachi-honey",
+              "name": "京都府産 希少 日本ミツバチ 非加熱・無添加 生はちみつ 220g (喜八)",
+              "municipality": "京都府",
+              "source": "Furunavi (Planned)",
+              "delivery_flexible": true,
+              "move_alert": false
+            }
+          ],
+          "total_deliveries": 3
+        },
+        "2027-04": {
+          "month": "2027-04",
+          "is_move_month": false,
+          "move_month_alert": false,
+          "existing_orders": [
+            {
+              "id": "yahoo-2",
+              "name": "ふるさと納税 宮崎市 フルーツソムリエが選んだ 宮崎完熟マンゴー2玉【宮崎市】(R9年4月上旬以降順次発送)",
+              "municipality": "宮崎県宮崎市",
+              "source": "Yahoo! (Ordered)",
+              "move_alert": true
+            },
+            {
+              "id": "yahoo-6",
+              "name": "ふるさと納税 大野城市 【2027年発送先行受付】フルーツ専門店が選んだ「あまおう苺」春250g×6パック(大野城市)",
+              "municipality": "福岡県大野城市",
+              "source": "Yahoo! (Ordered)",
+              "move_alert": false
+            }
+          ],
+          "planned_items": [],
+          "total_deliveries": 2
+        },
+        "2027-05": {
+          "month": "2027-05",
+          "is_move_month": false,
+          "move_month_alert": false,
+          "existing_orders": [
+            {
+              "id": "yahoo-2",
+              "name": "ふるさと納税 宮崎市 フルーツソムリエが選んだ 宮崎完熟マンゴー2玉【宮崎市】(R9年4月上旬以降順次発送)",
+              "municipality": "宮崎県宮崎市",
+              "source": "Yahoo! (Ordered)",
+              "move_alert": true
+            },
+            {
+              "id": "yahoo-5",
+              "name": "ふるさと納税 石垣市 【訳あり】石垣島産 パイナップル 詰め合わせ 約4kg (3〜10個)《2027年5月から順次発送》",
+              "municipality": "沖縄県石垣市",
+              "source": "Yahoo! (Ordered)",
+              "move_alert": false
+            }
+          ],
+          "planned_items": [],
+          "total_deliveries": 2
+        },
+        "2027-06": {
+          "month": "2027-06",
+          "is_move_month": true,
+          "move_month_alert": true,
+          "existing_orders": [
+            {
+              "id": "yahoo-2",
+              "name": "ふるさと納税 宮崎市 フルーツソムリエが選んだ 宮崎完熟マンゴー2玉【宮崎市】(R9年4月上旬以降順次発送)",
+              "municipality": "宮崎県宮崎市",
+              "source": "Yahoo! (Ordered)",
+              "move_alert": true
+            },
+            {
+              "id": "yahoo-3",
+              "name": "ふるさと納税 上山市 さくらんぼ 紅秀峰 1.2kg ご家庭用 フルーツ 果物 山形 0047-2703",
+              "municipality": "山形県上山市",
+              "source": "Yahoo! (Ordered)",
+              "move_alert": true
+            },
+            {
+              "id": "yahoo-8",
+              "name": "ふるさと納税 富良野市 【2027年発送先行受付】富良野メロン赤肉　厳選　2玉(大玉) 　富良野市人気のおいしいフルーツ",
+              "municipality": "北海道富良野市",
+              "source": "Yahoo! (Ordered)",
+              "move_alert": true
+            }
+          ],
+          "planned_items": [],
+          "total_deliveries": 3
+        },
+        "2027-07": {
+          "month": "2027-07",
+          "is_move_month": false,
+          "move_month_alert": false,
+          "existing_orders": [
+            {
+              "id": "yahoo-2",
+              "name": "ふるさと納税 宮崎市 フルーツソムリエが選んだ 宮崎完熟マンゴー2玉【宮崎市】(R9年4月上旬以降順次発送)",
+              "municipality": "宮崎県宮崎市",
+              "source": "Yahoo! (Ordered)",
+              "move_alert": true
+            },
+            {
+              "id": "yahoo-8",
+              "name": "ふるさと納税 富良野市 【2027年発送先行受付】富良野メロン赤肉　厳選　2玉(大玉) 　富良野市人気のおいしいフルーツ",
+              "municipality": "北海道富良野市",
+              "source": "Yahoo! (Ordered)",
+              "move_alert": true
+            }
+          ],
+          "planned_items": [
+            {
+              "id": "fav-shimizu-hakuto-hoshino",
+              "name": "岡山 清水白桃 三つ星 星乃桃園 1.5kg",
+              "municipality": "岡山県津山市",
+              "source": "Furunavi (Planned)",
+              "delivery_flexible": false,
+              "move_alert": false
+            }
+          ],
+          "total_deliveries": 3
+        },
+        "2027-08": {
+          "month": "2027-08",
+          "is_move_month": false,
+          "move_month_alert": false,
+          "existing_orders": [
+            {
+              "id": "yahoo-8",
+              "name": "ふるさと納税 富良野市 【2027年発送先行受付】富良野メロン赤肉　厳選　2玉(大玉) 　富良野市人気のおいしいフルーツ",
+              "municipality": "北海道富良野市",
+              "source": "Yahoo! (Ordered)",
+              "move_alert": true
+            }
+          ],
+          "planned_items": [
+            {
+              "id": "fav-shimizu-hakuto-hoshino",
+              "name": "岡山 清水白桃 三つ星 星乃桃園 1.5kg",
+              "municipality": "岡山県津山市",
+              "source": "Furunavi (Planned)",
+              "delivery_flexible": false,
+              "move_alert": false
+            }
+          ],
+          "total_deliveries": 2
+        },
+        "2027-09": {
+          "month": "2027-09",
+          "is_move_month": false,
+          "move_month_alert": false,
+          "existing_orders": [
+            {
+              "id": "yahoo-8",
+              "name": "ふるさと納税 富良野市 【2027年発送先行受付】富良野メロン赤肉　厳選　2玉(大玉) 　富良野市人気のおいしいフルーツ",
+              "municipality": "北海道富良野市",
+              "source": "Yahoo! (Ordered)",
+              "move_alert": true
+            }
+          ],
+          "planned_items": [
+            {
+              "id": "fav-lamb-rack-1kg",
+              "name": "下味付きラムラック 1kg (骨付き子羊肉ブロック)",
+              "municipality": "北海道室蘭市",
+              "source": "Furunavi (Planned)",
+              "delivery_flexible": true,
+              "move_alert": false
+            },
+            {
+              "id": "disc-ibara-hareoh-shine-muscat",
+              "name": "岡山県産 シャインマスカット「晴王」1房【2027年9月中旬〜10月下旬発送】",
+              "municipality": "岡山県井原市",
+              "source": "Furunavi (Planned)",
+              "delivery_flexible": false,
+              "move_alert": false
+            }
+          ],
+          "total_deliveries": 3
+        },
+        "2027-10": {
+          "month": "2027-10",
+          "is_move_month": false,
+          "move_month_alert": false,
+          "existing_orders": [
+            {
+              "id": "yahoo-8",
+              "name": "ふるさと納税 富良野市 【2027年発送先行受付】富良野メロン赤肉　厳選　2玉(大玉) 　富良野市人気のおいしいフルーツ",
+              "municipality": "北海道富良野市",
+              "source": "Yahoo! (Ordered)",
+              "move_alert": true
+            }
+          ],
+          "planned_items": [
+            {
+              "id": "disc-ibara-hareoh-shine-muscat",
+              "name": "岡山県産 シャインマスカット「晴王」1房【2027年9月中旬〜10月下旬発送】",
+              "municipality": "岡山県井原市",
+              "source": "Furunavi (Planned)",
+              "delivery_flexible": false,
+              "move_alert": false
+            },
+            {
+              "id": "fav-kinokawa-persimmon-2kg",
+              "name": "紀の川柿 2kg 秀品 (黒あま木熟柿)",
+              "municipality": "和歌山県かつらぎ町",
+              "source": "Furunavi (Planned)",
+              "delivery_flexible": false,
+              "move_alert": false
+            }
+          ],
+          "total_deliveries": 3
+        },
+        "2027-11": {
+          "month": "2027-11",
+          "is_move_month": false,
+          "move_month_alert": false,
+          "existing_orders": [],
+          "planned_items": [
+            {
+              "id": "fav-kinokawa-persimmon-2kg",
+              "name": "紀の川柿 2kg 秀品 (黒あま木熟柿)",
+              "municipality": "和歌山県かつらぎ町",
+              "source": "Furunavi (Planned)",
+              "delivery_flexible": false,
+              "move_alert": false
+            },
+            {
+              "id": "fav-crown-melon-yama-2",
+              "name": "静岡クラウンメロン 山等級 2玉",
+              "municipality": "静岡県袋井市",
+              "source": "Furunavi (Planned)",
+              "delivery_flexible": true,
+              "move_alert": false
+            },
+            {
+              "id": "fav-letao-double-fromage",
+              "name": "ルタオ ドゥーブルフロマージュ 食べ比べ2個セット",
+              "municipality": "北海道千歳市",
+              "source": "Furunavi (Planned)",
+              "delivery_flexible": true,
+              "move_alert": false
+            }
+          ],
+          "total_deliveries": 3
+        }
+      }
+    },
+    {
+      "id": "plan-b-gastronomy",
+      "code": "PLAN B",
+      "title_jp": "四季のガストロノミー",
+      "title_en": "The Year-Round Feast",
+      "rationale": "Pure culinary theatre for two across all 12 months: thick lean Maeda Farm 1kg Chateaubriand & Hida-gyu Chateaubriand steaks, Muroran lamb rack, Michelin-grade Tsumura Kawachi duck tataki, Hamon Minakami party set with carving stand & knife (plus an autumn refill mini-leg), and every crown-jewel seasonal fruit from Amarin strawberries to Taiyo no Tamago and Yama Crown Melons — elevated by BALMUDA The Plate Pro (6.6mm clad-steel teppanyaki counter), Oishun Nanbu Tekki cast-iron tetsubin, and Sengoku Aladdin stove for private restaurant nights at home.",
+      "item_ids": [
+        "disc-saijo-madonna-3kg-giftbox",
+        "disc-maeda-lean-chateaubriand-1kg",
+        "disc-yokoze-amarin-awayuki-strawberry",
+        "fav-aika28-5kg",
+        "fav-hamon-minakami-party-set",
+        "disc-yuasa-setoka-giftbox",
+        "disc-balmuda-plate-pro",
+        "fav-hidagyu-chateaubriand",
+        "disc-kyoto-nihon-mitsubachi-honey",
+        "fav-taiyo-no-tamago-3l-2",
+        "disc-fukuroi-crown-melon-shiro",
+        "disc-ibara-shimizu-hakuto-peach",
+        "fav-kawachi-duck-tataki-800g",
+        "fav-shimizu-hakuto-hoshino",
+        "disc-nanbu-tekki-oishun-tetsubin",
+        "fav-lamb-rack-1kg",
+        "fav-crown-melon-shiro-2",
+        "disc-ibara-hareoh-shine-muscat",
+        "disc-hamon-minakami-mini-leg",
+        "fav-kinokawa-persimmon-2kg",
+        "fav-crown-melon-yama-2",
+        "fav-letao-double-fromage",
+        "disc-sengoku-aladdin-stove"
+      ],
+      "item_count": 23,
+      "total_donation_jpy": 877000,
+      "grand_total_donation_jpy": 985500,
+      "remaining_under_cap_jpy": 14500,
+      "out_of_pocket_jpy": 835239,
+      "furunavi_instant_bonus_jpy": 41761,
+      "net_out_of_pocket_after_bonuses_jpy": 923539,
+      "total_retail_value_jpy": 308794,
+      "grand_total_retail_value_jpy": 346774,
+      "effective_rebate_pct": 35.2,
+      "blended_rebate_pct": 35.2,
+      "months_covered": 12,
+      "monthly_schedule": {
+        "2026-12": {
+          "month": "2026-12",
+          "is_move_month": false,
+          "move_month_alert": false,
+          "existing_orders": [
+            {
+              "id": "yahoo-1",
+              "name": "ふるさと納税 勝山市 羽二重くるみ(20個入り)",
+              "municipality": "福井県勝山市",
+              "source": "Yahoo! (Ordered)",
+              "move_alert": false
+            },
+            {
+              "id": "yahoo-4",
+              "name": "ふるさと納税 愛南町 【紅まどんなと同品種】夢まどんな3kg  訳あり みかん 愛南町 みかん職人武田屋",
+              "municipality": "愛媛県愛南町",
+              "source": "Yahoo! (Ordered)",
+              "move_alert": false
+            },
+            {
+              "id": "yahoo-7",
+              "name": "ふるさと納税 名古屋市 栗りん 栗千本 黄金 モンブラン 大福 1箱 9個入り Serge源s",
+              "municipality": "愛知県名古屋市",
+              "source": "Yahoo! (Ordered)",
+              "move_alert": false
+            }
+          ],
+          "planned_items": [
+            {
+              "id": "disc-saijo-madonna-3kg-giftbox",
+              "name": "愛媛県西条市産 まどんな（紅まどんな同品種）約3kg 秀品・化粧箱",
+              "municipality": "愛媛県西条市",
+              "source": "Furunavi (Planned)",
+              "delivery_flexible": false,
+              "move_alert": false
+            }
+          ],
+          "total_deliveries": 4
+        },
+        "2027-01": {
+          "month": "2027-01",
+          "is_move_month": false,
+          "move_month_alert": false,
+          "existing_orders": [],
+          "planned_items": [
+            {
+              "id": "disc-saijo-madonna-3kg-giftbox",
+              "name": "愛媛県西条市産 まどんな（紅まどんな同品種）約3kg 秀品・化粧箱",
+              "municipality": "愛媛県西条市",
+              "source": "Furunavi (Planned)",
+              "delivery_flexible": false,
+              "move_alert": false
+            },
+            {
+              "id": "disc-yokoze-amarin-awayuki-strawberry",
+              "name": "紅白いちご「あまりん（赤）」と「淡雪（白）」各250g 計500g (おきうね農園)",
+              "municipality": "埼玉県横瀬町",
+              "source": "Furunavi (Planned)",
+              "delivery_flexible": false,
+              "move_alert": false
+            },
+            {
+              "id": "fav-aika28-5kg",
+              "name": "愛果28号 訳あり 5kg (紅まどんな同品種)",
+              "municipality": "愛媛県松山市",
+              "source": "Furunavi (Planned)",
+              "delivery_flexible": false,
+              "move_alert": false
+            }
+          ],
+          "total_deliveries": 3
+        },
+        "2027-02": {
+          "month": "2027-02",
+          "is_move_month": false,
+          "move_month_alert": false,
+          "existing_orders": [
+            {
+              "id": "yahoo-6",
+              "name": "ふるさと納税 大野城市 【2027年発送先行受付】フルーツ専門店が選んだ「あまおう苺」春250g×6パック(大野城市)",
+              "municipality": "福岡県大野城市",
+              "source": "Yahoo! (Ordered)",
+              "move_alert": false
+            }
+          ],
+          "planned_items": [
+            {
+              "id": "disc-maeda-lean-chateaubriand-1kg",
+              "name": "大田原 前田牧場直送 赤身牛 ヒレブロック シャトーブリアン 1kg",
+              "municipality": "栃木県大田原市",
+              "source": "Furunavi (Planned)",
+              "delivery_flexible": true,
+              "move_alert": false
+            },
+            {
+              "id": "disc-yokoze-amarin-awayuki-strawberry",
+              "name": "紅白いちご「あまりん（赤）」と「淡雪（白）」各250g 計500g (おきうね農園)",
+              "municipality": "埼玉県横瀬町",
+              "source": "Furunavi (Planned)",
+              "delivery_flexible": false,
+              "move_alert": false
+            },
+            {
+              "id": "fav-hamon-minakami-party-set",
+              "name": "はもんみなかみ 生ハム ミニ原木 パーティーセット 500g (台・ナイフ付き)",
+              "municipality": "群馬県みなかみ町",
+              "source": "Furunavi (Planned)",
+              "delivery_flexible": true,
+              "move_alert": false
+            },
+            {
+              "id": "disc-yuasa-setoka-giftbox",
+              "name": "【2027年先行予約】和歌山県湯浅町産 せとか 11〜15玉 化粧箱入り秀品",
+              "municipality": "和歌山県湯浅町",
+              "source": "Furunavi (Planned)",
+              "delivery_flexible": false,
+              "move_alert": false
+            },
+            {
+              "id": "disc-balmuda-plate-pro",
+              "name": "バルミューダ BALMUDA The Plate Pro ブラック (K10A-BK/JP)",
+              "municipality": "東京都武蔵野市",
+              "source": "Furunavi (Planned)",
+              "delivery_flexible": true,
+              "move_alert": false
+            },
+            {
+              "id": "disc-hamon-minakami-mini-leg",
+              "name": "長期熟成生ハム「はもんみなかみ」ミニ原木 1〜1.2kg (育風堂精肉店)",
+              "municipality": "群馬県みなかみ町",
+              "source": "Furunavi (Planned)",
+              "delivery_flexible": true,
+              "move_alert": false
+            }
+          ],
+          "total_deliveries": 7
+        },
+        "2027-03": {
+          "month": "2027-03",
+          "is_move_month": false,
+          "move_month_alert": false,
+          "existing_orders": [
+            {
+              "id": "yahoo-6",
+              "name": "ふるさと納税 大野城市 【2027年発送先行受付】フルーツ専門店が選んだ「あまおう苺」春250g×6パック(大野城市)",
+              "municipality": "福岡県大野城市",
+              "source": "Yahoo! (Ordered)",
+              "move_alert": false
+            }
+          ],
+          "planned_items": [
+            {
+              "id": "disc-yuasa-setoka-giftbox",
+              "name": "【2027年先行予約】和歌山県湯浅町産 せとか 11〜15玉 化粧箱入り秀品",
+              "municipality": "和歌山県湯浅町",
+              "source": "Furunavi (Planned)",
+              "delivery_flexible": false,
+              "move_alert": false
+            },
+            {
+              "id": "fav-hidagyu-chateaubriand",
+              "name": "飛騨牛 シャトーブリアン 200g×2枚 (厚切り赤身ヒレ)",
+              "municipality": "岐阜県高山市",
+              "source": "Furunavi (Planned)",
+              "delivery_flexible": true,
+              "move_alert": false
+            },
+            {
+              "id": "disc-kyoto-nihon-mitsubachi-honey",
+              "name": "京都府産 希少 日本ミツバチ 非加熱・無添加 生はちみつ 220g (喜八)",
+              "municipality": "京都府",
+              "source": "Furunavi (Planned)",
+              "delivery_flexible": true,
+              "move_alert": false
+            }
+          ],
+          "total_deliveries": 4
+        },
+        "2027-04": {
+          "month": "2027-04",
+          "is_move_month": false,
+          "move_month_alert": false,
+          "existing_orders": [
+            {
+              "id": "yahoo-2",
+              "name": "ふるさと納税 宮崎市 フルーツソムリエが選んだ 宮崎完熟マンゴー2玉【宮崎市】(R9年4月上旬以降順次発送)",
+              "municipality": "宮崎県宮崎市",
+              "source": "Yahoo! (Ordered)",
+              "move_alert": true
+            },
+            {
+              "id": "yahoo-6",
+              "name": "ふるさと納税 大野城市 【2027年発送先行受付】フルーツ専門店が選んだ「あまおう苺」春250g×6パック(大野城市)",
+              "municipality": "福岡県大野城市",
+              "source": "Yahoo! (Ordered)",
+              "move_alert": false
+            }
+          ],
+          "planned_items": [
+            {
+              "id": "fav-taiyo-no-tamago-3l-2",
+              "name": "太陽のタマゴ 3L×2玉 (宮崎完熟マンゴー最高峰)",
+              "municipality": "宮崎県西都市",
+              "source": "Furunavi (Planned)",
+              "delivery_flexible": false,
+              "move_alert": true
+            }
+          ],
+          "total_deliveries": 3
+        },
+        "2027-05": {
+          "month": "2027-05",
+          "is_move_month": false,
+          "move_month_alert": false,
+          "existing_orders": [
+            {
+              "id": "yahoo-2",
+              "name": "ふるさと納税 宮崎市 フルーツソムリエが選んだ 宮崎完熟マンゴー2玉【宮崎市】(R9年4月上旬以降順次発送)",
+              "municipality": "宮崎県宮崎市",
+              "source": "Yahoo! (Ordered)",
+              "move_alert": true
+            },
+            {
+              "id": "yahoo-5",
+              "name": "ふるさと納税 石垣市 【訳あり】石垣島産 パイナップル 詰め合わせ 約4kg (3〜10個)《2027年5月から順次発送》",
+              "municipality": "沖縄県石垣市",
+              "source": "Yahoo! (Ordered)",
+              "move_alert": false
+            }
+          ],
+          "planned_items": [
+            {
+              "id": "fav-taiyo-no-tamago-3l-2",
+              "name": "太陽のタマゴ 3L×2玉 (宮崎完熟マンゴー最高峰)",
+              "municipality": "宮崎県西都市",
+              "source": "Furunavi (Planned)",
+              "delivery_flexible": false,
+              "move_alert": true
+            }
+          ],
+          "total_deliveries": 3
+        },
+        "2027-06": {
+          "month": "2027-06",
+          "is_move_month": true,
+          "move_month_alert": true,
+          "existing_orders": [
+            {
+              "id": "yahoo-2",
+              "name": "ふるさと納税 宮崎市 フルーツソムリエが選んだ 宮崎完熟マンゴー2玉【宮崎市】(R9年4月上旬以降順次発送)",
+              "municipality": "宮崎県宮崎市",
+              "source": "Yahoo! (Ordered)",
+              "move_alert": true
+            },
+            {
+              "id": "yahoo-3",
+              "name": "ふるさと納税 上山市 さくらんぼ 紅秀峰 1.2kg ご家庭用 フルーツ 果物 山形 0047-2703",
+              "municipality": "山形県上山市",
+              "source": "Yahoo! (Ordered)",
+              "move_alert": true
+            },
+            {
+              "id": "yahoo-8",
+              "name": "ふるさと納税 富良野市 【2027年発送先行受付】富良野メロン赤肉　厳選　2玉(大玉) 　富良野市人気のおいしいフルーツ",
+              "municipality": "北海道富良野市",
+              "source": "Yahoo! (Ordered)",
+              "move_alert": true
+            }
+          ],
+          "planned_items": [
+            {
+              "id": "fav-taiyo-no-tamago-3l-2",
+              "name": "太陽のタマゴ 3L×2玉 (宮崎完熟マンゴー最高峰)",
+              "municipality": "宮崎県西都市",
+              "source": "Furunavi (Planned)",
+              "delivery_flexible": false,
+              "move_alert": true
+            }
+          ],
+          "total_deliveries": 4
+        },
+        "2027-07": {
+          "month": "2027-07",
+          "is_move_month": false,
+          "move_month_alert": false,
+          "existing_orders": [
+            {
+              "id": "yahoo-2",
+              "name": "ふるさと納税 宮崎市 フルーツソムリエが選んだ 宮崎完熟マンゴー2玉【宮崎市】(R9年4月上旬以降順次発送)",
+              "municipality": "宮崎県宮崎市",
+              "source": "Yahoo! (Ordered)",
+              "move_alert": true
+            },
+            {
+              "id": "yahoo-8",
+              "name": "ふるさと納税 富良野市 【2027年発送先行受付】富良野メロン赤肉　厳選　2玉(大玉) 　富良野市人気のおいしいフルーツ",
+              "municipality": "北海道富良野市",
+              "source": "Yahoo! (Ordered)",
+              "move_alert": true
+            }
+          ],
+          "planned_items": [
+            {
+              "id": "disc-ibara-shimizu-hakuto-peach",
+              "name": "岡山県産「清水白桃」約1.3kg（5〜6玉）化粧箱【2027年7月下旬〜8月上旬発送】",
+              "municipality": "岡山県井原市",
+              "source": "Furunavi (Planned)",
+              "delivery_flexible": false,
+              "move_alert": false
+            },
+            {
+              "id": "fav-shimizu-hakuto-hoshino",
+              "name": "岡山 清水白桃 三つ星 星乃桃園 1.5kg",
+              "municipality": "岡山県津山市",
+              "source": "Furunavi (Planned)",
+              "delivery_flexible": false,
+              "move_alert": false
+            }
+          ],
+          "total_deliveries": 4
+        },
+        "2027-08": {
+          "month": "2027-08",
+          "is_move_month": false,
+          "move_month_alert": false,
+          "existing_orders": [
+            {
+              "id": "yahoo-8",
+              "name": "ふるさと納税 富良野市 【2027年発送先行受付】富良野メロン赤肉　厳選　2玉(大玉) 　富良野市人気のおいしいフルーツ",
+              "municipality": "北海道富良野市",
+              "source": "Yahoo! (Ordered)",
+              "move_alert": true
+            }
+          ],
+          "planned_items": [
+            {
+              "id": "disc-ibara-shimizu-hakuto-peach",
+              "name": "岡山県産「清水白桃」約1.3kg（5〜6玉）化粧箱【2027年7月下旬〜8月上旬発送】",
+              "municipality": "岡山県井原市",
+              "source": "Furunavi (Planned)",
+              "delivery_flexible": false,
+              "move_alert": false
+            },
+            {
+              "id": "fav-kawachi-duck-tataki-800g",
+              "name": "河内鴨 ツムラ本店 鴨肉ロースたたき 800g",
+              "municipality": "大阪府松原市",
+              "source": "Furunavi (Planned)",
+              "delivery_flexible": true,
+              "move_alert": false
+            },
+            {
+              "id": "fav-shimizu-hakuto-hoshino",
+              "name": "岡山 清水白桃 三つ星 星乃桃園 1.5kg",
+              "municipality": "岡山県津山市",
+              "source": "Furunavi (Planned)",
+              "delivery_flexible": false,
+              "move_alert": false
+            },
+            {
+              "id": "disc-nanbu-tekki-oishun-tetsubin",
+              "name": "南部鉄器 鉄瓶 姥口アラレ 1.2L 【及春鋳造所 作】 (IH対応)",
+              "municipality": "岩手県奥州市",
+              "source": "Furunavi (Planned)",
+              "delivery_flexible": false,
+              "move_alert": false
+            }
+          ],
+          "total_deliveries": 5
+        },
+        "2027-09": {
+          "month": "2027-09",
+          "is_move_month": false,
+          "move_month_alert": false,
+          "existing_orders": [
+            {
+              "id": "yahoo-8",
+              "name": "ふるさと納税 富良野市 【2027年発送先行受付】富良野メロン赤肉　厳選　2玉(大玉) 　富良野市人気のおいしいフルーツ",
+              "municipality": "北海道富良野市",
+              "source": "Yahoo! (Ordered)",
+              "move_alert": true
+            }
+          ],
+          "planned_items": [
+            {
+              "id": "fav-lamb-rack-1kg",
+              "name": "下味付きラムラック 1kg (骨付き子羊肉ブロック)",
+              "municipality": "北海道室蘭市",
+              "source": "Furunavi (Planned)",
+              "delivery_flexible": true,
+              "move_alert": false
+            },
+            {
+              "id": "fav-crown-melon-shiro-2",
+              "name": "静岡クラウンメロン 白等級 2玉",
+              "municipality": "静岡県袋井市",
+              "source": "Furunavi (Planned)",
+              "delivery_flexible": true,
+              "move_alert": false
+            },
+            {
+              "id": "disc-ibara-hareoh-shine-muscat",
+              "name": "岡山県産 シャインマスカット「晴王」1房【2027年9月中旬〜10月下旬発送】",
+              "municipality": "岡山県井原市",
+              "source": "Furunavi (Planned)",
+              "delivery_flexible": false,
+              "move_alert": false
+            }
+          ],
+          "total_deliveries": 4
+        },
+        "2027-10": {
+          "month": "2027-10",
+          "is_move_month": false,
+          "move_month_alert": false,
+          "existing_orders": [
+            {
+              "id": "yahoo-8",
+              "name": "ふるさと納税 富良野市 【2027年発送先行受付】富良野メロン赤肉　厳選　2玉(大玉) 　富良野市人気のおいしいフルーツ",
+              "municipality": "北海道富良野市",
+              "source": "Yahoo! (Ordered)",
+              "move_alert": true
+            }
+          ],
+          "planned_items": [
+            {
+              "id": "disc-ibara-hareoh-shine-muscat",
+              "name": "岡山県産 シャインマスカット「晴王」1房【2027年9月中旬〜10月下旬発送】",
+              "municipality": "岡山県井原市",
+              "source": "Furunavi (Planned)",
+              "delivery_flexible": false,
+              "move_alert": false
+            },
+            {
+              "id": "fav-kinokawa-persimmon-2kg",
+              "name": "紀の川柿 2kg 秀品 (黒あま木熟柿)",
+              "municipality": "和歌山県かつらぎ町",
+              "source": "Furunavi (Planned)",
+              "delivery_flexible": false,
+              "move_alert": false
+            }
+          ],
+          "total_deliveries": 3
+        },
+        "2027-11": {
+          "month": "2027-11",
+          "is_move_month": false,
+          "move_month_alert": false,
+          "existing_orders": [],
+          "planned_items": [
+            {
+              "id": "disc-fukuroi-crown-melon-shiro",
+              "name": "静岡県袋井市産 クラウンメロン 白上級 1玉入",
+              "municipality": "静岡県袋井市",
+              "source": "Furunavi (Planned)",
+              "delivery_flexible": true,
+              "move_alert": false
+            },
+            {
+              "id": "fav-kinokawa-persimmon-2kg",
+              "name": "紀の川柿 2kg 秀品 (黒あま木熟柿)",
+              "municipality": "和歌山県かつらぎ町",
+              "source": "Furunavi (Planned)",
+              "delivery_flexible": false,
+              "move_alert": false
+            },
+            {
+              "id": "fav-crown-melon-yama-2",
+              "name": "静岡クラウンメロン 山等級 2玉",
+              "municipality": "静岡県袋井市",
+              "source": "Furunavi (Planned)",
+              "delivery_flexible": true,
+              "move_alert": false
+            },
+            {
+              "id": "fav-letao-double-fromage",
+              "name": "ルタオ ドゥーブルフロマージュ 食べ比べ2個セット",
+              "municipality": "北海道千歳市",
+              "source": "Furunavi (Planned)",
+              "delivery_flexible": true,
+              "move_alert": false
+            },
+            {
+              "id": "disc-sengoku-aladdin-stove",
+              "name": "センゴクアラジン ポータブルガスストーブ ホワイト (SAG-BF02FW)",
+              "municipality": "兵庫県加西市",
+              "source": "Furunavi (Planned)",
+              "delivery_flexible": true,
+              "move_alert": false
+            }
+          ],
+          "total_deliveries": 5
+        }
+      }
+    },
+    {
+      "id": "plan-c-hybrid",
+      "code": "PLAN C",
+      "title_jp": "大人の贅沢バランス",
+      "title_en": "The Curated Hybrid",
+      "rationale": "The connoisseur's balanced portfolio: pairs the absurdly high-value 73.2%-rebate Queen Koshu 95% Polish Mother Goose 3-Season Duvet (¥230k) and post-move Queen Airweave Smart 01 (¥190k) with Izumiotsu 100% cashmere blanket, BALMUDA The Plate Pro, and bespoke 8-month-waitlist Nanbu Tekki tetsubin — while still delivering lean Chateaubriand, lamb rack, and peak-season luxury fruit every single season. Extracts over ¥404,000 in verified Furunavi retail value (45.7% street rebate) with zero June 2027 move-month friction.",
+      "item_ids": [
+        "disc-koshu-goose-duvet-queen",
+        "fav-airweave-smart01-queen",
+        "disc-izumiotsu-cashmere-blanket",
+        "disc-balmuda-plate-pro",
+        "disc-nanbu-tekki-oishun-tetsubin",
+        "disc-maeda-lean-chateaubriand-1kg",
+        "fav-lamb-rack-1kg",
+        "disc-yokoze-amarin-awayuki-strawberry",
+        "disc-yuasa-setoka-giftbox",
+        "fav-shimizu-hakuto-hoshino",
+        "disc-ibara-hareoh-shine-muscat",
+        "fav-kinokawa-persimmon-2kg",
+        "disc-fukuroi-crown-melon-shiro",
+        "disc-kyoto-nihon-mitsubachi-honey"
+      ],
+      "item_count": 14,
+      "total_donation_jpy": 886500,
+      "grand_total_donation_jpy": 995000,
+      "remaining_under_cap_jpy": 5000,
+      "out_of_pocket_jpy": 844286,
+      "furunavi_instant_bonus_jpy": 42214,
+      "net_out_of_pocket_after_bonuses_jpy": 932586,
+      "total_retail_value_jpy": 404700,
+      "grand_total_retail_value_jpy": 442680,
+      "effective_rebate_pct": 45.7,
+      "blended_rebate_pct": 44.5,
+      "months_covered": 12,
+      "monthly_schedule": {
+        "2026-12": {
+          "month": "2026-12",
+          "is_move_month": false,
+          "move_month_alert": false,
+          "existing_orders": [
+            {
+              "id": "yahoo-1",
+              "name": "ふるさと納税 勝山市 羽二重くるみ(20個入り)",
+              "municipality": "福井県勝山市",
+              "source": "Yahoo! (Ordered)",
+              "move_alert": false
+            },
+            {
+              "id": "yahoo-4",
+              "name": "ふるさと納税 愛南町 【紅まどんなと同品種】夢まどんな3kg  訳あり みかん 愛南町 みかん職人武田屋",
+              "municipality": "愛媛県愛南町",
+              "source": "Yahoo! (Ordered)",
+              "move_alert": false
+            },
+            {
+              "id": "yahoo-7",
+              "name": "ふるさと納税 名古屋市 栗りん 栗千本 黄金 モンブラン 大福 1箱 9個入り Serge源s",
+              "municipality": "愛知県名古屋市",
+              "source": "Yahoo! (Ordered)",
+              "move_alert": false
+            }
+          ],
+          "planned_items": [],
+          "total_deliveries": 3
+        },
+        "2027-01": {
+          "month": "2027-01",
+          "is_move_month": false,
+          "move_month_alert": false,
+          "existing_orders": [],
+          "planned_items": [
+            {
+              "id": "disc-koshu-goose-duvet-queen",
+              "name": "甲州羽毛合い掛けふとん ポーランドプレミアムマザーグース95% 超長綿 クイーン (お任せカバー付)",
+              "municipality": "山梨県富士吉田市",
+              "source": "Furunavi (Planned)",
+              "delivery_flexible": true,
+              "move_alert": false
+            },
+            {
+              "id": "disc-izumiotsu-cashmere-blanket",
+              "name": "泉大津産 カシミヤ毛布 シングル (140×200cm) [3935]",
+              "municipality": "大阪府泉大津市",
+              "source": "Furunavi (Planned)",
+              "delivery_flexible": true,
+              "move_alert": false
+            },
+            {
+              "id": "disc-yokoze-amarin-awayuki-strawberry",
+              "name": "紅白いちご「あまりん（赤）」と「淡雪（白）」各250g 計500g (おきうね農園)",
+              "municipality": "埼玉県横瀬町",
+              "source": "Furunavi (Planned)",
+              "delivery_flexible": false,
+              "move_alert": false
+            }
+          ],
+          "total_deliveries": 3
+        },
+        "2027-02": {
+          "month": "2027-02",
+          "is_move_month": false,
+          "move_month_alert": false,
+          "existing_orders": [
+            {
+              "id": "yahoo-6",
+              "name": "ふるさと納税 大野城市 【2027年発送先行受付】フルーツ専門店が選んだ「あまおう苺」春250g×6パック(大野城市)",
+              "municipality": "福岡県大野城市",
+              "source": "Yahoo! (Ordered)",
+              "move_alert": false
+            }
+          ],
+          "planned_items": [
+            {
+              "id": "disc-balmuda-plate-pro",
+              "name": "バルミューダ BALMUDA The Plate Pro ブラック (K10A-BK/JP)",
+              "municipality": "東京都武蔵野市",
+              "source": "Furunavi (Planned)",
+              "delivery_flexible": true,
+              "move_alert": false
+            },
+            {
+              "id": "disc-maeda-lean-chateaubriand-1kg",
+              "name": "大田原 前田牧場直送 赤身牛 ヒレブロック シャトーブリアン 1kg",
+              "municipality": "栃木県大田原市",
+              "source": "Furunavi (Planned)",
+              "delivery_flexible": true,
+              "move_alert": false
+            },
+            {
+              "id": "disc-yokoze-amarin-awayuki-strawberry",
+              "name": "紅白いちご「あまりん（赤）」と「淡雪（白）」各250g 計500g (おきうね農園)",
+              "municipality": "埼玉県横瀬町",
+              "source": "Furunavi (Planned)",
+              "delivery_flexible": false,
+              "move_alert": false
+            },
+            {
+              "id": "disc-yuasa-setoka-giftbox",
+              "name": "【2027年先行予約】和歌山県湯浅町産 せとか 11〜15玉 化粧箱入り秀品",
+              "municipality": "和歌山県湯浅町",
+              "source": "Furunavi (Planned)",
+              "delivery_flexible": false,
+              "move_alert": false
+            }
+          ],
+          "total_deliveries": 5
+        },
+        "2027-03": {
+          "month": "2027-03",
+          "is_move_month": false,
+          "move_month_alert": false,
+          "existing_orders": [
+            {
+              "id": "yahoo-6",
+              "name": "ふるさと納税 大野城市 【2027年発送先行受付】フルーツ専門店が選んだ「あまおう苺」春250g×6パック(大野城市)",
+              "municipality": "福岡県大野城市",
+              "source": "Yahoo! (Ordered)",
+              "move_alert": false
+            }
+          ],
+          "planned_items": [
+            {
+              "id": "disc-yuasa-setoka-giftbox",
+              "name": "【2027年先行予約】和歌山県湯浅町産 せとか 11〜15玉 化粧箱入り秀品",
+              "municipality": "和歌山県湯浅町",
+              "source": "Furunavi (Planned)",
+              "delivery_flexible": false,
+              "move_alert": false
+            },
+            {
+              "id": "disc-kyoto-nihon-mitsubachi-honey",
+              "name": "京都府産 希少 日本ミツバチ 非加熱・無添加 生はちみつ 220g (喜八)",
+              "municipality": "京都府",
+              "source": "Furunavi (Planned)",
+              "delivery_flexible": true,
+              "move_alert": false
+            }
+          ],
+          "total_deliveries": 3
+        },
+        "2027-04": {
+          "month": "2027-04",
+          "is_move_month": false,
+          "move_month_alert": false,
+          "existing_orders": [
+            {
+              "id": "yahoo-2",
+              "name": "ふるさと納税 宮崎市 フルーツソムリエが選んだ 宮崎完熟マンゴー2玉【宮崎市】(R9年4月上旬以降順次発送)",
+              "municipality": "宮崎県宮崎市",
+              "source": "Yahoo! (Ordered)",
+              "move_alert": true
+            },
+            {
+              "id": "yahoo-6",
+              "name": "ふるさと納税 大野城市 【2027年発送先行受付】フルーツ専門店が選んだ「あまおう苺」春250g×6パック(大野城市)",
+              "municipality": "福岡県大野城市",
+              "source": "Yahoo! (Ordered)",
+              "move_alert": false
+            }
+          ],
+          "planned_items": [],
+          "total_deliveries": 2
+        },
+        "2027-05": {
+          "month": "2027-05",
+          "is_move_month": false,
+          "move_month_alert": false,
+          "existing_orders": [
+            {
+              "id": "yahoo-2",
+              "name": "ふるさと納税 宮崎市 フルーツソムリエが選んだ 宮崎完熟マンゴー2玉【宮崎市】(R9年4月上旬以降順次発送)",
+              "municipality": "宮崎県宮崎市",
+              "source": "Yahoo! (Ordered)",
+              "move_alert": true
+            },
+            {
+              "id": "yahoo-5",
+              "name": "ふるさと納税 石垣市 【訳あり】石垣島産 パイナップル 詰め合わせ 約4kg (3〜10個)《2027年5月から順次発送》",
+              "municipality": "沖縄県石垣市",
+              "source": "Yahoo! (Ordered)",
+              "move_alert": false
+            }
+          ],
+          "planned_items": [],
+          "total_deliveries": 2
+        },
+        "2027-06": {
+          "month": "2027-06",
+          "is_move_month": true,
+          "move_month_alert": true,
+          "existing_orders": [
+            {
+              "id": "yahoo-2",
+              "name": "ふるさと納税 宮崎市 フルーツソムリエが選んだ 宮崎完熟マンゴー2玉【宮崎市】(R9年4月上旬以降順次発送)",
+              "municipality": "宮崎県宮崎市",
+              "source": "Yahoo! (Ordered)",
+              "move_alert": true
+            },
+            {
+              "id": "yahoo-3",
+              "name": "ふるさと納税 上山市 さくらんぼ 紅秀峰 1.2kg ご家庭用 フルーツ 果物 山形 0047-2703",
+              "municipality": "山形県上山市",
+              "source": "Yahoo! (Ordered)",
+              "move_alert": true
+            },
+            {
+              "id": "yahoo-8",
+              "name": "ふるさと納税 富良野市 【2027年発送先行受付】富良野メロン赤肉　厳選　2玉(大玉) 　富良野市人気のおいしいフルーツ",
+              "municipality": "北海道富良野市",
+              "source": "Yahoo! (Ordered)",
+              "move_alert": true
+            }
+          ],
+          "planned_items": [],
+          "total_deliveries": 3
+        },
+        "2027-07": {
+          "month": "2027-07",
+          "is_move_month": false,
+          "move_month_alert": false,
+          "existing_orders": [
+            {
+              "id": "yahoo-2",
+              "name": "ふるさと納税 宮崎市 フルーツソムリエが選んだ 宮崎完熟マンゴー2玉【宮崎市】(R9年4月上旬以降順次発送)",
+              "municipality": "宮崎県宮崎市",
+              "source": "Yahoo! (Ordered)",
+              "move_alert": true
+            },
+            {
+              "id": "yahoo-8",
+              "name": "ふるさと納税 富良野市 【2027年発送先行受付】富良野メロン赤肉　厳選　2玉(大玉) 　富良野市人気のおいしいフルーツ",
+              "municipality": "北海道富良野市",
+              "source": "Yahoo! (Ordered)",
+              "move_alert": true
+            }
+          ],
+          "planned_items": [
+            {
+              "id": "fav-airweave-smart01-queen",
+              "name": "エアウィーヴ スマート01 (クイーン)",
+              "municipality": "愛知県幸田町",
+              "source": "Furunavi (Planned)",
+              "delivery_flexible": true,
+              "move_alert": false
+            },
+            {
+              "id": "fav-shimizu-hakuto-hoshino",
+              "name": "岡山 清水白桃 三つ星 星乃桃園 1.5kg",
+              "municipality": "岡山県津山市",
+              "source": "Furunavi (Planned)",
+              "delivery_flexible": false,
+              "move_alert": false
+            }
+          ],
+          "total_deliveries": 4
+        },
+        "2027-08": {
+          "month": "2027-08",
+          "is_move_month": false,
+          "move_month_alert": false,
+          "existing_orders": [
+            {
+              "id": "yahoo-8",
+              "name": "ふるさと納税 富良野市 【2027年発送先行受付】富良野メロン赤肉　厳選　2玉(大玉) 　富良野市人気のおいしいフルーツ",
+              "municipality": "北海道富良野市",
+              "source": "Yahoo! (Ordered)",
+              "move_alert": true
+            }
+          ],
+          "planned_items": [
+            {
+              "id": "disc-nanbu-tekki-oishun-tetsubin",
+              "name": "南部鉄器 鉄瓶 姥口アラレ 1.2L 【及春鋳造所 作】 (IH対応)",
+              "municipality": "岩手県奥州市",
+              "source": "Furunavi (Planned)",
+              "delivery_flexible": false,
+              "move_alert": false
+            },
+            {
+              "id": "fav-shimizu-hakuto-hoshino",
+              "name": "岡山 清水白桃 三つ星 星乃桃園 1.5kg",
+              "municipality": "岡山県津山市",
+              "source": "Furunavi (Planned)",
+              "delivery_flexible": false,
+              "move_alert": false
+            }
+          ],
+          "total_deliveries": 3
+        },
+        "2027-09": {
+          "month": "2027-09",
+          "is_move_month": false,
+          "move_month_alert": false,
+          "existing_orders": [
+            {
+              "id": "yahoo-8",
+              "name": "ふるさと納税 富良野市 【2027年発送先行受付】富良野メロン赤肉　厳選　2玉(大玉) 　富良野市人気のおいしいフルーツ",
+              "municipality": "北海道富良野市",
+              "source": "Yahoo! (Ordered)",
+              "move_alert": true
+            }
+          ],
+          "planned_items": [
+            {
+              "id": "fav-lamb-rack-1kg",
+              "name": "下味付きラムラック 1kg (骨付き子羊肉ブロック)",
+              "municipality": "北海道室蘭市",
+              "source": "Furunavi (Planned)",
+              "delivery_flexible": true,
+              "move_alert": false
+            },
+            {
+              "id": "disc-ibara-hareoh-shine-muscat",
+              "name": "岡山県産 シャインマスカット「晴王」1房【2027年9月中旬〜10月下旬発送】",
+              "municipality": "岡山県井原市",
+              "source": "Furunavi (Planned)",
+              "delivery_flexible": false,
+              "move_alert": false
+            }
+          ],
+          "total_deliveries": 3
+        },
+        "2027-10": {
+          "month": "2027-10",
+          "is_move_month": false,
+          "move_month_alert": false,
+          "existing_orders": [
+            {
+              "id": "yahoo-8",
+              "name": "ふるさと納税 富良野市 【2027年発送先行受付】富良野メロン赤肉　厳選　2玉(大玉) 　富良野市人気のおいしいフルーツ",
+              "municipality": "北海道富良野市",
+              "source": "Yahoo! (Ordered)",
+              "move_alert": true
+            }
+          ],
+          "planned_items": [
+            {
+              "id": "disc-ibara-hareoh-shine-muscat",
+              "name": "岡山県産 シャインマスカット「晴王」1房【2027年9月中旬〜10月下旬発送】",
+              "municipality": "岡山県井原市",
+              "source": "Furunavi (Planned)",
+              "delivery_flexible": false,
+              "move_alert": false
+            },
+            {
+              "id": "fav-kinokawa-persimmon-2kg",
+              "name": "紀の川柿 2kg 秀品 (黒あま木熟柿)",
+              "municipality": "和歌山県かつらぎ町",
+              "source": "Furunavi (Planned)",
+              "delivery_flexible": false,
+              "move_alert": false
+            }
+          ],
+          "total_deliveries": 3
+        },
+        "2027-11": {
+          "month": "2027-11",
+          "is_move_month": false,
+          "move_month_alert": false,
+          "existing_orders": [],
+          "planned_items": [
+            {
+              "id": "fav-kinokawa-persimmon-2kg",
+              "name": "紀の川柿 2kg 秀品 (黒あま木熟柿)",
+              "municipality": "和歌山県かつらぎ町",
+              "source": "Furunavi (Planned)",
+              "delivery_flexible": false,
+              "move_alert": false
+            },
+            {
+              "id": "disc-fukuroi-crown-melon-shiro",
+              "name": "静岡県袋井市産 クラウンメロン 白上級 1玉入",
+              "municipality": "静岡県袋井市",
+              "source": "Furunavi (Planned)",
+              "delivery_flexible": true,
+              "move_alert": false
+            }
+          ],
+          "total_deliveries": 2
+        }
+      }
+    },
+    {
+      "id": "plan-d-rebate-hunter",
+      "code": "PLAN D",
+      "title_jp": "掘り出し物マスター",
+      "title_en": "Max-Rebate Splurge Hunter",
+      "rationale": "Engineered purely for maximum verified street value extracted: anchored by the 73.2%-rebate Queen Koshu Polish Mother Goose Duvet, 51.8% Aika 28, 50.0% Amarin/Awayuki strawberries, 48.3% Crown Melon, 43.0% Maeda 1kg Lean Chateaubriand, 42.2% Izumiotsu Cashmere Blanket, and 39–40% Hida-gyu, Nanbu Tekki & Hoshino Peaches. Extracts ¥421,444 in verified Furunavi street value (47.4% Furunavi rebate; >50% cash-on-cash return after Furunavi 5% instant + ¥14k deferred bonuses!).",
+      "item_ids": [
+        "disc-koshu-goose-duvet-queen",
+        "fav-aika28-5kg",
+        "disc-yokoze-amarin-awayuki-strawberry",
+        "disc-fukuroi-crown-melon-shiro",
+        "disc-maeda-lean-chateaubriand-1kg",
+        "disc-izumiotsu-cashmere-blanket",
+        "fav-shimizu-hakuto-hoshino",
+        "fav-hidagyu-chateaubriand",
+        "disc-nanbu-tekki-oishun-tetsubin",
+        "fav-crown-melon-yama-2",
+        "fav-taiyo-no-tamago-3l-2",
+        "disc-yuasa-setoka-giftbox",
+        "fav-lamb-rack-1kg",
+        "fav-crown-melon-shiro-2",
+        "disc-saijo-madonna-3kg-giftbox",
+        "disc-ibara-hareoh-shine-muscat",
+        "disc-hamon-minakami-mini-leg",
+        "disc-sengoku-aladdin-stove",
+        "fav-letao-double-fromage"
+      ],
+      "item_count": 19,
+      "total_donation_jpy": 889500,
+      "grand_total_donation_jpy": 998000,
+      "remaining_under_cap_jpy": 2000,
+      "out_of_pocket_jpy": 847143,
+      "furunavi_instant_bonus_jpy": 42357,
+      "net_out_of_pocket_after_bonuses_jpy": 935443,
+      "total_retail_value_jpy": 421444,
+      "grand_total_retail_value_jpy": 459424,
+      "effective_rebate_pct": 47.4,
+      "blended_rebate_pct": 46.0,
+      "months_covered": 12,
+      "monthly_schedule": {
+        "2026-12": {
+          "month": "2026-12",
+          "is_move_month": false,
+          "move_month_alert": false,
+          "existing_orders": [
+            {
+              "id": "yahoo-1",
+              "name": "ふるさと納税 勝山市 羽二重くるみ(20個入り)",
+              "municipality": "福井県勝山市",
+              "source": "Yahoo! (Ordered)",
+              "move_alert": false
+            },
+            {
+              "id": "yahoo-4",
+              "name": "ふるさと納税 愛南町 【紅まどんなと同品種】夢まどんな3kg  訳あり みかん 愛南町 みかん職人武田屋",
+              "municipality": "愛媛県愛南町",
+              "source": "Yahoo! (Ordered)",
+              "move_alert": false
+            },
+            {
+              "id": "yahoo-7",
+              "name": "ふるさと納税 名古屋市 栗りん 栗千本 黄金 モンブラン 大福 1箱 9個入り Serge源s",
+              "municipality": "愛知県名古屋市",
+              "source": "Yahoo! (Ordered)",
+              "move_alert": false
+            }
+          ],
+          "planned_items": [
+            {
+              "id": "disc-saijo-madonna-3kg-giftbox",
+              "name": "愛媛県西条市産 まどんな（紅まどんな同品種）約3kg 秀品・化粧箱",
+              "municipality": "愛媛県西条市",
+              "source": "Furunavi (Planned)",
+              "delivery_flexible": false,
+              "move_alert": false
+            }
+          ],
+          "total_deliveries": 4
+        },
+        "2027-01": {
+          "month": "2027-01",
+          "is_move_month": false,
+          "move_month_alert": false,
+          "existing_orders": [],
+          "planned_items": [
+            {
+              "id": "disc-koshu-goose-duvet-queen",
+              "name": "甲州羽毛合い掛けふとん ポーランドプレミアムマザーグース95% 超長綿 クイーン (お任せカバー付)",
+              "municipality": "山梨県富士吉田市",
+              "source": "Furunavi (Planned)",
+              "delivery_flexible": true,
+              "move_alert": false
+            },
+            {
+              "id": "fav-aika28-5kg",
+              "name": "愛果28号 訳あり 5kg (紅まどんな同品種)",
+              "municipality": "愛媛県松山市",
+              "source": "Furunavi (Planned)",
+              "delivery_flexible": false,
+              "move_alert": false
+            },
+            {
+              "id": "disc-yokoze-amarin-awayuki-strawberry",
+              "name": "紅白いちご「あまりん（赤）」と「淡雪（白）」各250g 計500g (おきうね農園)",
+              "municipality": "埼玉県横瀬町",
+              "source": "Furunavi (Planned)",
+              "delivery_flexible": false,
+              "move_alert": false
+            },
+            {
+              "id": "disc-izumiotsu-cashmere-blanket",
+              "name": "泉大津産 カシミヤ毛布 シングル (140×200cm) [3935]",
+              "municipality": "大阪府泉大津市",
+              "source": "Furunavi (Planned)",
+              "delivery_flexible": true,
+              "move_alert": false
+            },
+            {
+              "id": "disc-saijo-madonna-3kg-giftbox",
+              "name": "愛媛県西条市産 まどんな（紅まどんな同品種）約3kg 秀品・化粧箱",
+              "municipality": "愛媛県西条市",
+              "source": "Furunavi (Planned)",
+              "delivery_flexible": false,
+              "move_alert": false
+            }
+          ],
+          "total_deliveries": 5
+        },
+        "2027-02": {
+          "month": "2027-02",
+          "is_move_month": false,
+          "move_month_alert": false,
+          "existing_orders": [
+            {
+              "id": "yahoo-6",
+              "name": "ふるさと納税 大野城市 【2027年発送先行受付】フルーツ専門店が選んだ「あまおう苺」春250g×6パック(大野城市)",
+              "municipality": "福岡県大野城市",
+              "source": "Yahoo! (Ordered)",
+              "move_alert": false
+            }
+          ],
+          "planned_items": [
+            {
+              "id": "disc-yokoze-amarin-awayuki-strawberry",
+              "name": "紅白いちご「あまりん（赤）」と「淡雪（白）」各250g 計500g (おきうね農園)",
+              "municipality": "埼玉県横瀬町",
+              "source": "Furunavi (Planned)",
+              "delivery_flexible": false,
+              "move_alert": false
+            },
+            {
+              "id": "disc-maeda-lean-chateaubriand-1kg",
+              "name": "大田原 前田牧場直送 赤身牛 ヒレブロック シャトーブリアン 1kg",
+              "municipality": "栃木県大田原市",
+              "source": "Furunavi (Planned)",
+              "delivery_flexible": true,
+              "move_alert": false
+            },
+            {
+              "id": "disc-yuasa-setoka-giftbox",
+              "name": "【2027年先行予約】和歌山県湯浅町産 せとか 11〜15玉 化粧箱入り秀品",
+              "municipality": "和歌山県湯浅町",
+              "source": "Furunavi (Planned)",
+              "delivery_flexible": false,
+              "move_alert": false
+            },
+            {
+              "id": "disc-hamon-minakami-mini-leg",
+              "name": "長期熟成生ハム「はもんみなかみ」ミニ原木 1〜1.2kg (育風堂精肉店)",
+              "municipality": "群馬県みなかみ町",
+              "source": "Furunavi (Planned)",
+              "delivery_flexible": true,
+              "move_alert": false
+            }
+          ],
+          "total_deliveries": 5
+        },
+        "2027-03": {
+          "month": "2027-03",
+          "is_move_month": false,
+          "move_month_alert": false,
+          "existing_orders": [
+            {
+              "id": "yahoo-6",
+              "name": "ふるさと納税 大野城市 【2027年発送先行受付】フルーツ専門店が選んだ「あまおう苺」春250g×6パック(大野城市)",
+              "municipality": "福岡県大野城市",
+              "source": "Yahoo! (Ordered)",
+              "move_alert": false
+            }
+          ],
+          "planned_items": [
+            {
+              "id": "fav-hidagyu-chateaubriand",
+              "name": "飛騨牛 シャトーブリアン 200g×2枚 (厚切り赤身ヒレ)",
+              "municipality": "岐阜県高山市",
+              "source": "Furunavi (Planned)",
+              "delivery_flexible": true,
+              "move_alert": false
+            },
+            {
+              "id": "disc-yuasa-setoka-giftbox",
+              "name": "【2027年先行予約】和歌山県湯浅町産 せとか 11〜15玉 化粧箱入り秀品",
+              "municipality": "和歌山県湯浅町",
+              "source": "Furunavi (Planned)",
+              "delivery_flexible": false,
+              "move_alert": false
+            }
+          ],
+          "total_deliveries": 3
+        },
+        "2027-04": {
+          "month": "2027-04",
+          "is_move_month": false,
+          "move_month_alert": false,
+          "existing_orders": [
+            {
+              "id": "yahoo-2",
+              "name": "ふるさと納税 宮崎市 フルーツソムリエが選んだ 宮崎完熟マンゴー2玉【宮崎市】(R9年4月上旬以降順次発送)",
+              "municipality": "宮崎県宮崎市",
+              "source": "Yahoo! (Ordered)",
+              "move_alert": true
+            },
+            {
+              "id": "yahoo-6",
+              "name": "ふるさと納税 大野城市 【2027年発送先行受付】フルーツ専門店が選んだ「あまおう苺」春250g×6パック(大野城市)",
+              "municipality": "福岡県大野城市",
+              "source": "Yahoo! (Ordered)",
+              "move_alert": false
+            }
+          ],
+          "planned_items": [
+            {
+              "id": "fav-taiyo-no-tamago-3l-2",
+              "name": "太陽のタマゴ 3L×2玉 (宮崎完熟マンゴー最高峰)",
+              "municipality": "宮崎県西都市",
+              "source": "Furunavi (Planned)",
+              "delivery_flexible": false,
+              "move_alert": true
+            }
+          ],
+          "total_deliveries": 3
+        },
+        "2027-05": {
+          "month": "2027-05",
+          "is_move_month": false,
+          "move_month_alert": false,
+          "existing_orders": [
+            {
+              "id": "yahoo-2",
+              "name": "ふるさと納税 宮崎市 フルーツソムリエが選んだ 宮崎完熟マンゴー2玉【宮崎市】(R9年4月上旬以降順次発送)",
+              "municipality": "宮崎県宮崎市",
+              "source": "Yahoo! (Ordered)",
+              "move_alert": true
+            },
+            {
+              "id": "yahoo-5",
+              "name": "ふるさと納税 石垣市 【訳あり】石垣島産 パイナップル 詰め合わせ 約4kg (3〜10個)《2027年5月から順次発送》",
+              "municipality": "沖縄県石垣市",
+              "source": "Yahoo! (Ordered)",
+              "move_alert": false
+            }
+          ],
+          "planned_items": [
+            {
+              "id": "fav-taiyo-no-tamago-3l-2",
+              "name": "太陽のタマゴ 3L×2玉 (宮崎完熟マンゴー最高峰)",
+              "municipality": "宮崎県西都市",
+              "source": "Furunavi (Planned)",
+              "delivery_flexible": false,
+              "move_alert": true
+            }
+          ],
+          "total_deliveries": 3
+        },
+        "2027-06": {
+          "month": "2027-06",
+          "is_move_month": true,
+          "move_month_alert": true,
+          "existing_orders": [
+            {
+              "id": "yahoo-2",
+              "name": "ふるさと納税 宮崎市 フルーツソムリエが選んだ 宮崎完熟マンゴー2玉【宮崎市】(R9年4月上旬以降順次発送)",
+              "municipality": "宮崎県宮崎市",
+              "source": "Yahoo! (Ordered)",
+              "move_alert": true
+            },
+            {
+              "id": "yahoo-3",
+              "name": "ふるさと納税 上山市 さくらんぼ 紅秀峰 1.2kg ご家庭用 フルーツ 果物 山形 0047-2703",
+              "municipality": "山形県上山市",
+              "source": "Yahoo! (Ordered)",
+              "move_alert": true
+            },
+            {
+              "id": "yahoo-8",
+              "name": "ふるさと納税 富良野市 【2027年発送先行受付】富良野メロン赤肉　厳選　2玉(大玉) 　富良野市人気のおいしいフルーツ",
+              "municipality": "北海道富良野市",
+              "source": "Yahoo! (Ordered)",
+              "move_alert": true
+            }
+          ],
+          "planned_items": [
+            {
+              "id": "fav-taiyo-no-tamago-3l-2",
+              "name": "太陽のタマゴ 3L×2玉 (宮崎完熟マンゴー最高峰)",
+              "municipality": "宮崎県西都市",
+              "source": "Furunavi (Planned)",
+              "delivery_flexible": false,
+              "move_alert": true
+            }
+          ],
+          "total_deliveries": 4
+        },
+        "2027-07": {
+          "month": "2027-07",
+          "is_move_month": false,
+          "move_month_alert": false,
+          "existing_orders": [
+            {
+              "id": "yahoo-2",
+              "name": "ふるさと納税 宮崎市 フルーツソムリエが選んだ 宮崎完熟マンゴー2玉【宮崎市】(R9年4月上旬以降順次発送)",
+              "municipality": "宮崎県宮崎市",
+              "source": "Yahoo! (Ordered)",
+              "move_alert": true
+            },
+            {
+              "id": "yahoo-8",
+              "name": "ふるさと納税 富良野市 【2027年発送先行受付】富良野メロン赤肉　厳選　2玉(大玉) 　富良野市人気のおいしいフルーツ",
+              "municipality": "北海道富良野市",
+              "source": "Yahoo! (Ordered)",
+              "move_alert": true
+            }
+          ],
+          "planned_items": [
+            {
+              "id": "fav-shimizu-hakuto-hoshino",
+              "name": "岡山 清水白桃 三つ星 星乃桃園 1.5kg",
+              "municipality": "岡山県津山市",
+              "source": "Furunavi (Planned)",
+              "delivery_flexible": false,
+              "move_alert": false
+            }
+          ],
+          "total_deliveries": 3
+        },
+        "2027-08": {
+          "month": "2027-08",
+          "is_move_month": false,
+          "move_month_alert": false,
+          "existing_orders": [
+            {
+              "id": "yahoo-8",
+              "name": "ふるさと納税 富良野市 【2027年発送先行受付】富良野メロン赤肉　厳選　2玉(大玉) 　富良野市人気のおいしいフルーツ",
+              "municipality": "北海道富良野市",
+              "source": "Yahoo! (Ordered)",
+              "move_alert": true
+            }
+          ],
+          "planned_items": [
+            {
+              "id": "fav-shimizu-hakuto-hoshino",
+              "name": "岡山 清水白桃 三つ星 星乃桃園 1.5kg",
+              "municipality": "岡山県津山市",
+              "source": "Furunavi (Planned)",
+              "delivery_flexible": false,
+              "move_alert": false
+            },
+            {
+              "id": "disc-nanbu-tekki-oishun-tetsubin",
+              "name": "南部鉄器 鉄瓶 姥口アラレ 1.2L 【及春鋳造所 作】 (IH対応)",
+              "municipality": "岩手県奥州市",
+              "source": "Furunavi (Planned)",
+              "delivery_flexible": false,
+              "move_alert": false
+            }
+          ],
+          "total_deliveries": 3
+        },
+        "2027-09": {
+          "month": "2027-09",
+          "is_move_month": false,
+          "move_month_alert": false,
+          "existing_orders": [
+            {
+              "id": "yahoo-8",
+              "name": "ふるさと納税 富良野市 【2027年発送先行受付】富良野メロン赤肉　厳選　2玉(大玉) 　富良野市人気のおいしいフルーツ",
+              "municipality": "北海道富良野市",
+              "source": "Yahoo! (Ordered)",
+              "move_alert": true
+            }
+          ],
+          "planned_items": [
+            {
+              "id": "fav-lamb-rack-1kg",
+              "name": "下味付きラムラック 1kg (骨付き子羊肉ブロック)",
+              "municipality": "北海道室蘭市",
+              "source": "Furunavi (Planned)",
+              "delivery_flexible": true,
+              "move_alert": false
+            },
+            {
+              "id": "fav-crown-melon-shiro-2",
+              "name": "静岡クラウンメロン 白等級 2玉",
+              "municipality": "静岡県袋井市",
+              "source": "Furunavi (Planned)",
+              "delivery_flexible": true,
+              "move_alert": false
+            },
+            {
+              "id": "disc-ibara-hareoh-shine-muscat",
+              "name": "岡山県産 シャインマスカット「晴王」1房【2027年9月中旬〜10月下旬発送】",
+              "municipality": "岡山県井原市",
+              "source": "Furunavi (Planned)",
+              "delivery_flexible": false,
+              "move_alert": false
+            }
+          ],
+          "total_deliveries": 4
+        },
+        "2027-10": {
+          "month": "2027-10",
+          "is_move_month": false,
+          "move_month_alert": false,
+          "existing_orders": [
+            {
+              "id": "yahoo-8",
+              "name": "ふるさと納税 富良野市 【2027年発送先行受付】富良野メロン赤肉　厳選　2玉(大玉) 　富良野市人気のおいしいフルーツ",
+              "municipality": "北海道富良野市",
+              "source": "Yahoo! (Ordered)",
+              "move_alert": true
+            }
+          ],
+          "planned_items": [
+            {
+              "id": "disc-ibara-hareoh-shine-muscat",
+              "name": "岡山県産 シャインマスカット「晴王」1房【2027年9月中旬〜10月下旬発送】",
+              "municipality": "岡山県井原市",
+              "source": "Furunavi (Planned)",
+              "delivery_flexible": false,
+              "move_alert": false
+            }
+          ],
+          "total_deliveries": 2
+        },
+        "2027-11": {
+          "month": "2027-11",
+          "is_move_month": false,
+          "move_month_alert": false,
+          "existing_orders": [],
+          "planned_items": [
+            {
+              "id": "disc-fukuroi-crown-melon-shiro",
+              "name": "静岡県袋井市産 クラウンメロン 白上級 1玉入",
+              "municipality": "静岡県袋井市",
+              "source": "Furunavi (Planned)",
+              "delivery_flexible": true,
+              "move_alert": false
+            },
+            {
+              "id": "fav-crown-melon-yama-2",
+              "name": "静岡クラウンメロン 山等級 2玉",
+              "municipality": "静岡県袋井市",
+              "source": "Furunavi (Planned)",
+              "delivery_flexible": true,
+              "move_alert": false
+            },
+            {
+              "id": "disc-sengoku-aladdin-stove",
+              "name": "センゴクアラジン ポータブルガスストーブ ホワイト (SAG-BF02FW)",
+              "municipality": "兵庫県加西市",
+              "source": "Furunavi (Planned)",
+              "delivery_flexible": true,
+              "move_alert": false
+            },
+            {
+              "id": "fav-letao-double-fromage",
+              "name": "ルタオ ドゥーブルフロマージュ 食べ比べ2個セット",
+              "municipality": "北海道千歳市",
+              "source": "Furunavi (Planned)",
+              "delivery_flexible": true,
+              "move_alert": false
+            }
+          ],
+          "total_deliveries": 4
+        }
+      }
+    }
+  ]
+}

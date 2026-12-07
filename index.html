@@ -1,0 +1,416 @@
+<!DOCTYPE html>
+<html lang="ja">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>外商コンシェルジュ — 2026 Furusato Nozei Private Portfolio</title>
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+  <link href="https://fonts.googleapis.com/css2?family=Cormorant+Garamond:ital,wght@0,400;0,500;0,600;1,400&family=Inter:wght@300;400;500;600&family=Noto+Sans+JP:wght@300;400;500;600&family=Shippori+Mincho:wght@400;500;600;700&display=swap" rel="stylesheet" />
+  <link rel="stylesheet" href="./styles.css" />
+</head>
+<body>
+  <!-- Subtle ambient grain & gold vignette -->
+  <div class="ambient-bg" aria-hidden="true"></div>
+
+  <!-- Sticky Concierge Header -->
+  <header class="concierge-bar" id="concierge-bar">
+    <div class="bar-inner">
+      <div class="brand-mark">
+        <span class="monogram" aria-hidden="true">外商</span>
+        <div class="brand-text">
+          <span class="brand-jp">ふるさと納税 外商コンシェルジュ</span>
+          <span class="brand-en">PRIVATE PORTFOLIO · 2026</span>
+        </div>
+      </div>
+
+      <div class="bar-budget" id="bar-budget" title="2026 Donation Allocation vs 1,000,000円 Cap">
+        <div class="bar-budget-meta">
+          <span class="bar-budget-label">2026 寄付総額</span>
+          <span class="bar-budget-nums">
+            <strong id="bar-total-donation">¥0</strong>
+            <span class="muted">/ ¥1,000,000</span>
+          </span>
+        </div>
+        <div class="progress-track">
+          <div class="progress-seg yahoo" id="bar-seg-yahoo" style="width: 0%"></div>
+          <div class="progress-seg furunavi" id="bar-seg-fn" style="width: 0%"></div>
+        </div>
+        <div class="bar-budget-sub">
+          <span class="legend-dot yahoo"></span>Yahoo! 済 <span id="bar-yahoo-amt">¥108,500</span>
+          <span class="sep">·</span>
+          <span class="legend-dot furunavi"></span>ふるなび <span id="bar-fn-amt">¥0</span>
+          <span class="sep">·</span>
+          <span id="bar-remaining-label">残枠 ¥891,500</span>
+        </div>
+      </div>
+
+      <nav class="bar-nav" aria-label="Primary">
+        <a href="#plans" class="nav-link">ご提案プラン</a>
+        <a href="#timeline" class="nav-link">お届け暦</a>
+        <a href="#vault" class="nav-link">特選カタログ</a>
+        <button type="button" class="btn-gold-sm" id="btn-export-header">
+          <span>リストをコピー</span>
+        </button>
+      </nav>
+    </div>
+  </header>
+
+  <!-- Loading / Error Banner -->
+  <div id="status-banner" class="status-banner" role="status" aria-live="polite">
+    <div class="spinner"></div>
+    <span>外商ご提案書を読み込んでおります…</span>
+  </div>
+
+  <main id="app-main" class="app-main is-loading">
+    <!-- Hero Masthead -->
+    <section class="hero">
+      <div class="container">
+        <div class="hero-grid">
+          <div class="hero-copy">
+            <p class="eyebrow">令和八年 ふるさと納税 外商ご提案書 · PRIVATE DESK</p>
+            <h1 class="hero-title">
+              <span class="title-jp">四季を愉しむ、</span>
+              <span class="title-jp">百万円の特選誂え。</span>
+            </h1>
+            <p class="hero-lead">
+              お二人の一年を彩る、極上の寝具と旬の美食ポートフォリオ。Yahoo!ふるさと納税の既注文分（8件・108,500円）と<strong>2027年6月のお引越し</strong>を織り込み、ふるなびマネー5%即時付与および特典を最大限に活かした4つのご提案をご用意いたしました。
+            </p>
+          </div>
+          <div class="hero-seal" aria-hidden="true">
+            <div class="vertical-caption">二〇二六年度 外商特選</div>
+          </div>
+        </div>
+
+        <!-- Executive KPI Strip -->
+        <div class="kpi-grid" id="kpi-grid">
+          <article class="kpi-card">
+            <div class="kpi-head">
+              <span class="kpi-label-jp">2026 寄付総額</span>
+              <span class="kpi-label-en">TOTAL DONATION</span>
+            </div>
+            <div class="kpi-value" id="kpi-total-donation">¥0</div>
+            <div class="kpi-foot" id="kpi-cap-status">上限 1,000,000円に対して 残枠 ¥0</div>
+          </article>
+
+          <article class="kpi-card accent-gold">
+            <div class="kpi-head">
+              <span class="kpi-label-jp">実質キャッシュ負担</span>
+              <span class="kpi-label-en">NET OUT-OF-POCKET</span>
+            </div>
+            <div class="kpi-value" id="kpi-net-cash">¥0</div>
+            <div class="kpi-foot" id="kpi-cash-breakdown">ふるなび5%即時 + 14,000円特典 + Yahoo 6,200円</div>
+          </article>
+
+          <article class="kpi-card">
+            <div class="kpi-head">
+              <span class="kpi-label-jp">検証済み実勢価格計</span>
+              <span class="kpi-label-en">VERIFIED RETAIL VALUE</span>
+            </div>
+            <div class="kpi-value" id="kpi-retail-value">¥0</div>
+            <div class="kpi-foot" id="kpi-retail-split">既注文 + ふるなび新規選択分</div>
+          </article>
+
+          <article class="kpi-card">
+            <div class="kpi-head">
+              <span class="kpi-label-jp">実質還元率</span>
+              <span class="kpi-label-en">BLENDED REBATE</span>
+            </div>
+            <div class="kpi-value" id="kpi-rebate-pct">0.0%</div>
+            <div class="kpi-foot" id="kpi-rebate-detail">実勢価格 ÷ 寄付総額（実質負担比 0.0%）</div>
+          </article>
+        </div>
+
+        <!-- Transparent Bonus Math Bar -->
+        <div class="bonus-strip" id="bonus-strip">
+          <div class="bonus-item">
+            <span class="bonus-k">ふるなび寄付額</span>
+            <span class="bonus-v" id="math-fn-donation">¥0</span>
+          </div>
+          <span class="bonus-op">÷ 1.05 →</span>
+          <div class="bonus-item">
+            <span class="bonus-k">チャージ必要額 (5%即時)</span>
+            <span class="bonus-v" id="math-fn-charge">¥0</span>
+          </div>
+          <span class="bonus-op">−</span>
+          <div class="bonus-item highlight">
+            <span class="bonus-k">ふるなび後日特典</span>
+            <span class="bonus-v" id="math-fn-deferred">¥14,000</span>
+          </div>
+          <span class="bonus-op">−</span>
+          <div class="bonus-item highlight">
+            <span class="bonus-k">Yahoo! 特典済</span>
+            <span class="bonus-v" id="math-yahoo-bonus">¥6,200</span>
+          </div>
+          <span class="bonus-op">=</span>
+          <div class="bonus-item total">
+            <span class="bonus-k">総ボーナス還元額</span>
+            <span class="bonus-v" id="math-total-bonus">¥0</span>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- Section 1: Concierge Plan Selector -->
+    <section class="section" id="plans">
+      <div class="container">
+        <div class="section-header">
+          <div>
+            <p class="section-eyebrow">CURATED PORTFOLIOS · 01</p>
+            <h2 class="section-title">外商ご提案プラン</h2>
+          </div>
+          <div class="section-actions">
+            <button type="button" class="btn-outline" id="btn-toggle-customize">
+              <span class="dot-indicator" id="customize-dot"></span>
+              <span id="customize-btn-label">プランをカスタマイズ</span>
+            </button>
+            <button type="button" class="btn-ghost is-hidden" id="btn-reset-plan">元の提案に戻す</button>
+            <button type="button" class="btn-gold" id="btn-open-drawer">+ カタログから追加・入替</button>
+          </div>
+        </div>
+
+        <!-- 4 Plan Cards -->
+        <div class="plan-selector-grid" id="plan-selector-grid" role="tablist" aria-label="Concierge Plans">
+          <!-- Rendered by JS -->
+        </div>
+
+        <!-- Active Plan Stage -->
+        <div class="plan-stage" id="plan-stage">
+          <div class="plan-stage-head">
+            <div class="plan-stage-titles">
+              <div class="plan-badges-row">
+                <span class="plan-code-badge" id="stage-plan-code">PLAN A</span>
+                <span class="custom-badge is-hidden" id="stage-custom-badge">カスタマイズ中 · CUSTOMIZED</span>
+                <span class="overcap-badge is-hidden" id="stage-overcap-badge">予算上限超過 · OVER CAP</span>
+              </div>
+              <h3 class="stage-title-jp" id="stage-title-jp">—</h3>
+              <p class="stage-title-en" id="stage-title-en">—</p>
+            </div>
+            <div class="plan-stage-summary">
+              <div class="stage-stat">
+                <span class="stage-stat-label">ふるなび新規選択</span>
+                <span class="stage-stat-val" id="stage-item-count">0件</span>
+              </div>
+              <div class="stage-stat">
+                <span class="stage-stat-label">ふるなび寄付計</span>
+                <span class="stage-stat-val" id="stage-fn-total">¥0</span>
+              </div>
+              <div class="stage-stat">
+                <span class="stage-stat-label">平均実勢還元率</span>
+                <span class="stage-stat-val gold" id="stage-rebate">0.0%</span>
+              </div>
+            </div>
+          </div>
+
+          <blockquote class="concierge-rationale" id="stage-rationale">
+            —
+          </blockquote>
+
+          <!-- Selected Items Grid -->
+          <div class="selected-items-grid" id="selected-items-grid">
+            <!-- Rendered by JS -->
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- Section 2: 12-Month Delivery Calendar -->
+    <section class="section section-alt" id="timeline">
+      <div class="container">
+        <div class="section-header">
+          <div>
+            <p class="section-eyebrow">SEASONAL DELIVERY CALENDAR · 02</p>
+            <h2 class="section-title">四季のお届けカレンダー</h2>
+            <p class="section-sub">2026年12月 〜 2027年11月 · Yahoo!既注文（固定）と選択中プランの月別到着スケジュール</p>
+          </div>
+          <div class="calendar-legend">
+            <span class="legend-chip yahoo"><span class="legend-dot yahoo"></span>Yahoo! 注文済（固定）</span>
+            <span class="legend-chip furunavi"><span class="legend-dot furunavi"></span>ふるなび 選択中</span>
+            <span class="legend-chip move"><span class="legend-dot move"></span>2027年6月 お引越し月</span>
+            <span class="legend-chip shelf"><span class="legend-dot shelf"></span>賞味期限注意</span>
+          </div>
+        </div>
+
+        <!-- Move Month Advisory Banner -->
+        <div class="move-advisory" id="move-advisory">
+          <div class="move-advisory-icon" aria-hidden="true">!</div>
+          <div class="move-advisory-body">
+            <strong>2027年6月 お引越しに伴うお届け先変更のご案内</strong>
+            <p id="move-advisory-text">
+              2027年6月前後に到着予定の返礼品は、発送前の住所変更手続きが必要です。該当アイテムには「住所変更注意」バッジを表示しています。
+            </p>
+          </div>
+        </div>
+
+        <!-- 12-Month Grid -->
+        <div class="calendar-grid" id="calendar-grid">
+          <!-- Rendered by JS -->
+        </div>
+
+        <!-- Existing Orders Reference Accordion -->
+        <details class="existing-orders-panel" id="existing-orders-panel">
+          <summary>
+            <span>Yahoo! ふるさと納税 既注文一覧（8件・108,500円 / 固定）</span>
+            <span class="summary-hint">クリックして詳細を表示</span>
+          </summary>
+          <div class="existing-orders-table-wrap">
+            <table class="luxury-table" id="existing-orders-table">
+              <thead>
+                <tr>
+                  <th>返礼品</th>
+                  <th>自治体</th>
+                  <th>寄付額</th>
+                  <th>実勢価格</th>
+                  <th>還元率</th>
+                  <th>お届け予定</th>
+                </tr>
+              </thead>
+              <tbody id="existing-orders-tbody">
+                <!-- Rendered by JS -->
+              </tbody>
+            </table>
+          </div>
+        </details>
+      </div>
+    </section>
+
+    <!-- Section 3: Discovery Vault / Full Verified Catalog -->
+    <section class="section" id="vault">
+      <div class="container">
+        <div class="section-header">
+          <div>
+            <p class="section-eyebrow">VERIFIED DISCOVERY VAULT · 03</p>
+            <h2 class="section-title">特選カタログ・掘り出し物</h2>
+            <p class="section-sub">実勢価格を検証済みの厳選返礼品。ワンクリックで現在のプランに追加・入替いただけます。</p>
+          </div>
+          <div class="vault-count" id="vault-count">0件表示</div>
+        </div>
+
+        <!-- Filter Bar -->
+        <div class="vault-controls">
+          <div class="vault-search-wrap">
+            <input type="search" id="vault-search" class="luxury-input" placeholder="品名・自治体・キーワードで検索…" aria-label="Search catalog" />
+          </div>
+          <div class="vault-selects">
+            <select id="vault-month-filter" class="luxury-select" aria-label="Filter by delivery month">
+              <option value="all">お届け月: すべて</option>
+              <option value="2026-12">2026年12月</option>
+              <option value="2027-01">2027年1月</option>
+              <option value="2027-02">2027年2月</option>
+              <option value="2027-03">2027年3月</option>
+              <option value="2027-04">2027年4月</option>
+              <option value="2027-05">2027年5月</option>
+              <option value="2027-06">2027年6月 (引越月)</option>
+              <option value="2027-07">2027年7月</option>
+              <option value="2027-08">2027年8月</option>
+              <option value="2027-09">2027年9月</option>
+              <option value="2027-10">2027年10月</option>
+              <option value="2027-11">2027年11月</option>
+            </select>
+            <select id="vault-rebate-filter" class="luxury-select" aria-label="Filter by minimum rebate">
+              <option value="0">還元率: すべて</option>
+              <option value="30">30% 以上</option>
+              <option value="35">35% 以上</option>
+              <option value="40">40% 以上</option>
+            </select>
+            <select id="vault-sort" class="luxury-select" aria-label="Sort catalog">
+              <option value="rebate-desc">並び替え: 還元率が高い順</option>
+              <option value="price-desc">並び替え: 寄付額が高い順</option>
+              <option value="price-asc">並び替え: 寄付額が低い順</option>
+              <option value="retail-desc">並び替え: 実勢価格が高い順</option>
+            </select>
+          </div>
+        </div>
+
+        <!-- Category Pills -->
+        <div class="category-pills" id="vault-category-pills" role="group" aria-label="Filter by category">
+          <!-- Rendered by JS -->
+        </div>
+
+        <!-- Vault Grid -->
+        <div class="vault-grid" id="vault-grid">
+          <!-- Rendered by JS -->
+        </div>
+      </div>
+    </section>
+
+    <!-- Checkout Export Footer CTA -->
+    <section class="section export-section">
+      <div class="container">
+        <div class="export-card">
+          <div class="export-copy">
+            <p class="section-eyebrow">CONCIERGE CHECKOUT · 04</p>
+            <h2 class="export-title">ふるなびご注文リストの書き出し</h2>
+            <p class="export-desc">
+              選択中のプラン内容・自治体・寄付額・ふるなびマネー5%即時チャージ計算・お引越し月リマインダーをまとめたご注文リストをコピーできます。
+            </p>
+          </div>
+          <div class="export-actions">
+            <button type="button" class="btn-outline" id="btn-preview-export">プレビューを表示</button>
+            <button type="button" class="btn-gold-lg" id="btn-copy-export">ふるなび注文リストをコピー</button>
+          </div>
+        </div>
+      </div>
+    </section>
+  </main>
+
+  <footer class="site-footer">
+    <div class="container footer-inner">
+      <span>外商コンシェルジュ · 2026 Furusato Nozei Private Desk</span>
+      <span>Verified Retail Pricing &amp; Furunavi Money 5% Instant Auto-Charge Model</span>
+    </div>
+  </footer>
+
+  <!-- Slide-Over Catalog Drawer (for Customize Mode) -->
+  <div class="drawer-backdrop" id="drawer-backdrop" aria-hidden="true"></div>
+  <aside class="catalog-drawer" id="catalog-drawer" aria-label="Add or Swap Items" aria-hidden="true">
+    <div class="drawer-header">
+      <div>
+        <span class="drawer-eyebrow">CUSTOMIZE PORTFOLIO</span>
+        <h3 class="drawer-title">返礼品の追加・入替</h3>
+      </div>
+      <button type="button" class="icon-close" id="btn-close-drawer" aria-label="Close drawer">✕</button>
+    </div>
+    <div class="drawer-budget-bar">
+      <div class="drawer-budget-row">
+        <span>残りの予算枠</span>
+        <strong id="drawer-remaining-amt">¥0</strong>
+      </div>
+      <div class="progress-track sm">
+        <div class="progress-seg yahoo" id="drawer-seg-yahoo" style="width: 0%"></div>
+        <div class="progress-seg furunavi" id="drawer-seg-fn" style="width: 0%"></div>
+      </div>
+    </div>
+    <div class="drawer-search">
+      <input type="search" id="drawer-search-input" class="luxury-input" placeholder="カタログ内を検索…" />
+    </div>
+    <div class="drawer-list" id="drawer-list">
+      <!-- Rendered by JS -->
+    </div>
+  </aside>
+
+  <!-- Export Preview Modal -->
+  <div class="modal-backdrop" id="export-modal-backdrop" aria-hidden="true"></div>
+  <div class="modal" id="export-modal" role="dialog" aria-modal="true" aria-labelledby="export-modal-title" aria-hidden="true">
+    <div class="modal-header">
+      <div>
+        <span class="drawer-eyebrow">FURUNAVI SHOPPING LIST</span>
+        <h3 class="drawer-title" id="export-modal-title">ご注文リスト プレビュー</h3>
+      </div>
+      <button type="button" class="icon-close" id="btn-close-modal" aria-label="Close modal">✕</button>
+    </div>
+    <div class="modal-body">
+      <pre class="export-preview-text" id="export-preview-text"></pre>
+    </div>
+    <div class="modal-footer">
+      <button type="button" class="btn-outline" id="btn-close-modal-2">閉じる</button>
+      <button type="button" class="btn-gold" id="btn-copy-from-modal">クリップボードにコピー</button>
+    </div>
+  </div>
+
+  <!-- Toast -->
+  <div class="toast" id="toast" role="status" aria-live="polite"></div>
+
+  <script src="./app.js" defer></script>
+</body>
+</html>
