@@ -226,28 +226,37 @@
             <h2 class="section-title">四季のお届けカレンダー</h2>
             <p class="section-sub">2026年12月 〜 2027年11月 · Yahoo!既注文（固定）と選択中プランの月別到着スケジュール</p>
           </div>
-          <div class="calendar-legend">
-            <span class="legend-chip yahoo"><span class="legend-dot yahoo"></span>Yahoo! 注文済（固定）</span>
-            <span class="legend-chip furunavi"><span class="legend-dot furunavi"></span>ふるなび 選択中</span>
-            <span class="legend-chip move"><span class="legend-dot move"></span>2027年6月 お引越し月</span>
-            <span class="legend-chip shelf"><span class="legend-dot shelf"></span>賞味期限注意</span>
+          <div class="calendar-header-right">
+            <div class="calendar-legend">
+              <span class="legend-chip yahoo"><span class="legend-dot yahoo"></span>Yahoo! 注文済（固定）</span>
+              <span class="legend-chip furunavi"><span class="legend-dot furunavi"></span>ふるなび 選択中</span>
+              <span class="legend-chip move"><span class="legend-dot move"></span>2027年6月 お引越し月</span>
+              <span class="legend-chip shelf"><span class="legend-dot shelf"></span>賞味期限注意</span>
+            </div>
+            <button type="button" class="btn-outline-sm" id="btn-toggle-calendar" aria-expanded="true" aria-controls="calendar-collapsible">
+              <span id="calendar-toggle-label">カレンダーを折りたたむ</span>
+            </button>
           </div>
         </div>
 
-        <!-- Move Month Advisory Banner -->
-        <div class="move-advisory" id="move-advisory">
-          <div class="move-advisory-icon" aria-hidden="true">!</div>
-          <div class="move-advisory-body">
-            <strong>2027年6月 お引越しに伴うお届け先変更のご案内</strong>
-            <p id="move-advisory-text">
-              2027年6月前後に到着予定の返礼品は、発送前の住所変更手続きが必要です。該当アイテムには「住所変更注意」バッジを表示しています。
-            </p>
+        <div id="calendar-collapsible" class="calendar-collapsible">
+          <!-- Move Month Advisory Banner -->
+          <div class="move-advisory" id="move-advisory">
+            <div class="move-advisory-icon" aria-hidden="true">!</div>
+            <div class="move-advisory-body">
+              <strong>2027年6月 お引越しに伴うお届け先変更のご案内</strong>
+              <p id="move-advisory-text">
+                2027年6月前後に到着予定の返礼品は、発送前の住所変更手続きが必要です。該当アイテムには「住所変更注意」バッジを表示しています。
+              </p>
+            </div>
           </div>
-        </div>
 
-        <!-- 12-Month Grid -->
-        <div class="calendar-grid" id="calendar-grid">
-          <!-- Rendered by JS -->
+          <!-- 12-Month Grid (capped height + smooth internal scroll) -->
+          <div class="calendar-scroll-wrap" id="calendar-scroll-wrap">
+            <div class="calendar-grid" id="calendar-grid">
+              <!-- Rendered by JS -->
+            </div>
+          </div>
         </div>
 
         <!-- Existing Orders Reference Accordion -->

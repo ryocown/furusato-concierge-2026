@@ -1156,7 +1156,19 @@
     document.body.addEventListener("click", (e) => {
       const toggleBtn = e.target.closest("[data-toggle-item]");
       if (toggleBtn) {
-        toggleItem(toggleBtn.dataset.toggleItem);
+        const itemId = toggleBtn.dataset.toggleItem;
+        const inVault = Boolean(toggleBtn.closest("#vault-grid"));
+        const rectBefore = inVault ? toggleBtn.getBoundingClientRect().top : null;
+        toggleItem(itemId);
+        if (inVault && rectBefore !== null) {
+          const updatedBtn = document.querySelector(`#vault-grid [data-toggle-item="${CSS.escape(itemId)}"]`);
+          if (updatedBtn) {
+            const delta = updatedBtn.getBoundingClientRect().top - rectBefore;
+            if (Math.abs(delta) > 1) {
+              window.scrollBy({ top: delta, behavior: "instant" });
+            }
+          }
+        }
         return;
       }
       const calRemoveItem = e.target.closest("[data-cal-remove-item]");
@@ -1190,6 +1202,17 @@
         renderVault();
       }
     });
+
+    const calToggleBtn = document.getElementById("btn-toggle-calendar");
+    if (calToggleBtn) {
+      calToggleBtn.addEventListener("click", () => {
+        const body = document.getElementById("calendar-collapsible");
+        const label = document.getElementById("calendar-toggle-label");
+        const collapsed = body.classList.toggle("is-collapsed");
+        calToggleBtn.setAttribute("aria-expanded", String(!collapsed));
+        label.textContent = collapsed ? "カレンダーを展開する" : "カレンダーを折りたたむ";
+      });
+    }
 
     document.getElementById("btn-toggle-customize").addEventListener("click", () => {
       state.customizeMode = !state.customizeMode;

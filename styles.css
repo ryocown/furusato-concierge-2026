@@ -869,6 +869,33 @@ button {
   display: grid;
   grid-template-columns: repeat(auto-fill, minmax(320px, 1fr));
   gap: 16px;
+  max-height: min(560px, 64vh);
+  overflow-y: auto;
+  padding-right: 6px;
+  scrollbar-width: thin;
+  scrollbar-color: var(--gold-border) transparent;
+}
+
+.selected-items-grid::-webkit-scrollbar,
+.calendar-scroll-wrap::-webkit-scrollbar {
+  width: 6px;
+}
+
+.selected-items-grid::-webkit-scrollbar-track,
+.calendar-scroll-wrap::-webkit-scrollbar-track {
+  background: rgba(244, 239, 230, 0.03);
+  border-radius: 99px;
+}
+
+.selected-items-grid::-webkit-scrollbar-thumb,
+.calendar-scroll-wrap::-webkit-scrollbar-thumb {
+  background: var(--gold-border);
+  border-radius: 99px;
+}
+
+.selected-items-grid::-webkit-scrollbar-thumb:hover,
+.calendar-scroll-wrap::-webkit-scrollbar-thumb:hover {
+  background: var(--gold);
 }
 
 .item-card {
@@ -1084,10 +1111,34 @@ button {
    12-Month Delivery Calendar
    ========================================================================== */
 
+.calendar-header-right {
+  display: flex;
+  align-items: center;
+  gap: 16px;
+  flex-wrap: wrap;
+}
+
 .calendar-legend {
   display: flex;
   gap: 14px;
   flex-wrap: wrap;
+}
+
+.calendar-collapsible.is-collapsed {
+  display: none;
+}
+
+.calendar-scroll-wrap {
+  max-height: min(540px, 62vh);
+  overflow-y: auto;
+  padding-right: 6px;
+  margin-bottom: 24px;
+  border: 1px solid var(--hairline);
+  border-radius: var(--radius-sm);
+  padding: 14px;
+  background: rgba(13, 12, 11, 0.35);
+  scrollbar-width: thin;
+  scrollbar-color: var(--gold-border) transparent;
 }
 
 .legend-chip {
@@ -1140,7 +1191,6 @@ button {
   display: grid;
   grid-template-columns: repeat(4, 1fr);
   gap: 14px;
-  margin-bottom: 28px;
 }
 
 .month-card {
