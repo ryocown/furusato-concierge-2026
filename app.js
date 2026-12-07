@@ -1043,22 +1043,69 @@
     renderAll();
   }
 
-  async function openShareModal(autoCopy = false) {
+  function legacyCopySync(text) {
+    const ta = document.createElement("textarea");
+    ta.value = text;
+    ta.setAttribute("readonly", "");
+    ta.style.position = "fixed";
+    ta.style.opacity = "0";
+    ta.style.top = "0";
+    ta.style.left = "0";
+    ta.style.pointerEvents = "none";
+    document.body.appendChild(ta);
+    let ok = false;
+    try {
+      ta.focus({ preventScroll: true });
+      ta.select();
+      ta.setSelectionRange(0, text.length);
+      ok = document.execCommand("copy");
+    } catch {
+      ok = false;
+    } finally {
+      document.body.removeChild(ta);
+    }
+    return ok;
+  }
+
+  function copyTextToClipboard(text, onSuccess, onFailure) {
+    if (navigator.clipboard && window.isSecureContext) {
+      navigator.clipboard.writeText(text).then(
+        () => {
+          if (onSuccess) onSuccess();
+        },
+        () => {
+          if (legacyCopySync(text)) {
+            if (onSuccess) onSuccess();
+          } else if (onFailure) {
+            onFailure();
+          }
+        }
+      );
+      return;
+    }
+    // Non-secure context (e.g. http://furusato.local): run synchronously inside user gesture tick
+    if (legacyCopySync(text)) {
+      if (onSuccess) onSuccess();
+    } else if (onFailure) {
+      onFailure();
+    }
+  }
+
+  function openShareModal(autoCopy = false) {
     const code = encodeShareCode();
     document.getElementById("share-code-display").textContent = code;
     document.getElementById("share-code-input").value = "";
     document.getElementById("share-load-error").classList.add("is-hidden");
+    if (autoCopy) {
+      copyTextToClipboard(
+        code,
+        () => showToast("共有コードをコピーしました"),
+        () => showToast("コードを選択してコピーしてください")
+      );
+    }
     document.getElementById("share-modal-backdrop").classList.add("is-open");
     document.getElementById("share-modal").classList.add("is-open");
     document.getElementById("share-modal").setAttribute("aria-hidden", "false");
-    if (autoCopy) {
-      try {
-        await navigator.clipboard.writeText(code);
-        showToast("共有コードをコピーしました");
-      } catch {
-        // User can copy from modal
-      }
-    }
   }
 
   function closeShareModal() {
@@ -1122,15 +1169,16 @@
     return lines.join("\n");
   }
 
-  async function copyShoppingList() {
+  function copyShoppingList() {
     const text = buildShoppingListText();
-    try {
-      await navigator.clipboard.writeText(text);
-      showToast("ふるなび注文リストをクリップボードにコピーしました");
-    } catch {
-      openExportModal();
-      showToast("プレビューを開きました（手動でコピーしてください）");
-    }
+    copyTextToClipboard(
+      text,
+      () => showToast("ふるなび注文リストをクリップボードにコピーしました"),
+      () => {
+        openExportModal();
+        showToast("プレビューを開きました（手動でコピーしてください）");
+      }
+    );
   }
 
   function openDrawer() {
@@ -1266,24 +1314,22 @@
     document.getElementById("btn-share-header").addEventListener("click", () => openShareModal(true));
     document.getElementById("btn-close-share-modal").addEventListener("click", closeShareModal);
     document.getElementById("share-modal-backdrop").addEventListener("click", closeShareModal);
-    document.getElementById("btn-copy-share-code").addEventListener("click", async () => {
+    document.getElementById("btn-copy-share-code").addEventListener("click", () => {
       const code = encodeShareCode();
-      try {
-        await navigator.clipboard.writeText(code);
-        showToast("共有コードをコピーしました");
-      } catch {
-        showToast("コードを選択してコピーしてください");
-      }
+      copyTextToClipboard(
+        code,
+        () => showToast("共有コードをコピーしました"),
+        () => showToast("コードを選択してコピーしてください")
+      );
     });
-    document.getElementById("btn-copy-share-url").addEventListener("click", async () => {
+    document.getElementById("btn-copy-share-url").addEventListener("click", () => {
       const url = new URL(window.location.href);
       url.searchParams.set("code", encodeShareCode());
-      try {
-        await navigator.clipboard.writeText(url.toString());
-        showToast("共有URLをコピーしました");
-      } catch {
-        showToast("URLのコピーに失敗しました");
-      }
+      copyTextToClipboard(
+        url.toString(),
+        () => showToast("共有URLをコピーしました"),
+        () => showToast("URLのコピーに失敗しました")
+      );
     });
     document.getElementById("btn-load-share-code").addEventListener("click", () => {
       const input = document.getElementById("share-code-input").value;
