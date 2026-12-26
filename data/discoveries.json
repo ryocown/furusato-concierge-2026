@@ -36,24 +36,6 @@
     "image_url": "https://cf.furunavi.jp/Api/ProductImages/v1?ProductId=2090515&DisplayOrder=1"
   },
   {
-    "id": "disc-izumiotsu-cashmere-blanket",
-    "name": "泉大津産 カシミヤ毛布 シングル (140×200cm) [3935]",
-    "municipality": "大阪府泉大津市",
-    "platform": "Furunavi",
-    "category": "luxury_sleep",
-    "fn_price_jpy": 83000,
-    "retail_price_jpy": 35000,
-    "retail_source": "楽天市場 寝具専門店 (泉大津産 毛羽部分カシミヤ100%シングル毛布 市場実売 ¥30,000-¥77,000 保守的実売 ¥35,000)",
-    "rebate_pct": 42.2,
-    "delivery_months": [
-      "flexible"
-    ],
-    "shelf_life_note": "Durable textile (ships within 14 days; heirloom-grade winter couch throw or bed blanket)",
-    "splurge_pitch": "Woven in Japan's blanket capital Izumiotsu, a feather-light 100% cashmere-pile blanket feels outrageously decadent for winter sofa nights or layering over a duvet.",
-    "url": "https://furunavi.jp/product_detail.aspx?pid=498631",
-    "image_url": "https://cf.furunavi.jp/Api/ProductImages/v1?ProductId=498631&DisplayOrder=1"
-  },
-  {
     "id": "disc-balmuda-plate-pro",
     "name": "バルミューダ BALMUDA The Plate Pro ブラック (K10A-BK/JP)",
     "municipality": "東京都武蔵野市",
@@ -106,24 +88,6 @@
     "splurge_pitch": "Oshu's #1 artisan cast-iron kettle for 7 straight years: unlined iron naturally softens water for tea and morning hot water, and the 8-month artisan waitlist makes its arrival feel like a bespoke commission.",
     "url": "https://furunavi.jp/product_detail.aspx?pid=176944",
     "image_url": "https://cf.furunavi.jp/Api/ProductImages/v1?ProductId=176944&DisplayOrder=1"
-  },
-  {
-    "id": "disc-maeda-lean-chateaubriand-1kg",
-    "name": "大田原 前田牧場直送 赤身牛 ヒレブロック シャトーブリアン 1kg",
-    "municipality": "栃木県大田原市",
-    "platform": "Furunavi",
-    "category": "luxury_meat",
-    "fn_price_jpy": 67000,
-    "retail_price_jpy": 28800,
-    "retail_source": "前田牧場 赤身牛フィレステーキ 300g (150g×2) 一般通販参考価格 ¥8,640 (¥2,880/100g換算で1kg ¥28,800)",
-    "rebate_pct": 43.0,
-    "delivery_months": [
-      "flexible"
-    ],
-    "shelf_life_note": "Frozen (-18°C), 60-90 days from shipment (ships in ~1 month; whole block or 500g×2 split)",
-    "splurge_pitch": "A full 1kg whole tenderloin/chateaubriand block of Maeda Farm's zero-grease domestic red-meat beef (non-wagyu lean Holstein)—slice your own 4cm restaurant steaks with zero heavy marbling.",
-    "url": "https://furunavi.jp/product_detail.aspx?pid=1157030",
-    "image_url": "https://cf.furunavi.jp/Api/ProductImages/v1?ProductId=1157030&DisplayOrder=1"
   },
   {
     "id": "disc-hamon-minakami-mini-leg",
@@ -206,10 +170,10 @@
     "municipality": "岡山県井原市",
     "platform": "Furunavi",
     "category": "luxury_fruit",
-    "fn_price_jpy": 14500,
+    "fn_price_jpy": 19500,
     "retail_price_jpy": 5000,
     "retail_source": "JAタウン JA全農おかやま公式 (晴王 1房化粧箱 約¥5,000)",
-    "rebate_pct": 34.5,
+    "rebate_pct": 25.6,
     "delivery_months": [
       "2027-09",
       "2027-10"
@@ -220,34 +184,15 @@
     "image_url": "https://cf.furunavi.jp/Api/ProductImages/v1?ProductId=548675&DisplayOrder=1"
   },
   {
-    "id": "disc-saijo-madonna-3kg-giftbox",
-    "name": "愛媛県西条市産 まどんな（紅まどんな同品種）約3kg 秀品・化粧箱",
-    "municipality": "愛媛県西条市",
-    "platform": "Furunavi",
-    "category": "luxury_fruit",
-    "fn_price_jpy": 21500,
-    "retail_price_jpy": 7500,
-    "retail_source": "JAタウン / 楽天市場 (愛媛産紅まどんな 秀品化粧箱3kg 相場 ¥6,000-¥8,500 実売 ¥7,500)",
-    "rebate_pct": 34.9,
-    "delivery_months": [
-      "2026-12",
-      "2027-01"
-    ],
-    "shelf_life_note": "Fresh cool storage, best within 7 days of shipment (late Nov to early Jan seasonal harvest)",
-    "splurge_pitch": "Spoonable, jelly-textured Ehime Madonna citrus in a 3kg presentation box—tastes like a high-end patisserie gelee straight off the tree.",
-    "url": "https://furunavi.jp/product_detail.aspx?pid=620189",
-    "image_url": "https://cf.furunavi.jp/Api/ProductImages/v1?ProductId=620189&DisplayOrder=1"
-  },
-  {
     "id": "disc-fukuroi-crown-melon-shiro",
     "name": "静岡県袋井市産 クラウンメロン 白上級 1玉入",
     "municipality": "静岡県袋井市",
     "platform": "Furunavi",
     "category": "luxury_fruit",
-    "fn_price_jpy": 12000,
+    "fn_price_jpy": 11000,
     "retail_price_jpy": 5800,
     "retail_source": "メロンショップマエシマ / 楽天市場 (静岡クラウンメロン 白等級1玉 ¥5,800-¥6,800 保守的下限)",
-    "rebate_pct": 48.3,
+    "rebate_pct": 52.7,
     "delivery_months": [
       "flexible"
     ],
@@ -273,24 +218,6 @@
     "splurge_pitch": "Wild-foraged native Japanese honeybee ('hundred-flower') raw honey accounts for <1% of Japan's honey—deeply floral, slightly tangy, and shelf-stable for 2 years.",
     "url": "https://furunavi.jp/product_detail.aspx?pid=1351550",
     "image_url": "https://cf.furunavi.jp/Api/ProductImages/v1?ProductId=1351550&DisplayOrder=1"
-  },
-  {
-    "id": "disc-aladdin-magic-griller",
-    "name": "アラジン グラファイト マジックグリラー 緑",
-    "municipality": "兵庫県加西市",
-    "platform": "Furunavi",
-    "category": "tech_appliances",
-    "fn_price_jpy": 45000,
-    "retail_price_jpy": 20000,
-    "retail_source": "楽天市場 / ジャパネット実売 ¥19,800-¥29,800 (保守的下限 ¥20,000)",
-    "rebate_pct": 44.4,
-    "delivery_months": [
-      "flexible"
-    ],
-    "shelf_life_note": "Durable tabletop appliance (ships in ~1 month; 0.2s far-infrared graphite heater with smokeless grease tray)",
-    "splurge_pitch": "Smokeless indoor teppan & steak grilling heated by Aladdin's 0.2-second graphite lamp—no charcoal mess, no lingering apartment smoke, and a whopping 44.4% real street rebate.",
-    "url": "https://furunavi.jp/product_detail.aspx?pid=197373",
-    "image_url": "https://cf.furunavi.jp/Api/ProductImages/v1?ProductId=197373&DisplayOrder=1"
   },
   {
     "id": "disc-otona-teppan-woodboard",
@@ -327,24 +254,6 @@
     "splurge_pitch": "Unapologetically heavy 4.5mm iron skillet with a fitted steaming lid—almost 50% street rebate for a lifetime steak & gyoza sear machine you would never pay ¥17.6k cash for.",
     "url": "https://furunavi.jp/product_detail.aspx?pid=426092",
     "image_url": "https://cf.furunavi.jp/Api/ProductImages/v1?ProductId=426092&DisplayOrder=1"
-  },
-  {
-    "id": "disc-balmuda-moonkettle",
-    "name": "バルミューダ MoonKettle KPT02JP （ブラックBK）温度調節電気ケトル",
-    "municipality": "東京都武蔵野市",
-    "platform": "Furunavi",
-    "category": "tech_appliances",
-    "fn_price_jpy": 86000,
-    "retail_price_jpy": 27500,
-    "retail_source": "バルミューダ公式 / 価格.com / 楽天市場 (KPT02JP 固定定価 ¥27,500)",
-    "rebate_pct": 32.0,
-    "delivery_months": [
-      "flexible"
-    ],
-    "shelf_life_note": "Durable kitchen appliance (ships in 30-60 business days; 1°C-step temperature control 50-100°C with keep-warm)",
-    "splurge_pitch": "A ¥27,500 sculpted cast-iron-inspired electric kettle with a soft moonlit ring glow, gentle chime, and 1°C precision for gyokuro and matcha—peak BALMUDA poor-financial-choice energy.",
-    "url": "https://furunavi.jp/product_detail.aspx?pid=1741024",
-    "image_url": "https://cf.furunavi.jp/Api/ProductImages/v1?ProductId=1741024&DisplayOrder=1"
   },
   {
     "id": "disc-vermicular-frypan-24deep",
@@ -406,10 +315,10 @@
     "municipality": "大阪府和泉市",
     "platform": "Furunavi",
     "category": "tech_appliances",
-    "fn_price_jpy": 53000,
+    "fn_price_jpy": 49000,
     "retail_price_jpy": 15900,
     "retail_source": "ドリンクメイト公式 / 価格.com (Series640 基本スターターセット定価 ¥15,900)",
-    "rebate_pct": 30.0,
+    "rebate_pct": 32.4,
     "delivery_months": [
       "flexible"
     ],
@@ -473,26 +382,6 @@
     "image_url": "https://cf.furunavi.jp/Api/ProductImages/v1?ProductId=789627&DisplayOrder=1"
   },
   {
-    "id": "disc-saga-chateaubriand-400g",
-    "name": "佐賀牛 厚切りシャトーブリアン 400g（200g×2枚）織田精肉店",
-    "municipality": "佐賀県多久市",
-    "platform": "Furunavi",
-    "category": "luxury_meat",
-    "fn_price_jpy": 45000,
-    "retail_price_jpy": 14000,
-    "retail_source": "桑原畜産公式通販 ¥13,932 / 楽天市場精肉店 ¥14,000-¥20,000 (佐賀牛シャトーブリアン400g 保守的下限 ¥14,000)",
-    "rebate_pct": 31.1,
-    "delivery_months": [
-      "2027-01",
-      "2027-02",
-      "2027-03"
-    ],
-    "shelf_life_note": "Frozen (60 days from shipment; orders from Dec 7 onward ship sequentially Jan-May 2027)",
-    "splurge_pitch": "Thick-cut 200g×2 Saga-gyu Chateaubriand from Oda Butcher Shop—perfectly portioned for two, with double the thickness of standard 100g-120g furusato steaks.",
-    "url": "https://furunavi.jp/product_detail.aspx?pid=399052",
-    "image_url": "https://cf.furunavi.jp/Api/ProductImages/v1?ProductId=399052&DisplayOrder=1"
-  },
-  {
     "id": "disc-hida-chateaubriand-block-1kg",
     "name": "飛騨牛 シャトーブリアン ブロック 約1kg（冷蔵チルド塊肉）",
     "municipality": "岐阜県羽島市",
@@ -511,5 +400,261 @@
     "splurge_pitch": "The ultimate butcher-counter flex: a full 1kg fresh-chilled (never frozen) Hida-gyu Chateaubriand block—slice 5cm-thick towers or roast a showstopping Beef Wellington at 38.5% street rebate.",
     "url": "https://furunavi.jp/product_detail.aspx?pid=1618512",
     "image_url": "https://cf.furunavi.jp/Api/ProductImages/v1?ProductId=1618512&DisplayOrder=1"
+  },
+  {
+    "id": "disc-travel-yuzawa-100k",
+    "name": "新潟県湯沢町 ふるなびトラベルポイント (¥100,000分 / 30,000pt 無期限・NASPA対応)",
+    "municipality": "新潟県湯沢町",
+    "platform": "Furunavi",
+    "category": "旅・スキー / Travel & Ski",
+    "fn_price_jpy": 100000,
+    "retail_price_jpy": 30000,
+    "retail_source": "ふるなびトラベル公式 (寄附額の30%即時付与・1pt=1円・有効期限なし・NASPAニューオータニ等提携宿で利用可)",
+    "rebate_pct": 30.0,
+    "delivery_months": [
+      "2027-02"
+    ],
+    "shelf_life_note": "Digital travel points with NO expiration date (issued immediately; enter ¥100,000 on Furunavi page, redeemable at NASPA New Otani & Yuzawa ryokans)",
+    "splurge_pitch": "Direct hit for your Feb 5–7, 2027 Echigo-Yuzawa NASPA New Otani ski trip: ¥30,000 in zero-expiry hotel credit issued instantly, zero shipping/move risk.",
+    "url": "https://furunavi.jp/product_detail.aspx?pid=591835",
+    "image_url": "https://cf.furunavi.jp/Api/ProductImages/v1?ProductId=591835&DisplayOrder=1"
+  },
+  {
+    "id": "disc-travel-kutchan-niseko-100k",
+    "name": "北海道倶知安町（ニセコ）ふるなびトラベルポイント (¥100,000分 / 30,000pt 無期限)",
+    "municipality": "北海道倶知安町",
+    "platform": "Furunavi",
+    "category": "旅・スキー / Travel & Ski",
+    "fn_price_jpy": 100000,
+    "retail_price_jpy": 30000,
+    "retail_source": "ふるなびトラベル公式 (寄附額の30%即時付与・有効期限なし・ニセコ/倶知安エリア提携ホテル・飲食店)",
+    "rebate_pct": 30.0,
+    "delivery_months": [
+      "2027-01"
+    ],
+    "shelf_life_note": "Digital travel points with NO expiration date (enter ¥100,000 on Furunavi page; usable across Niseko/Kutchan partner luxury hotels & dining)",
+    "splurge_pitch": "Zero-waste ski bank for your Winter 2026–27 Hokkaido trip with mom & Ururu—instant ¥30,000 Niseko stay/dining credit with no expiry.",
+    "url": "https://furunavi.jp/product_detail.aspx?pid=323358",
+    "image_url": "https://cf.furunavi.jp/Api/ProductImages/v1?ProductId=323358&DisplayOrder=1"
+  },
+  {
+    "id": "disc-travel-karuizawa-100k",
+    "name": "長野県軽井沢町 ふるなびトラベルポイント (¥100,000分 / 30,000pt 無期限・インディゴ等)",
+    "municipality": "長野県軽井沢町",
+    "platform": "Furunavi",
+    "category": "旅・スキー / Travel & Ski",
+    "fn_price_jpy": 100000,
+    "retail_price_jpy": 30000,
+    "retail_source": "ふるなびトラベル公式 (寄附額の30%即時付与・有効期限なし・軽井沢ブティックホテル・リゾート提携)",
+    "rebate_pct": 30.0,
+    "delivery_months": [
+      "2027-05"
+    ],
+    "shelf_life_note": "Digital travel points with NO expiration date (enter ¥100,000 on Furunavi page; usable at Karuizawa partner boutique hotels & dining)",
+    "splurge_pitch": "Perfect for a weekend boutique escape (Hotel Indigo Karuizawa & architectural villas) with zero expiry and zero clutter ahead of the 2027 move.",
+    "url": "https://furunavi.jp/product_detail.aspx?pid=603891",
+    "image_url": "https://cf.furunavi.jp/Api/ProductImages/v1?ProductId=603891&DisplayOrder=1"
+  },
+  {
+    "id": "disc-travel-hakone-50k",
+    "name": "神奈川県箱根町 ふるなびトラベルポイント (¥50,000分 / 15,000pt 無期限・露天風呂宿)",
+    "municipality": "神奈川県箱根町",
+    "platform": "Furunavi",
+    "category": "旅・スキー / Travel & Ski",
+    "fn_price_jpy": 50000,
+    "retail_price_jpy": 15000,
+    "retail_source": "ふるなびトラベル公式 (寄附額の30%即時付与・有効期限なし・箱根エリア提携温泉旅館・ホテル)",
+    "rebate_pct": 30.0,
+    "delivery_months": [
+      "2027-04"
+    ],
+    "shelf_life_note": "Digital travel points with NO expiration date (enter ¥50,000 on Furunavi page; redeemable at Hakone partner private-onsen ryokans & Hotel Indigo Hakone)",
+    "splurge_pitch": "90 minutes from Ota-ku: ¥15,000 toward a private-rotenburo Hakone ryokan or Hotel Indigo Hakone Gora whenever you want a quick weekend reset.",
+    "url": "https://furunavi.jp/product_detail.aspx?pid=1619535",
+    "image_url": "https://cf.furunavi.jp/Api/ProductImages/v1?ProductId=1619535&DisplayOrder=1"
+  },
+  {
+    "id": "disc-travel-kyoto-50k",
+    "name": "京都府京都市 ふるなびトラベルポイント (¥50,000分 / 15,000pt 無期限・町家/ブティック宿)",
+    "municipality": "京都府京都市",
+    "platform": "Furunavi",
+    "category": "旅・スキー / Travel & Ski",
+    "fn_price_jpy": 50000,
+    "retail_price_jpy": 15000,
+    "retail_source": "ふるなびトラベル公式 (寄附額の30%即時付与・有効期限なし・京都市内提携ホテル・町家・料亭)",
+    "rebate_pct": 30.0,
+    "delivery_months": [
+      "2027-11"
+    ],
+    "shelf_life_note": "Digital travel points with NO expiration date (enter ¥50,000 on Furunavi page; usable across Kyoto boutique hotels, machiya villas & fine dining)",
+    "splurge_pitch": "Zero-expiry ¥15,000 Kyoto stay/dining credit—ideal for a boutique machiya villa or autumn foliage getaway.",
+    "url": "https://furunavi.jp/product_detail.aspx?pid=261993",
+    "image_url": "https://cf.furunavi.jp/Api/ProductImages/v1?ProductId=261993&DisplayOrder=1"
+  },
+  {
+    "id": "disc-travel-hakuba-50k",
+    "name": "長野県白馬村 ふるなびトラベルポイント (¥50,000分 / 15,000pt 無期限・長野スキー)",
+    "municipality": "長野県白馬村",
+    "platform": "Furunavi",
+    "category": "旅・スキー / Travel & Ski",
+    "fn_price_jpy": 50000,
+    "retail_price_jpy": 15000,
+    "retail_source": "ふるなびトラベル公式 (寄附額の30%即時付与・有効期限なし・白馬村提携ホテル・ロッジ)",
+    "rebate_pct": 30.0,
+    "delivery_months": [
+      "2027-03"
+    ],
+    "shelf_life_note": "Digital travel points with NO expiration date (enter ¥50,000 on Furunavi page; usable at Hakuba ski lodges & dining)",
+    "splurge_pitch": "Bank ¥15,000 for your Nagano ski itinerary—works anytime with no expiration date.",
+    "url": "https://furunavi.jp/product_detail.aspx?pid=1766471",
+    "image_url": "https://cf.furunavi.jp/Api/ProductImages/v1?ProductId=1766471&DisplayOrder=1"
+  },
+  {
+    "id": "disc-iwate-tankaku-momo-600g",
+    "name": "いわて短角牛 ステーキ モモ 600g (100g×6枚) 有限会社トゥレイス",
+    "municipality": "岩手県盛岡市",
+    "platform": "Furunavi",
+    "category": "美食・精肉 / Gourmet Meat",
+    "fn_price_jpy": 23000,
+    "retail_price_jpy": 8400,
+    "retail_source": "岩手短角牛モモステーキ通販相場 (¥1,400/100g × 600g = ¥8,400)",
+    "rebate_pct": 36.5,
+    "delivery_months": [
+      "2027-01"
+    ],
+    "shelf_life_note": "Frozen (-18°C), individually portioned 100g×6 packs; high-protein lean red beef",
+    "splurge_pitch": "Your signature domestic lean red beef (いわて短角牛): zero heavy marbling, deep iron-rich beef flavor, and verified InStock while Maeda Farm is sold out.",
+    "url": "https://furunavi.jp/product_detail.aspx?pid=1618567",
+    "image_url": "https://cf.furunavi.jp/Api/ProductImages/v1?ProductId=1618567&DisplayOrder=1"
+  },
+  {
+    "id": "disc-yonezawa-tsuyahime-30kg",
+    "name": "山形県米沢市 3ヶ月定期便 令和8年産 特別栽培米 つや姫 10kg×3回 (計30kg)",
+    "municipality": "山形県米沢市",
+    "platform": "Furunavi",
+    "category": "スイーツ・逸品 / Sweets & Pantry",
+    "fn_price_jpy": 42000,
+    "retail_price_jpy": 25800,
+    "retail_source": "楽天市場 2026年産 山形県産特別栽培米つや姫 5kg実売 ¥4,300 × 6袋 (計30kg = ¥25,800)",
+    "rebate_pct": 61.4,
+    "delivery_months": [
+      "2027-01",
+      "2027-02",
+      "2027-03"
+    ],
+    "shelf_life_note": "3 monthly 10kg deliveries (Jan–Mar 2027), finishing cleanly 2–3 months before your May/Jun 2027 move",
+    "splurge_pitch": "Absurd 61.4% street rebate on your favorite rice: 30kg of 令和8年産 特別栽培米 つや姫 for ¥42,000, delivered Jan–Mar well before the move.",
+    "url": "https://furunavi.jp/product_detail.aspx?pid=1286434",
+    "image_url": "https://cf.furunavi.jp/Api/ProductImages/v1?ProductId=1286434&DisplayOrder=1"
+  },
+  {
+    "id": "disc-toyama-fufufu-15kg",
+    "name": "富山県 毎月定期便「富富富(ふふふ)」5kg×3回 (計15kg・中旬発送)",
+    "municipality": "富山県（県庁）",
+    "platform": "Furunavi",
+    "category": "スイーツ・逸品 / Sweets & Pantry",
+    "fn_price_jpy": 54000,
+    "retail_price_jpy": 13500,
+    "retail_source": "楽天市場 富山県産 富富富 5kg実売 ¥4,500 × 3袋 (計15kg = ¥13,500)",
+    "rebate_pct": 25.0,
+    "delivery_months": [
+      "2027-01",
+      "2027-02",
+      "2027-03"
+    ],
+    "shelf_life_note": "Couple-friendly 5kg/month cadence (Jan–Mar 2027), completes well before the 2027-06 move",
+    "splurge_pitch": "Your other go-to rice (富富富) in an easy 5kg/month cadence for two, finishing before your move window.",
+    "url": "https://furunavi.jp/product_detail.aspx?pid=1930499",
+    "image_url": "https://cf.furunavi.jp/Api/ProductImages/v1?ProductId=1930499&DisplayOrder=1"
+  },
+  {
+    "id": "disc-shiranuka-ikura-400g",
+    "name": "北海道白糠町 いくら醤油漬（鮭卵）400g (200g×2パック)",
+    "municipality": "北海道白糠町",
+    "platform": "Furunavi",
+    "category": "美食・精肉 / Gourmet Meat",
+    "fn_price_jpy": 30000,
+    "retail_price_jpy": 10000,
+    "retail_source": "北海道産 鮭いくら醤油漬け 400g 市場実売 ¥9,500–¥11,500 (保守的 ¥10,000)",
+    "rebate_pct": 33.3,
+    "delivery_months": [
+      "2027-01"
+    ],
+    "shelf_life_note": "Frozen (-18°C), nitrogen-packed 200g×2 tubs; keeps 6+ months frozen",
+    "splurge_pitch": "Shiranuka's perennial #1 Hokkaido salmon ikura (not trout roe)—split into two 200g tubs so you can thaw one over fresh Tsuyahime rice.",
+    "url": "https://furunavi.jp/product_detail.aspx?pid=91614",
+    "image_url": "https://cf.furunavi.jp/Api/ProductImages/v1?ProductId=91614&DisplayOrder=1"
+  },
+  {
+    "id": "disc-betsukai-jumbo-scallop-500g",
+    "name": "北海道別海町 野付産 ジャンボホタテ貝柱 500g (冷凍・玉冷)",
+    "municipality": "北海道別海町",
+    "platform": "Furunavi",
+    "category": "美食・精肉 / Gourmet Meat",
+    "fn_price_jpy": 17000,
+    "retail_price_jpy": 5500,
+    "retail_source": "楽天市場 北海道野付産 大玉ホタテ貝柱 500g 実売 ¥5,500",
+    "rebate_pct": 32.4,
+    "delivery_months": [
+      "2027-02"
+    ],
+    "shelf_life_note": "IQF frozen sashimi-grade jumbo scallops (500g); thaw only what you sear or slice",
+    "splurge_pitch": "Thick Notsuke-bay jumbo scallops—sweet enough for sashimi or a 60-second cast-iron butter sear.",
+    "url": "https://furunavi.jp/product_detail.aspx?pid=796494",
+    "image_url": "https://cf.furunavi.jp/Api/ProductImages/v1?ProductId=796494&DisplayOrder=1"
+  },
+  {
+    "id": "disc-kanoya-unagi-4tail",
+    "name": "鹿児島県鹿屋市 鯉家の極上蒲焼「大トロ うなぎ 蒲焼 (4尾・620g)」",
+    "municipality": "鹿児島県鹿屋市",
+    "platform": "Furunavi",
+    "category": "美食・精肉 / Gourmet Meat",
+    "fn_price_jpy": 28000,
+    "retail_price_jpy": 10800,
+    "retail_source": "鹿児島大隅産 大サイズうなぎ蒲焼 4尾(約600g+) 通販実売 ¥10,800",
+    "rebate_pct": 38.6,
+    "delivery_months": [
+      "2027-03"
+    ],
+    "shelf_life_note": "Vacuum-sealed frozen unagi (4 whole fillets, 620g total); easy weeknight unadon",
+    "splurge_pitch": "Four meaty Kagoshima Osumi unagi fillets (620g) at a strong 38.6% street rebate—instant luxury dinner over hot Tsuyahime.",
+    "url": "https://furunavi.jp/product_detail.aspx?pid=333420",
+    "image_url": "https://cf.furunavi.jp/Api/ProductImages/v1?ProductId=333420&DisplayOrder=1"
+  },
+  {
+    "id": "disc-sanjo-stainless-bowl-9set",
+    "name": "新潟県三条市 燕三条製 ステンレスボウル・ザル・プレート 9点セット",
+    "municipality": "新潟県三条市",
+    "platform": "Furunavi",
+    "category": "家電・工芸 / Craft & Tech",
+    "fn_price_jpy": 24000,
+    "retail_price_jpy": 8800,
+    "retail_source": "楽天市場 燕三条18-8ステンレスボウル・ザル・トレー9点セット 実売 ¥8,800",
+    "rebate_pct": 36.7,
+    "delivery_months": [
+      "2027-02"
+    ],
+    "shelf_life_note": "Lifetime 18-8 stainless steel prep set (zero PFAS/plastic; stacks flat for moving)",
+    "splurge_pitch": "Heavy-gauge Tsubame-Sanjo 18-8 stainless bowls, colanders, and lids—fits your serious home-cooking setup and zero-PFAS kitchen rule.",
+    "url": "https://furunavi.jp/product_detail.aspx?pid=517558",
+    "image_url": "https://cf.furunavi.jp/Api/ProductImages/v1?ProductId=517558&DisplayOrder=1"
+  },
+  {
+    "id": "disc-shonai-junmai-ryorishu",
+    "name": "山形県庄内町 梅川 純米料理酒 500ml×2本 (山形産原料・無添加)",
+    "municipality": "山形県庄内町",
+    "platform": "Furunavi",
+    "category": "スイーツ・逸品 / Sweets & Pantry",
+    "fn_price_jpy": 5000,
+    "retail_price_jpy": 1700,
+    "retail_source": "山形純米料理酒 500ml×2本 通販実売 ¥1,700",
+    "rebate_pct": 34.0,
+    "delivery_months": [
+      "2027-01"
+    ],
+    "shelf_life_note": "Shelf-stable pure junmai cooking sake (zero added salt/glucose); ideal ¥5,000 cap filler",
+    "splurge_pitch": "Pure additive-free junmai cooking sake that matches your pantry standard—and doubles as a surgical ¥5,000 budget top-up.",
+    "url": "https://furunavi.jp/product_detail.aspx?pid=1131296",
+    "image_url": "https://cf.furunavi.jp/Api/ProductImages/v1?ProductId=1131296&DisplayOrder=1"
   }
 ]

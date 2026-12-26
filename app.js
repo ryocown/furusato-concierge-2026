@@ -23,9 +23,9 @@
   const state = {
     raw: null,
     budget: {
-      total_cap_jpy: 1000000,
+      total_cap_jpy: 975000,
       spent_jpy: 108500,
-      remaining_jpy: 891500,
+      remaining_jpy: 866500,
       furunavi_instant_bonus_pct: 5,
       furunavi_deferred_bonus_jpy: 14000,
       yahoo_bonus_jpy: 6200,
@@ -323,7 +323,7 @@
     const fnInstantBonus = fnDonation - fnChargeCash;
 
     const grandDonation = yahooDonation + fnDonation;
-    const totalCap = Number(state.budget.total_cap_jpy ?? 1000000);
+    const totalCap = Number(state.budget.total_cap_jpy ?? 975000);
     const remainingCap = totalCap - grandDonation;
 
     const yahooNetCash = yahooDonation - yahooBonus;
