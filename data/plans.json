@@ -1123,162 +1123,6 @@
       "image_url": "https://cf.furunavi.jp/Api/ProductImages/v1?ProductId=1618512&DisplayOrder=1"
     },
     {
-      "id": "disc-travel-yuzawa-100k",
-      "source_type": "discovery",
-      "name": "新潟県湯沢町 ふるなびトラベルポイント (¥100,000分 / 30,000pt 無期限・NASPA対応)",
-      "municipality": "新潟県湯沢町",
-      "platform": "Furunavi",
-      "category": "旅・スキー / Travel & Ski",
-      "fn_price_jpy": 100000,
-      "donation_jpy": 100000,
-      "retail_price_jpy": 30000,
-      "retail_price_range": "",
-      "rebate_pct": 30.0,
-      "retail_source": "ふるなびトラベル公式 (寄附額の30%即時付与・1pt=1円・有効期限なし・NASPAニューオータニ等提携宿で利用可)",
-      "delivery_months": [
-        "2027-02"
-      ],
-      "delivery_flexible": true,
-      "delivery_window": "Instant digital points (No expiry) — Timed for Feb 5–7, 2027 Echigo-Yuzawa Ski",
-      "move_alert": false,
-      "short_shelf_life": false,
-      "shelf_life_warning": "Digital travel points with NO expiration date (issued immediately; enter ¥100,000 on Furunavi page, redeemable at NASPA New Otani & Yuzawa ryokans)",
-      "concierge_note": "Direct hit for your Feb 5–7, 2027 Echigo-Yuzawa NASPA New Otani ski trip: ¥30,000 in zero-expiry hotel credit issued instantly, zero shipping/move risk.",
-      "furunavi_url": "https://furunavi.jp/product_detail.aspx?pid=591835",
-      "url": "https://furunavi.jp/product_detail.aspx?pid=591835",
-      "image_url": "https://cf.furunavi.jp/Api/ProductImages/v1?ProductId=591835&DisplayOrder=1"
-    },
-    {
-      "id": "disc-travel-kutchan-niseko-100k",
-      "source_type": "discovery",
-      "name": "北海道倶知安町（ニセコ）ふるなびトラベルポイント (¥100,000分 / 30,000pt 無期限)",
-      "municipality": "北海道倶知安町",
-      "platform": "Furunavi",
-      "category": "旅・スキー / Travel & Ski",
-      "fn_price_jpy": 100000,
-      "donation_jpy": 100000,
-      "retail_price_jpy": 30000,
-      "retail_price_range": "",
-      "rebate_pct": 30.0,
-      "retail_source": "ふるなびトラベル公式 (寄附額の30%即時付与・有効期限なし・ニセコ/倶知安エリア提携ホテル・飲食店)",
-      "delivery_months": [
-        "2027-01"
-      ],
-      "delivery_flexible": true,
-      "delivery_window": "Instant digital points (No expiry) — Winter 2026–27 Hokkaido Ski",
-      "move_alert": false,
-      "short_shelf_life": false,
-      "shelf_life_warning": "Digital travel points with NO expiration date (enter ¥100,000 on Furunavi page; usable across Niseko/Kutchan partner luxury hotels & dining)",
-      "concierge_note": "Zero-waste ski bank for your Winter 2026–27 Hokkaido trip with mom & Ururu—instant ¥30,000 Niseko stay/dining credit with no expiry.",
-      "furunavi_url": "https://furunavi.jp/product_detail.aspx?pid=323358",
-      "url": "https://furunavi.jp/product_detail.aspx?pid=323358",
-      "image_url": "https://cf.furunavi.jp/Api/ProductImages/v1?ProductId=323358&DisplayOrder=1"
-    },
-    {
-      "id": "disc-travel-karuizawa-100k",
-      "source_type": "discovery",
-      "name": "長野県軽井沢町 ふるなびトラベルポイント (¥100,000分 / 30,000pt 無期限・インディゴ等)",
-      "municipality": "長野県軽井沢町",
-      "platform": "Furunavi",
-      "category": "旅・スキー / Travel & Ski",
-      "fn_price_jpy": 100000,
-      "donation_jpy": 100000,
-      "retail_price_jpy": 30000,
-      "retail_price_range": "",
-      "rebate_pct": 30.0,
-      "retail_source": "ふるなびトラベル公式 (寄附額の30%即時付与・有効期限なし・軽井沢ブティックホテル・リゾート提携)",
-      "delivery_months": [
-        "2027-05"
-      ],
-      "delivery_flexible": true,
-      "delivery_window": "Instant digital points (No expiry) — Spring/Autumn Karuizawa Retreat",
-      "move_alert": false,
-      "short_shelf_life": false,
-      "shelf_life_warning": "Digital travel points with NO expiration date (enter ¥100,000 on Furunavi page; usable at Karuizawa partner boutique hotels & dining)",
-      "concierge_note": "Perfect for a weekend boutique escape (Hotel Indigo Karuizawa & architectural villas) with zero expiry and zero clutter ahead of the 2027 move.",
-      "furunavi_url": "https://furunavi.jp/product_detail.aspx?pid=603891",
-      "url": "https://furunavi.jp/product_detail.aspx?pid=603891",
-      "image_url": "https://cf.furunavi.jp/Api/ProductImages/v1?ProductId=603891&DisplayOrder=1"
-    },
-    {
-      "id": "disc-travel-hakone-50k",
-      "source_type": "discovery",
-      "name": "神奈川県箱根町 ふるなびトラベルポイント (¥50,000分 / 15,000pt 無期限・露天風呂宿)",
-      "municipality": "神奈川県箱根町",
-      "platform": "Furunavi",
-      "category": "旅・スキー / Travel & Ski",
-      "fn_price_jpy": 50000,
-      "donation_jpy": 50000,
-      "retail_price_jpy": 15000,
-      "retail_price_range": "",
-      "rebate_pct": 30.0,
-      "retail_source": "ふるなびトラベル公式 (寄附額の30%即時付与・有効期限なし・箱根エリア提携温泉旅館・ホテル)",
-      "delivery_months": [
-        "2027-04"
-      ],
-      "delivery_flexible": true,
-      "delivery_window": "Instant digital points (No expiry) — Private Onsen Weekend",
-      "move_alert": false,
-      "short_shelf_life": false,
-      "shelf_life_warning": "Digital travel points with NO expiration date (enter ¥50,000 on Furunavi page; redeemable at Hakone partner private-onsen ryokans & Hotel Indigo Hakone)",
-      "concierge_note": "90 minutes from Ota-ku: ¥15,000 toward a private-rotenburo Hakone ryokan or Hotel Indigo Hakone Gora whenever you want a quick weekend reset.",
-      "furunavi_url": "https://furunavi.jp/product_detail.aspx?pid=1619535",
-      "url": "https://furunavi.jp/product_detail.aspx?pid=1619535",
-      "image_url": "https://cf.furunavi.jp/Api/ProductImages/v1?ProductId=1619535&DisplayOrder=1"
-    },
-    {
-      "id": "disc-travel-kyoto-50k",
-      "source_type": "discovery",
-      "name": "京都府京都市 ふるなびトラベルポイント (¥50,000分 / 15,000pt 無期限・町家/ブティック宿)",
-      "municipality": "京都府京都市",
-      "platform": "Furunavi",
-      "category": "旅・スキー / Travel & Ski",
-      "fn_price_jpy": 50000,
-      "donation_jpy": 50000,
-      "retail_price_jpy": 15000,
-      "retail_price_range": "",
-      "rebate_pct": 30.0,
-      "retail_source": "ふるなびトラベル公式 (寄附額の30%即時付与・有効期限なし・京都市内提携ホテル・町家・料亭)",
-      "delivery_months": [
-        "2027-11"
-      ],
-      "delivery_flexible": true,
-      "delivery_window": "Instant digital points (No expiry) — Autumn Kyoto Machiya Stay",
-      "move_alert": false,
-      "short_shelf_life": false,
-      "shelf_life_warning": "Digital travel points with NO expiration date (enter ¥50,000 on Furunavi page; usable across Kyoto boutique hotels, machiya villas & fine dining)",
-      "concierge_note": "Zero-expiry ¥15,000 Kyoto stay/dining credit—ideal for a boutique machiya villa or autumn foliage getaway.",
-      "furunavi_url": "https://furunavi.jp/product_detail.aspx?pid=261993",
-      "url": "https://furunavi.jp/product_detail.aspx?pid=261993",
-      "image_url": "https://cf.furunavi.jp/Api/ProductImages/v1?ProductId=261993&DisplayOrder=1"
-    },
-    {
-      "id": "disc-travel-hakuba-50k",
-      "source_type": "discovery",
-      "name": "長野県白馬村 ふるなびトラベルポイント (¥50,000分 / 15,000pt 無期限・長野スキー)",
-      "municipality": "長野県白馬村",
-      "platform": "Furunavi",
-      "category": "旅・スキー / Travel & Ski",
-      "fn_price_jpy": 50000,
-      "donation_jpy": 50000,
-      "retail_price_jpy": 15000,
-      "retail_price_range": "",
-      "rebate_pct": 30.0,
-      "retail_source": "ふるなびトラベル公式 (寄附額の30%即時付与・有効期限なし・白馬村提携ホテル・ロッジ)",
-      "delivery_months": [
-        "2027-03"
-      ],
-      "delivery_flexible": true,
-      "delivery_window": "Instant digital points (No expiry) — Nagano Ski Trip",
-      "move_alert": false,
-      "short_shelf_life": false,
-      "shelf_life_warning": "Digital travel points with NO expiration date (enter ¥50,000 on Furunavi page; usable at Hakuba ski lodges & dining)",
-      "concierge_note": "Bank ¥15,000 for your Nagano ski itinerary—works anytime with no expiration date.",
-      "furunavi_url": "https://furunavi.jp/product_detail.aspx?pid=1766471",
-      "url": "https://furunavi.jp/product_detail.aspx?pid=1766471",
-      "image_url": "https://cf.furunavi.jp/Api/ProductImages/v1?ProductId=1766471&DisplayOrder=1"
-    },
-    {
       "id": "disc-iwate-tankaku-momo-600g",
       "source_type": "discovery",
       "name": "いわて短角牛 ステーキ モモ 600g (100g×6枚) 有限会社トゥレイス",
@@ -1489,212 +1333,462 @@
       "furunavi_url": "https://furunavi.jp/product_detail.aspx?pid=1131296",
       "url": "https://furunavi.jp/product_detail.aspx?pid=1131296",
       "image_url": "https://cf.furunavi.jp/Api/ProductImages/v1?ProductId=1131296&DisplayOrder=1"
+    },
+    {
+      "id": "disc-teshikaga-zuwai-portion-1kg",
+      "source_type": "discovery",
+      "name": "北海道弟子屈町 ズワイガニポーション 1kg (殻むき・カニしゃぶ用)",
+      "municipality": "北海道弟子屈町",
+      "platform": "Furunavi",
+      "category": "美食・精肉 / Gourmet Meat",
+      "fn_price_jpy": 15000,
+      "donation_jpy": 15000,
+      "retail_price_jpy": 8500,
+      "retail_price_range": "",
+      "rebate_pct": 56.7,
+      "retail_source": "楽天市場 / 産直通販 ズワイガニポーション1kg 実売 ¥8,000–¥10,000 (保守的 ¥8,500)",
+      "delivery_months": [
+        "2027-01"
+      ],
+      "delivery_flexible": true,
+      "delivery_window": "Frozen (2027-01 dispatch)",
+      "move_alert": false,
+      "short_shelf_life": false,
+      "shelf_life_warning": "Frozen (-18°C), peeled snow crab leg portions (1kg); ready for winter kani-shabu or butter-sear",
+      "concierge_note": "Absurd 56.7% street rebate for 1kg of peeled Hokkaido snow crab portions at just ¥15,000 donation.",
+      "furunavi_url": "https://furunavi.jp/product_detail.aspx?pid=76487",
+      "url": "https://furunavi.jp/product_detail.aspx?pid=76487",
+      "image_url": "https://cf.furunavi.jp/Api/ProductImages/v1?ProductId=76487&DisplayOrder=1"
+    },
+    {
+      "id": "disc-nemuro-nama-zuwai-1500g",
+      "source_type": "discovery",
+      "name": "北海道根室市【生食可】カット済み生ずわいがに 1.4〜1.6kg (700〜800g×2P)",
+      "municipality": "北海道根室市",
+      "platform": "Furunavi",
+      "category": "美食・精肉 / Gourmet Meat",
+      "fn_price_jpy": 25000,
+      "donation_jpy": 25000,
+      "retail_price_jpy": 12500,
+      "retail_price_range": "",
+      "rebate_pct": 50.0,
+      "retail_source": "楽天市場 生食可カット済み生ズワイガニ1.5kg 実売 ¥12,000–¥14,500 (保守的 ¥12,500)",
+      "delivery_months": [
+        "2027-02"
+      ],
+      "delivery_flexible": true,
+      "delivery_window": "Frozen (2027-02 dispatch)",
+      "move_alert": false,
+      "short_shelf_life": false,
+      "shelf_life_warning": "Frozen (-18°C), split into two 700–800g packs; sashimi-grade raw snow crab",
+      "concierge_note": "1.5kg of sashimi-grade pre-cut raw Nemuro snow crab split into two dinner-sized packs at a clean 50% street rebate.",
+      "furunavi_url": "https://furunavi.jp/product_detail.aspx?pid=268730",
+      "url": "https://furunavi.jp/product_detail.aspx?pid=268730",
+      "image_url": "https://cf.furunavi.jp/Api/ProductImages/v1?ProductId=268730&DisplayOrder=1"
+    },
+    {
+      "id": "disc-monbetsu-scallop-1kg",
+      "source_type": "discovery",
+      "name": "北海道紋別市【年明け発送】オホーツク産ホタテ貝柱(生食用) 特盛 1kg",
+      "municipality": "北海道紋別市",
+      "platform": "Furunavi",
+      "category": "美食・精肉 / Gourmet Meat",
+      "fn_price_jpy": 16000,
+      "donation_jpy": 16000,
+      "retail_price_jpy": 7800,
+      "retail_price_range": "",
+      "rebate_pct": 48.8,
+      "retail_source": "楽天市場 オホーツク産生食用ホタテ貝柱1kg 実売 ¥7,500–¥8,800 (保守的 ¥7,800)",
+      "delivery_months": [
+        "2027-01"
+      ],
+      "delivery_flexible": true,
+      "delivery_window": "Frozen (Jan 2027 dispatch)",
+      "move_alert": false,
+      "short_shelf_life": false,
+      "shelf_life_warning": "IQF frozen sashimi-grade Okhotsk scallops (1kg); thaw only what you need per meal",
+      "concierge_note": "Nearly 49% street rebate on a full 1kg of Monbetsu sashimi-grade scallops—far better value per gram than small 400–500g packs.",
+      "furunavi_url": "https://furunavi.jp/product_detail.aspx?pid=718469",
+      "url": "https://furunavi.jp/product_detail.aspx?pid=718469",
+      "image_url": "https://cf.furunavi.jp/Api/ProductImages/v1?ProductId=718469&DisplayOrder=1"
+    },
+    {
+      "id": "disc-kurashiki-shimizu-hakuto-2kg",
+      "source_type": "discovery",
+      "name": "岡山県倉敷市【特選】清水白桃 2kg (2027年7月上旬〜下旬発送)",
+      "municipality": "岡山県倉敷市",
+      "platform": "Furunavi",
+      "category": "旬の果実 / Seasonal Fruit",
+      "fn_price_jpy": 29000,
+      "donation_jpy": 29000,
+      "retail_price_jpy": 14000,
+      "retail_price_range": "",
+      "rebate_pct": 48.3,
+      "retail_source": "楽天市場 / 産直通販 岡山産特選清水白桃2kg 相場 ¥13,500–¥16,500 (保守的 ¥14,000)",
+      "delivery_months": [
+        "2027-07"
+      ],
+      "delivery_flexible": false,
+      "delivery_window": "2027-07 (Post-Move Harvest)",
+      "move_alert": true,
+      "short_shelf_life": true,
+      "shelf_life_warning": "Fresh chilled (5-day shelf life); ships July 2027—update shipping address after May/Jun move",
+      "concierge_note": "2kg of Tokusen-grade Kurashiki Shimizu Hakuto at 48.3% real street value—top-tier July white peach celebration in the new house.",
+      "furunavi_url": "https://furunavi.jp/product_detail.aspx?pid=1788737",
+      "url": "https://furunavi.jp/product_detail.aspx?pid=1788737",
+      "image_url": "https://cf.furunavi.jp/Api/ProductImages/v1?ProductId=1788737&DisplayOrder=1"
+    },
+    {
+      "id": "disc-fuefuki-shine-muscat-1500g",
+      "source_type": "discovery",
+      "name": "山梨県笛吹市【2027年先行予約】大粒シャインマスカット 1.5kg (2〜3房)",
+      "municipality": "山梨県笛吹市",
+      "platform": "Furunavi",
+      "category": "旬の果実 / Seasonal Fruit",
+      "fn_price_jpy": 19000,
+      "donation_jpy": 19000,
+      "retail_price_jpy": 9000,
+      "retail_price_range": "",
+      "rebate_pct": 47.4,
+      "retail_source": "楽天市場 山梨県笛吹市産 大粒シャインマスカット1.5kg (2–3房) 実売 ¥8,500–¥10,500 (保守的 ¥9,000)",
+      "delivery_months": [
+        "2027-09"
+      ],
+      "delivery_flexible": false,
+      "delivery_window": "2027-09 (Autumn Harvest)",
+      "move_alert": true,
+      "short_shelf_life": true,
+      "shelf_life_warning": "Fresh chilled (~7-day shelf life); ships Sep 2027—update address after May/Jun move",
+      "concierge_note": "1.5kg (2–3 large bunches) of Fuefuki Shine Muscat for ¥19,000—crushes the 1-bunch Ibara listing on both volume and 47.4% street rebate.",
+      "furunavi_url": "https://furunavi.jp/product_detail.aspx?pid=1333844",
+      "url": "https://furunavi.jp/product_detail.aspx?pid=1333844",
+      "image_url": "https://cf.furunavi.jp/Api/ProductImages/v1?ProductId=1333844&DisplayOrder=1"
+    },
+    {
+      "id": "disc-matsusaka-honmaguro-600g",
+      "source_type": "discovery",
+      "name": "三重県松阪市 国産本まぐろ 中トロ・赤身 600g",
+      "municipality": "三重県松阪市",
+      "platform": "Furunavi",
+      "category": "美食・精肉 / Gourmet Meat",
+      "fn_price_jpy": 19000,
+      "donation_jpy": 19000,
+      "retail_price_jpy": 9000,
+      "retail_price_range": "",
+      "rebate_pct": 47.4,
+      "retail_source": "楽天市場 国産本まぐろ中トロ・赤身セット600g 実売 ¥8,500–¥10,500 (保守的 ¥9,000)",
+      "delivery_months": [
+        "2027-03"
+      ],
+      "delivery_flexible": true,
+      "delivery_window": "Flexible (Frozen) — Recommended: 2027-03",
+      "move_alert": false,
+      "short_shelf_life": false,
+      "shelf_life_warning": "Frozen saku blocks (600g total: chutoro + lean akami); high-protein sashimi & tekka-don",
+      "concierge_note": "Domestic bluefin chutoro + lean akami (600g) at 47.4% street rebate—pair with fresh Tsuyahime for home sushi night.",
+      "furunavi_url": "https://furunavi.jp/product_detail.aspx?pid=685240",
+      "url": "https://furunavi.jp/product_detail.aspx?pid=685240",
+      "image_url": "https://cf.furunavi.jp/Api/ProductImages/v1?ProductId=685240&DisplayOrder=1"
+    },
+    {
+      "id": "disc-furano-melon-4400g-2ball",
+      "source_type": "discovery",
+      "name": "北海道富良野市【2027年先行予約】富良野メロン 赤肉 大玉 2玉 (計4.4kg以上)",
+      "municipality": "北海道富良野市",
+      "platform": "Furunavi",
+      "category": "旬の果実 / Seasonal Fruit",
+      "fn_price_jpy": 22000,
+      "donation_jpy": 22000,
+      "retail_price_jpy": 10000,
+      "retail_price_range": "",
+      "rebate_pct": 45.5,
+      "retail_source": "楽天市場 富良野メロン大玉2玉(4.4kg以上) 実売 ¥9,500–¥11,800 (保守的 ¥10,000)",
+      "delivery_months": [
+        "2027-08"
+      ],
+      "delivery_flexible": false,
+      "delivery_window": "2027-08 (Summer Harvest)",
+      "move_alert": true,
+      "short_shelf_life": true,
+      "shelf_life_warning": "Room-temp ripening (6–10 days); ships Jul–Aug 2027—update address after May/Jun move",
+      "concierge_note": "Massive 2.2kg+ Furano red-flesh melons (4.4kg+ total) at 45.5% street rebate—noticeably larger than standard 3.2kg 2-ball boxes.",
+      "furunavi_url": "https://furunavi.jp/product_detail.aspx?pid=2073603",
+      "url": "https://furunavi.jp/product_detail.aspx?pid=2073603",
+      "image_url": "https://cf.furunavi.jp/Api/ProductImages/v1?ProductId=2073603&DisplayOrder=1"
+    },
+    {
+      "id": "disc-higashine-satonishiki-1kg",
+      "source_type": "discovery",
+      "name": "山形県東根市 2027年産 さくらんぼ 佐藤錦 1kg バラ詰め",
+      "municipality": "山形県東根市",
+      "platform": "Furunavi",
+      "category": "旬の果実 / Seasonal Fruit",
+      "fn_price_jpy": 22000,
+      "donation_jpy": 22000,
+      "retail_price_jpy": 10000,
+      "retail_price_range": "",
+      "rebate_pct": 45.5,
+      "retail_source": "楽天市場 山形県東根市産 佐藤錦1kgバラ詰め 実売 ¥9,500–¥11,500 (保守的 ¥10,000)",
+      "delivery_months": [
+        "2027-06"
+      ],
+      "delivery_flexible": false,
+      "delivery_window": "2027-06 (Peak Cherry Season)",
+      "move_alert": true,
+      "short_shelf_life": true,
+      "shelf_life_warning": "Fresh chilled (4-day shelf life); mid-June 2027 harvest—confirm move address in May",
+      "concierge_note": "Japan's #1 cherry town (Higashine) Sato Nishiki 1kg box at 45.5% street value, complementing your late-June Benishuho order.",
+      "furunavi_url": "https://furunavi.jp/product_detail.aspx?pid=1867608",
+      "url": "https://furunavi.jp/product_detail.aspx?pid=1867608",
+      "image_url": "https://cf.furunavi.jp/Api/ProductImages/v1?ProductId=1867608&DisplayOrder=1"
     }
   ],
   "plans": [
     {
       "id": "plan-a-sanctuary",
       "code": "PLAN A",
-      "title_jp": "極上の眠りと冬旅",
-      "title_en": "Sleep Sanctuary & Ski Travel",
-      "rationale": "Flagship Koshu Mother Goose 95% Queen duvet (73.2% rebate) + Airweave Smart 01 Queen, paired with ¥200k in zero-expiry Yuzawa (NASPA) & Niseko ski travel points, 30kg Tsuyahime, Iwate Tankaku lean beef, and seasonal trophy fruit.",
+      "title_jp": "極上の眠りと高還元フルーツ",
+      "title_en": "Luxury Sleep & Peak Fruit",
+      "rationale": "Flagship Koshu Mother Goose 95% Queen duvet (73.2% rebate) + Airweave Smart 01 Queen, paired with 45–61% rebate Tsuyahime rice, Hokkaido snow crab & scallops, lean Iwate Tankaku, and year-round trophy fruit.",
       "item_ids": [
         "disc-koshu-goose-duvet-queen",
         "fav-airweave-smart01-queen",
-        "disc-travel-yuzawa-100k",
-        "disc-travel-kutchan-niseko-100k",
-        "disc-travel-hakone-50k",
+        "disc-otona-teppan-woodboard",
         "disc-yonezawa-tsuyahime-30kg",
-        "disc-shiranuka-ikura-400g",
+        "fav-hidagyu-chateaubriand",
+        "disc-otona-frypan-26cm",
+        "disc-kurashiki-shimizu-hakuto-2kg",
+        "disc-kanoya-unagi-4tail",
+        "disc-tsubame-copper-kettle",
+        "disc-nemuro-nama-zuwai-1500g",
         "disc-iwate-tankaku-momo-600g",
-        "disc-betsukai-jumbo-scallop-500g",
+        "disc-furano-melon-4400g-2ball",
+        "disc-fuefuki-shine-muscat-1500g",
+        "disc-matsusaka-honmaguro-600g",
+        "disc-monbetsu-scallop-1kg",
+        "disc-teshikaga-zuwai-portion-1kg",
         "disc-yokoze-amarin-awayuki-strawberry",
-        "disc-yuasa-setoka-giftbox",
-        "fav-shimizu-hakuto-hoshino",
         "fav-aika28-5kg",
-        "disc-fukuroi-crown-melon-shiro",
         "disc-shonai-junmai-ryorishu"
       ],
-      "item_count": 15,
-      "total_donation_jpy": 862000,
-      "grand_total_donation_jpy": 970500,
-      "remaining_under_cap_jpy": 4500,
+      "item_count": 19,
+      "total_donation_jpy": 865000,
+      "grand_total_donation_jpy": 973500,
+      "remaining_under_cap_jpy": 1500,
       "out_of_pocket_jpy": 2000,
-      "furunavi_instant_bonus_jpy": 43100,
-      "net_out_of_pocket_after_bonuses_jpy": -61300,
-      "total_retail_value_jpy": 390750,
-      "grand_total_retail_value_jpy": 428730,
-      "effective_rebate_pct": 45.3,
-      "blended_rebate_pct": 44.2,
-      "months_covered": 5,
+      "furunavi_instant_bonus_jpy": 43250,
+      "net_out_of_pocket_after_bonuses_jpy": -61450,
+      "total_retail_value_jpy": 440650,
+      "grand_total_retail_value_jpy": 478630,
+      "effective_rebate_pct": 50.9,
+      "blended_rebate_pct": 49.2,
+      "months_covered": 7,
       "monthly_schedule": {
         "2027-01": [
           "disc-koshu-goose-duvet-queen",
-          "disc-travel-kutchan-niseko-100k",
           "disc-yonezawa-tsuyahime-30kg",
-          "disc-shiranuka-ikura-400g",
+          "disc-otona-frypan-26cm",
           "disc-iwate-tankaku-momo-600g",
+          "disc-monbetsu-scallop-1kg",
+          "disc-teshikaga-zuwai-portion-1kg",
           "disc-yokoze-amarin-awayuki-strawberry",
           "fav-aika28-5kg",
           "disc-shonai-junmai-ryorishu"
         ],
         "2027-07": [
           "fav-airweave-smart01-queen",
-          "fav-shimizu-hakuto-hoshino"
+          "disc-kurashiki-shimizu-hakuto-2kg"
         ],
         "2027-02": [
-          "disc-travel-yuzawa-100k",
-          "disc-betsukai-jumbo-scallop-500g",
-          "disc-yuasa-setoka-giftbox"
+          "disc-otona-teppan-woodboard",
+          "disc-nemuro-nama-zuwai-1500g"
         ],
-        "2027-04": [
-          "disc-travel-hakone-50k"
+        "2027-03": [
+          "fav-hidagyu-chateaubriand",
+          "disc-kanoya-unagi-4tail",
+          "disc-matsusaka-honmaguro-600g"
         ],
-        "2027-11": [
-          "disc-fukuroi-crown-melon-shiro"
+        "2027-05": [
+          "disc-tsubame-copper-kettle"
+        ],
+        "2027-08": [
+          "disc-furano-melon-4400g-2ball"
+        ],
+        "2027-09": [
+          "disc-fuefuki-shine-muscat-1500g"
         ]
       }
     },
     {
       "id": "plan-b-gastronomy",
       "code": "PLAN B",
-      "title_jp": "美食・赤身肉と燕三条クラフト",
-      "title_en": "Gastronomy, Lean Beef & Craft",
-      "rationale": "Built for serious home cooks: zero-PFAS Tsubame-Sanjo & Vermicular iron/stainless gear, Iwate Tankaku + Hida/Hakata Chateaubriand, Hokkaido ikura & jumbo scallops, 30kg Tsuyahime, and peak seasonal fruit.",
+      "title_jp": "美食・海鮮・赤身肉フルコース",
+      "title_en": "Pure Gastronomy & Zero-PFAS Craft",
+      "rationale": "Zero bedding, 100% culinary firepower: Chateaubriand blocks, Iwate Tankaku, Hokkaido crab/scallops/ikura/bluefin, 30kg Tsuyahime, Tsubame-Sanjo iron & stainless gear, and 12 months of 45–53% rebate fruit.",
       "item_ids": [
-        "disc-balmuda-plate-pro",
         "disc-hida-chateaubriand-block-1kg",
-        "disc-vermicular-frypan-24deep",
         "disc-otona-teppan-woodboard",
         "disc-hakata-gokuatsu-chateaubriand-600g",
         "disc-nanbu-tekki-oishun-tetsubin",
+        "fav-crown-melon-yama-2",
         "disc-yonezawa-tsuyahime-30kg",
+        "fav-hidagyu-chateaubriand",
         "disc-otona-frypan-26cm",
+        "fav-taiyo-no-tamago-3l-2",
         "disc-shiranuka-ikura-400g",
+        "disc-kurashiki-shimizu-hakuto-2kg",
         "disc-kanoya-unagi-4tail",
         "fav-lamb-rack-1kg",
         "disc-tsubame-copper-kettle",
+        "disc-nemuro-nama-zuwai-1500g",
         "disc-sanjo-stainless-bowl-9set",
         "disc-iwate-tankaku-momo-600g",
-        "disc-betsukai-jumbo-scallop-500g",
+        "disc-furano-melon-4400g-2ball",
+        "disc-fuefuki-shine-muscat-1500g",
+        "disc-matsusaka-honmaguro-600g",
+        "disc-monbetsu-scallop-1kg",
+        "disc-teshikaga-zuwai-portion-1kg",
         "disc-yokoze-amarin-awayuki-strawberry",
-        "disc-yuasa-setoka-giftbox",
-        "disc-kyoto-nihon-mitsubachi-honey",
-        "fav-shimizu-hakuto-hoshino",
         "fav-aika28-5kg",
-        "disc-fukuroi-crown-melon-shiro"
+        "disc-fukuroi-crown-melon-shiro",
+        "disc-shonai-junmai-ryorishu"
       ],
-      "item_count": 21,
-      "total_donation_jpy": 863000,
-      "grand_total_donation_jpy": 971500,
-      "remaining_under_cap_jpy": 3500,
+      "item_count": 26,
+      "total_donation_jpy": 854000,
+      "grand_total_donation_jpy": 962500,
+      "remaining_under_cap_jpy": 12500,
       "out_of_pocket_jpy": 2000,
-      "furunavi_instant_bonus_jpy": 43150,
-      "net_out_of_pocket_after_bonuses_jpy": -61350,
-      "total_retail_value_jpy": 334051,
-      "grand_total_retail_value_jpy": 372031,
-      "effective_rebate_pct": 38.7,
-      "blended_rebate_pct": 38.3,
+      "furunavi_instant_bonus_jpy": 42700,
+      "net_out_of_pocket_after_bonuses_jpy": -60900,
+      "total_retail_value_jpy": 364200,
+      "grand_total_retail_value_jpy": 402180,
+      "effective_rebate_pct": 42.6,
+      "blended_rebate_pct": 41.8,
       "months_covered": 9,
       "monthly_schedule": {
         "2027-02": [
-          "disc-balmuda-plate-pro",
           "disc-hida-chateaubriand-block-1kg",
           "disc-otona-teppan-woodboard",
           "disc-hakata-gokuatsu-chateaubriand-600g",
-          "disc-sanjo-stainless-bowl-9set",
-          "disc-betsukai-jumbo-scallop-500g",
-          "disc-yuasa-setoka-giftbox"
-        ],
-        "2027-04": [
-          "disc-vermicular-frypan-24deep"
+          "disc-nemuro-nama-zuwai-1500g",
+          "disc-sanjo-stainless-bowl-9set"
         ],
         "2027-08": [
-          "disc-nanbu-tekki-oishun-tetsubin"
+          "disc-nanbu-tekki-oishun-tetsubin",
+          "disc-furano-melon-4400g-2ball"
+        ],
+        "2027-11": [
+          "fav-crown-melon-yama-2",
+          "disc-fukuroi-crown-melon-shiro"
         ],
         "2027-01": [
           "disc-yonezawa-tsuyahime-30kg",
           "disc-otona-frypan-26cm",
           "disc-shiranuka-ikura-400g",
           "disc-iwate-tankaku-momo-600g",
+          "disc-monbetsu-scallop-1kg",
+          "disc-teshikaga-zuwai-portion-1kg",
           "disc-yokoze-amarin-awayuki-strawberry",
-          "fav-aika28-5kg"
+          "fav-aika28-5kg",
+          "disc-shonai-junmai-ryorishu"
         ],
         "2027-03": [
+          "fav-hidagyu-chateaubriand",
           "disc-kanoya-unagi-4tail",
-          "disc-kyoto-nihon-mitsubachi-honey"
+          "disc-matsusaka-honmaguro-600g"
+        ],
+        "2027-04": [
+          "fav-taiyo-no-tamago-3l-2"
+        ],
+        "2027-07": [
+          "disc-kurashiki-shimizu-hakuto-2kg"
         ],
         "2027-09": [
-          "fav-lamb-rack-1kg"
+          "fav-lamb-rack-1kg",
+          "disc-fuefuki-shine-muscat-1500g"
         ],
         "2027-05": [
           "disc-tsubame-copper-kettle"
-        ],
-        "2027-07": [
-          "fav-shimizu-hakuto-hoshino"
-        ],
-        "2027-11": [
-          "disc-fukuroi-crown-melon-shiro"
         ]
       }
     },
     {
       "id": "plan-c-hybrid",
       "code": "PLAN C",
-      "title_jp": "2027 旅・食・住 バランス特選",
-      "title_en": "2027 Ski, Home & Gourmet Hybrid",
-      "rationale": "Zero-clutter pre-move balance: Koshu Goose Queen duvet (73.2% rebate) + ¥300k in unlimited-expiry ski & boutique hotel points (Yuzawa NASPA, Niseko, Karuizawa), plus Tsuyahime 30kg, Iwate Tankaku, Otona Teppan, Hokkaido seafood, and trophy fruit.",
+      "title_jp": "羽毛布団＋四季の美食バランス",
+      "title_en": "Bedding, Seafood & Fruit Hybrid",
+      "rationale": "Pairs the 73.2% Koshu Mother Goose Queen duvet with a year-round high-rebate table: 30kg Tsuyahime, Hida Chateaubriand, Hokkaido crab/scallops/bluefin, Tsubame-Sanjo craft, and 8 seasonal fruit boxes.",
       "item_ids": [
         "disc-koshu-goose-duvet-queen",
-        "disc-travel-yuzawa-100k",
-        "disc-travel-kutchan-niseko-100k",
-        "disc-travel-karuizawa-100k",
+        "disc-hida-chateaubriand-block-1kg",
         "disc-otona-teppan-woodboard",
-        "disc-hakata-gokuatsu-chateaubriand-600g",
+        "disc-nanbu-tekki-oishun-tetsubin",
         "disc-yonezawa-tsuyahime-30kg",
-        "disc-shiranuka-ikura-400g",
+        "disc-otona-frypan-26cm",
+        "disc-kurashiki-shimizu-hakuto-2kg",
         "disc-kanoya-unagi-4tail",
+        "disc-tsubame-copper-kettle",
+        "disc-nemuro-nama-zuwai-1500g",
         "disc-sanjo-stainless-bowl-9set",
         "disc-iwate-tankaku-momo-600g",
-        "disc-betsukai-jumbo-scallop-500g",
+        "disc-furano-melon-4400g-2ball",
+        "disc-higashine-satonishiki-1kg",
+        "disc-fuefuki-shine-muscat-1500g",
+        "disc-matsusaka-honmaguro-600g",
+        "disc-monbetsu-scallop-1kg",
+        "disc-teshikaga-zuwai-portion-1kg",
         "disc-yokoze-amarin-awayuki-strawberry",
         "fav-aika28-5kg",
         "disc-fukuroi-crown-melon-shiro"
       ],
-      "item_count": 15,
-      "total_donation_jpy": 863000,
-      "grand_total_donation_jpy": 971500,
-      "remaining_under_cap_jpy": 3500,
+      "item_count": 21,
+      "total_donation_jpy": 864000,
+      "grand_total_donation_jpy": 972500,
+      "remaining_under_cap_jpy": 2500,
       "out_of_pocket_jpy": 2000,
-      "furunavi_instant_bonus_jpy": 43150,
-      "net_out_of_pocket_after_bonuses_jpy": -61350,
-      "total_retail_value_jpy": 400950,
-      "grand_total_retail_value_jpy": 438930,
-      "effective_rebate_pct": 46.5,
-      "blended_rebate_pct": 45.2,
-      "months_covered": 5,
+      "furunavi_instant_bonus_jpy": 43200,
+      "net_out_of_pocket_after_bonuses_jpy": -61400,
+      "total_retail_value_jpy": 454250,
+      "grand_total_retail_value_jpy": 492230,
+      "effective_rebate_pct": 52.6,
+      "blended_rebate_pct": 50.6,
+      "months_covered": 9,
       "monthly_schedule": {
         "2027-01": [
           "disc-koshu-goose-duvet-queen",
-          "disc-travel-kutchan-niseko-100k",
           "disc-yonezawa-tsuyahime-30kg",
-          "disc-shiranuka-ikura-400g",
+          "disc-otona-frypan-26cm",
           "disc-iwate-tankaku-momo-600g",
+          "disc-monbetsu-scallop-1kg",
+          "disc-teshikaga-zuwai-portion-1kg",
           "disc-yokoze-amarin-awayuki-strawberry",
           "fav-aika28-5kg"
         ],
         "2027-02": [
-          "disc-travel-yuzawa-100k",
+          "disc-hida-chateaubriand-block-1kg",
           "disc-otona-teppan-woodboard",
-          "disc-hakata-gokuatsu-chateaubriand-600g",
-          "disc-sanjo-stainless-bowl-9set",
-          "disc-betsukai-jumbo-scallop-500g"
+          "disc-nemuro-nama-zuwai-1500g",
+          "disc-sanjo-stainless-bowl-9set"
         ],
-        "2027-05": [
-          "disc-travel-karuizawa-100k"
+        "2027-08": [
+          "disc-nanbu-tekki-oishun-tetsubin",
+          "disc-furano-melon-4400g-2ball"
+        ],
+        "2027-07": [
+          "disc-kurashiki-shimizu-hakuto-2kg"
         ],
         "2027-03": [
-          "disc-kanoya-unagi-4tail"
+          "disc-kanoya-unagi-4tail",
+          "disc-matsusaka-honmaguro-600g"
+        ],
+        "2027-05": [
+          "disc-tsubame-copper-kettle"
+        ],
+        "2027-06": [
+          "disc-higashine-satonishiki-1kg"
+        ],
+        "2027-09": [
+          "disc-fuefuki-shine-muscat-1500g"
         ],
         "2027-11": [
           "disc-fukuroi-crown-melon-shiro"
@@ -1704,73 +1798,91 @@
     {
       "id": "plan-d-rebate-hunter",
       "code": "PLAN D",
-      "title_jp": "高還元・無期限トラベル極大化",
-      "title_en": "Max Rebate & Zero-Waste Travel",
-      "rationale": "Mathematically maximizes street-value return: leads with Koshu Mother Goose (73.2%), Yonezawa Tsuyahime 30kg (61.4%), Crown Melon (52.7%), Aika 28 (51.8%), Amarin/Awayuki (50.0%), and Tsubame-Sanjo craft (46–49%), topping off cleanly with zero-expiry ski travel points.",
+      "title_jp": "実質還元率50%超・最強リターン",
+      "title_en": "Max Street Rebate Hunter (52%+)",
+      "rationale": "Pure mathematical rebate maximization—zero 30% filler. Every major slot is 45–73% verified street value: Koshu Goose (73.2%), Tsuyahime 30kg (61.4%), Teshikaga Crab (56.7%), Crown Melon (52.7%), Aika 28 (51.8%), Amarin (50.0%), Nemuro Crab (50.0%), Monbetsu Scallops (48.8%), and Tsubame-Sanjo craft (46–49%).",
       "item_ids": [
         "disc-koshu-goose-duvet-queen",
         "disc-yonezawa-tsuyahime-30kg",
+        "disc-teshikaga-zuwai-portion-1kg",
         "disc-fukuroi-crown-melon-shiro",
         "fav-aika28-5kg",
         "disc-yokoze-amarin-awayuki-strawberry",
+        "disc-nemuro-nama-zuwai-1500g",
         "disc-otona-frypan-26cm",
+        "disc-monbetsu-scallop-1kg",
+        "disc-kurashiki-shimizu-hakuto-2kg",
+        "disc-fuefuki-shine-muscat-1500g",
+        "disc-matsusaka-honmaguro-600g",
         "disc-tsubame-copper-kettle",
         "disc-otona-teppan-woodboard",
+        "disc-furano-melon-4400g-2ball",
+        "disc-higashine-satonishiki-1kg",
         "fav-shimizu-hakuto-hoshino",
         "fav-hidagyu-chateaubriand",
         "disc-nanbu-tekki-oishun-tetsubin",
         "disc-kanoya-unagi-4tail",
-        "disc-sanjo-stainless-bowl-9set",
-        "disc-iwate-tankaku-momo-600g",
-        "disc-shonai-junmai-ryorishu",
-        "disc-travel-yuzawa-100k",
-        "disc-travel-kutchan-niseko-100k",
-        "disc-shiranuka-ikura-400g"
+        "fav-crown-melon-yama-2",
+        "fav-taiyo-no-tamago-3l-2",
+        "disc-yuasa-setoka-giftbox",
+        "disc-sanjo-stainless-bowl-9set"
       ],
-      "item_count": 18,
-      "total_donation_jpy": 863000,
-      "grand_total_donation_jpy": 971500,
-      "remaining_under_cap_jpy": 3500,
+      "item_count": 24,
+      "total_donation_jpy": 865000,
+      "grand_total_donation_jpy": 973500,
+      "remaining_under_cap_jpy": 1500,
       "out_of_pocket_jpy": 2000,
-      "furunavi_instant_bonus_jpy": 43150,
-      "net_out_of_pocket_after_bonuses_jpy": -61350,
-      "total_retail_value_jpy": 419150,
-      "grand_total_retail_value_jpy": 457130,
-      "effective_rebate_pct": 48.6,
-      "blended_rebate_pct": 47.1,
-      "months_covered": 7,
+      "furunavi_instant_bonus_jpy": 43250,
+      "net_out_of_pocket_after_bonuses_jpy": -61450,
+      "total_retail_value_jpy": 454750,
+      "grand_total_retail_value_jpy": 492730,
+      "effective_rebate_pct": 52.6,
+      "blended_rebate_pct": 50.6,
+      "months_covered": 10,
       "monthly_schedule": {
         "2027-01": [
           "disc-koshu-goose-duvet-queen",
           "disc-yonezawa-tsuyahime-30kg",
+          "disc-teshikaga-zuwai-portion-1kg",
           "fav-aika28-5kg",
           "disc-yokoze-amarin-awayuki-strawberry",
           "disc-otona-frypan-26cm",
-          "disc-iwate-tankaku-momo-600g",
-          "disc-shonai-junmai-ryorishu",
-          "disc-travel-kutchan-niseko-100k",
-          "disc-shiranuka-ikura-400g"
+          "disc-monbetsu-scallop-1kg"
         ],
         "2027-11": [
-          "disc-fukuroi-crown-melon-shiro"
+          "disc-fukuroi-crown-melon-shiro",
+          "fav-crown-melon-yama-2"
+        ],
+        "2027-02": [
+          "disc-nemuro-nama-zuwai-1500g",
+          "disc-otona-teppan-woodboard",
+          "disc-yuasa-setoka-giftbox",
+          "disc-sanjo-stainless-bowl-9set"
+        ],
+        "2027-07": [
+          "disc-kurashiki-shimizu-hakuto-2kg",
+          "fav-shimizu-hakuto-hoshino"
+        ],
+        "2027-09": [
+          "disc-fuefuki-shine-muscat-1500g"
+        ],
+        "2027-03": [
+          "disc-matsusaka-honmaguro-600g",
+          "fav-hidagyu-chateaubriand",
+          "disc-kanoya-unagi-4tail"
         ],
         "2027-05": [
           "disc-tsubame-copper-kettle"
         ],
-        "2027-02": [
-          "disc-otona-teppan-woodboard",
-          "disc-sanjo-stainless-bowl-9set",
-          "disc-travel-yuzawa-100k"
-        ],
-        "2027-07": [
-          "fav-shimizu-hakuto-hoshino"
-        ],
-        "2027-03": [
-          "fav-hidagyu-chateaubriand",
-          "disc-kanoya-unagi-4tail"
-        ],
         "2027-08": [
+          "disc-furano-melon-4400g-2ball",
           "disc-nanbu-tekki-oishun-tetsubin"
+        ],
+        "2027-06": [
+          "disc-higashine-satonishiki-1kg"
+        ],
+        "2027-04": [
+          "fav-taiyo-no-tamago-3l-2"
         ]
       }
     }
