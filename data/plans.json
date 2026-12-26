@@ -1354,7 +1354,7 @@
       "delivery_window": "Frozen (2027-01 dispatch)",
       "move_alert": false,
       "short_shelf_life": false,
-      "shelf_life_warning": "Frozen (-18°C), peeled snow crab leg portions (1kg); ready for winter kani-shabu or butter-sear",
+      "shelf_life_warning": "[Bulk 1kg+ Freezer Note — Deprioritized for 2] Frozen (-18°C), peeled snow crab leg portions (1kg); ready for winter kani-shabu or butter-sear",
       "concierge_note": "Absurd 56.7% street rebate for 1kg of peeled Hokkaido snow crab portions at just ¥15,000 donation.",
       "furunavi_url": "https://furunavi.jp/product_detail.aspx?pid=76487",
       "url": "https://furunavi.jp/product_detail.aspx?pid=76487",
@@ -1380,7 +1380,7 @@
       "delivery_window": "Frozen (2027-02 dispatch)",
       "move_alert": false,
       "short_shelf_life": false,
-      "shelf_life_warning": "Frozen (-18°C), split into two 700–800g packs; sashimi-grade raw snow crab",
+      "shelf_life_warning": "[Bulk 1kg+ Freezer Note — Deprioritized for 2] Frozen (-18°C), split into two 700–800g packs; sashimi-grade raw snow crab",
       "concierge_note": "1.5kg of sashimi-grade pre-cut raw Nemuro snow crab split into two dinner-sized packs at a clean 50% street rebate.",
       "furunavi_url": "https://furunavi.jp/product_detail.aspx?pid=268730",
       "url": "https://furunavi.jp/product_detail.aspx?pid=268730",
@@ -1406,7 +1406,7 @@
       "delivery_window": "Frozen (Jan 2027 dispatch)",
       "move_alert": false,
       "short_shelf_life": false,
-      "shelf_life_warning": "IQF frozen sashimi-grade Okhotsk scallops (1kg); thaw only what you need per meal",
+      "shelf_life_warning": "[Bulk 1kg+ Freezer Note — Deprioritized for 2] IQF frozen sashimi-grade Okhotsk scallops (1kg); thaw only what you need per meal",
       "concierge_note": "Nearly 49% street rebate on a full 1kg of Monbetsu sashimi-grade scallops—far better value per gram than small 400–500g packs.",
       "furunavi_url": "https://furunavi.jp/product_detail.aspx?pid=718469",
       "url": "https://furunavi.jp/product_detail.aspx?pid=718469",
@@ -1549,7 +1549,7 @@
       "code": "PLAN A",
       "title_jp": "極上の眠りと高還元フルーツ",
       "title_en": "Luxury Sleep & Peak Fruit",
-      "rationale": "Flagship Koshu Mother Goose 95% Queen duvet (73.2% rebate) + Airweave Smart 01 Queen, paired with 45–61% rebate Tsuyahime rice, Hokkaido snow crab & scallops, lean Iwate Tankaku, and year-round trophy fruit.",
+      "rationale": "Flagship Koshu Mother Goose 95% Queen duvet (73.2% rebate) + Airweave Smart 01 Queen, paired with 45–61% rebate Tsuyahime rice, lean Iwate Tankaku, couple-sized scallops/bluefin, and year-round trophy fruit (no bulk 1kg+ frozen seafood).",
       "item_ids": [
         "disc-koshu-goose-duvet-queen",
         "fav-airweave-smart01-queen",
@@ -1560,48 +1560,46 @@
         "disc-kurashiki-shimizu-hakuto-2kg",
         "disc-kanoya-unagi-4tail",
         "disc-tsubame-copper-kettle",
-        "disc-nemuro-nama-zuwai-1500g",
         "disc-iwate-tankaku-momo-600g",
         "disc-furano-melon-4400g-2ball",
+        "fav-shimizu-hakuto-hoshino",
         "disc-fuefuki-shine-muscat-1500g",
         "disc-matsusaka-honmaguro-600g",
-        "disc-monbetsu-scallop-1kg",
-        "disc-teshikaga-zuwai-portion-1kg",
+        "disc-betsukai-jumbo-scallop-500g",
         "disc-yokoze-amarin-awayuki-strawberry",
         "fav-aika28-5kg",
-        "disc-shonai-junmai-ryorishu"
+        "fav-kinokawa-persimmon-2kg",
+        "disc-fukuroi-crown-melon-shiro"
       ],
       "item_count": 19,
-      "total_donation_jpy": 865000,
-      "grand_total_donation_jpy": 973500,
-      "remaining_under_cap_jpy": 1500,
+      "total_donation_jpy": 864000,
+      "grand_total_donation_jpy": 972500,
+      "remaining_under_cap_jpy": 2500,
       "out_of_pocket_jpy": 2000,
-      "furunavi_instant_bonus_jpy": 43250,
-      "net_out_of_pocket_after_bonuses_jpy": -61450,
-      "total_retail_value_jpy": 440650,
-      "grand_total_retail_value_jpy": 478630,
-      "effective_rebate_pct": 50.9,
-      "blended_rebate_pct": 49.2,
-      "months_covered": 7,
+      "furunavi_instant_bonus_jpy": 43200,
+      "net_out_of_pocket_after_bonuses_jpy": -61400,
+      "total_retail_value_jpy": 433000,
+      "grand_total_retail_value_jpy": 470980,
+      "effective_rebate_pct": 50.1,
+      "blended_rebate_pct": 48.4,
+      "months_covered": 9,
       "monthly_schedule": {
         "2027-01": [
           "disc-koshu-goose-duvet-queen",
           "disc-yonezawa-tsuyahime-30kg",
           "disc-otona-frypan-26cm",
           "disc-iwate-tankaku-momo-600g",
-          "disc-monbetsu-scallop-1kg",
-          "disc-teshikaga-zuwai-portion-1kg",
           "disc-yokoze-amarin-awayuki-strawberry",
-          "fav-aika28-5kg",
-          "disc-shonai-junmai-ryorishu"
+          "fav-aika28-5kg"
         ],
         "2027-07": [
           "fav-airweave-smart01-queen",
-          "disc-kurashiki-shimizu-hakuto-2kg"
+          "disc-kurashiki-shimizu-hakuto-2kg",
+          "fav-shimizu-hakuto-hoshino"
         ],
         "2027-02": [
           "disc-otona-teppan-woodboard",
-          "disc-nemuro-nama-zuwai-1500g"
+          "disc-betsukai-jumbo-scallop-500g"
         ],
         "2027-03": [
           "fav-hidagyu-chateaubriand",
@@ -1616,15 +1614,21 @@
         ],
         "2027-09": [
           "disc-fuefuki-shine-muscat-1500g"
+        ],
+        "2027-10": [
+          "fav-kinokawa-persimmon-2kg"
+        ],
+        "2027-11": [
+          "disc-fukuroi-crown-melon-shiro"
         ]
       }
     },
     {
       "id": "plan-b-gastronomy",
       "code": "PLAN B",
-      "title_jp": "美食・海鮮・赤身肉フルコース",
+      "title_jp": "美食・赤身肉と燕三条クラフト",
       "title_en": "Pure Gastronomy & Zero-PFAS Craft",
-      "rationale": "Zero bedding, 100% culinary firepower: Chateaubriand blocks, Iwate Tankaku, Hokkaido crab/scallops/ikura/bluefin, 30kg Tsuyahime, Tsubame-Sanjo iron & stainless gear, and 12 months of 45–53% rebate fruit.",
+      "rationale": "Zero bedding, zero bulk 1kg+ seafood: Chateaubriand blocks, Iwate Tankaku, couple-sized ikura/scallops/bluefin, 30kg Tsuyahime, Tsubame-Sanjo iron & stainless gear, and 12 months of peak fruit.",
       "item_ids": [
         "disc-hida-chateaubriand-block-1kg",
         "disc-otona-teppan-woodboard",
@@ -1634,44 +1638,43 @@
         "disc-yonezawa-tsuyahime-30kg",
         "fav-hidagyu-chateaubriand",
         "disc-otona-frypan-26cm",
+        "fav-crown-melon-shiro-2",
         "fav-taiyo-no-tamago-3l-2",
         "disc-shiranuka-ikura-400g",
         "disc-kurashiki-shimizu-hakuto-2kg",
         "disc-kanoya-unagi-4tail",
         "fav-lamb-rack-1kg",
         "disc-tsubame-copper-kettle",
-        "disc-nemuro-nama-zuwai-1500g",
         "disc-sanjo-stainless-bowl-9set",
         "disc-iwate-tankaku-momo-600g",
         "disc-furano-melon-4400g-2ball",
+        "disc-higashine-satonishiki-1kg",
         "disc-fuefuki-shine-muscat-1500g",
         "disc-matsusaka-honmaguro-600g",
-        "disc-monbetsu-scallop-1kg",
-        "disc-teshikaga-zuwai-portion-1kg",
+        "disc-betsukai-jumbo-scallop-500g",
         "disc-yokoze-amarin-awayuki-strawberry",
         "fav-aika28-5kg",
-        "disc-fukuroi-crown-melon-shiro",
-        "disc-shonai-junmai-ryorishu"
+        "disc-fukuroi-crown-melon-shiro"
       ],
-      "item_count": 26,
-      "total_donation_jpy": 854000,
-      "grand_total_donation_jpy": 962500,
-      "remaining_under_cap_jpy": 12500,
+      "item_count": 25,
+      "total_donation_jpy": 865000,
+      "grand_total_donation_jpy": 973500,
+      "remaining_under_cap_jpy": 1500,
       "out_of_pocket_jpy": 2000,
-      "furunavi_instant_bonus_jpy": 42700,
-      "net_out_of_pocket_after_bonuses_jpy": -60900,
-      "total_retail_value_jpy": 364200,
-      "grand_total_retail_value_jpy": 402180,
-      "effective_rebate_pct": 42.6,
-      "blended_rebate_pct": 41.8,
-      "months_covered": 9,
+      "furunavi_instant_bonus_jpy": 43250,
+      "net_out_of_pocket_after_bonuses_jpy": -61450,
+      "total_retail_value_jpy": 361200,
+      "grand_total_retail_value_jpy": 399180,
+      "effective_rebate_pct": 41.8,
+      "blended_rebate_pct": 41.0,
+      "months_covered": 10,
       "monthly_schedule": {
         "2027-02": [
           "disc-hida-chateaubriand-block-1kg",
           "disc-otona-teppan-woodboard",
           "disc-hakata-gokuatsu-chateaubriand-600g",
-          "disc-nemuro-nama-zuwai-1500g",
-          "disc-sanjo-stainless-bowl-9set"
+          "disc-sanjo-stainless-bowl-9set",
+          "disc-betsukai-jumbo-scallop-500g"
         ],
         "2027-08": [
           "disc-nanbu-tekki-oishun-tetsubin",
@@ -1686,16 +1689,18 @@
           "disc-otona-frypan-26cm",
           "disc-shiranuka-ikura-400g",
           "disc-iwate-tankaku-momo-600g",
-          "disc-monbetsu-scallop-1kg",
-          "disc-teshikaga-zuwai-portion-1kg",
           "disc-yokoze-amarin-awayuki-strawberry",
-          "fav-aika28-5kg",
-          "disc-shonai-junmai-ryorishu"
+          "fav-aika28-5kg"
         ],
         "2027-03": [
           "fav-hidagyu-chateaubriand",
           "disc-kanoya-unagi-4tail",
           "disc-matsusaka-honmaguro-600g"
+        ],
+        "2027-09": [
+          "fav-crown-melon-shiro-2",
+          "fav-lamb-rack-1kg",
+          "disc-fuefuki-shine-muscat-1500g"
         ],
         "2027-04": [
           "fav-taiyo-no-tamago-3l-2"
@@ -1703,12 +1708,11 @@
         "2027-07": [
           "disc-kurashiki-shimizu-hakuto-2kg"
         ],
-        "2027-09": [
-          "fav-lamb-rack-1kg",
-          "disc-fuefuki-shine-muscat-1500g"
-        ],
         "2027-05": [
           "disc-tsubame-copper-kettle"
+        ],
+        "2027-06": [
+          "disc-higashine-satonishiki-1kg"
         ]
       }
     },
@@ -1716,8 +1720,8 @@
       "id": "plan-c-hybrid",
       "code": "PLAN C",
       "title_jp": "羽毛布団＋四季の美食バランス",
-      "title_en": "Bedding, Seafood & Fruit Hybrid",
-      "rationale": "Pairs the 73.2% Koshu Mother Goose Queen duvet with a year-round high-rebate table: 30kg Tsuyahime, Hida Chateaubriand, Hokkaido crab/scallops/bluefin, Tsubame-Sanjo craft, and 8 seasonal fruit boxes.",
+      "title_en": "Bedding, Fruit & Craft Hybrid",
+      "rationale": "Pairs the 73.2% Koshu Mother Goose Queen duvet with a couple-sized high-rebate table: 30kg Tsuyahime, Hida Chateaubriand, Iwate Tankaku, Tsubame-Sanjo craft, and 9 seasonal fruit boxes (no bulk 1kg+ seafood).",
       "item_ids": [
         "disc-koshu-goose-duvet-queen",
         "disc-hida-chateaubriand-block-1kg",
@@ -1725,57 +1729,56 @@
         "disc-nanbu-tekki-oishun-tetsubin",
         "disc-yonezawa-tsuyahime-30kg",
         "disc-otona-frypan-26cm",
+        "disc-shiranuka-ikura-400g",
         "disc-kurashiki-shimizu-hakuto-2kg",
         "disc-kanoya-unagi-4tail",
         "disc-tsubame-copper-kettle",
-        "disc-nemuro-nama-zuwai-1500g",
         "disc-sanjo-stainless-bowl-9set",
         "disc-iwate-tankaku-momo-600g",
         "disc-furano-melon-4400g-2ball",
         "disc-higashine-satonishiki-1kg",
+        "fav-shimizu-hakuto-hoshino",
         "disc-fuefuki-shine-muscat-1500g",
         "disc-matsusaka-honmaguro-600g",
-        "disc-monbetsu-scallop-1kg",
-        "disc-teshikaga-zuwai-portion-1kg",
+        "disc-betsukai-jumbo-scallop-500g",
         "disc-yokoze-amarin-awayuki-strawberry",
-        "fav-aika28-5kg",
-        "disc-fukuroi-crown-melon-shiro"
+        "fav-aika28-5kg"
       ],
-      "item_count": 21,
+      "item_count": 20,
       "total_donation_jpy": 864000,
       "grand_total_donation_jpy": 972500,
       "remaining_under_cap_jpy": 2500,
       "out_of_pocket_jpy": 2000,
       "furunavi_instant_bonus_jpy": 43200,
       "net_out_of_pocket_after_bonuses_jpy": -61400,
-      "total_retail_value_jpy": 454250,
-      "grand_total_retail_value_jpy": 492230,
-      "effective_rebate_pct": 52.6,
-      "blended_rebate_pct": 50.6,
-      "months_covered": 9,
+      "total_retail_value_jpy": 443150,
+      "grand_total_retail_value_jpy": 481130,
+      "effective_rebate_pct": 51.3,
+      "blended_rebate_pct": 49.5,
+      "months_covered": 8,
       "monthly_schedule": {
         "2027-01": [
           "disc-koshu-goose-duvet-queen",
           "disc-yonezawa-tsuyahime-30kg",
           "disc-otona-frypan-26cm",
+          "disc-shiranuka-ikura-400g",
           "disc-iwate-tankaku-momo-600g",
-          "disc-monbetsu-scallop-1kg",
-          "disc-teshikaga-zuwai-portion-1kg",
           "disc-yokoze-amarin-awayuki-strawberry",
           "fav-aika28-5kg"
         ],
         "2027-02": [
           "disc-hida-chateaubriand-block-1kg",
           "disc-otona-teppan-woodboard",
-          "disc-nemuro-nama-zuwai-1500g",
-          "disc-sanjo-stainless-bowl-9set"
+          "disc-sanjo-stainless-bowl-9set",
+          "disc-betsukai-jumbo-scallop-500g"
         ],
         "2027-08": [
           "disc-nanbu-tekki-oishun-tetsubin",
           "disc-furano-melon-4400g-2ball"
         ],
         "2027-07": [
-          "disc-kurashiki-shimizu-hakuto-2kg"
+          "disc-kurashiki-shimizu-hakuto-2kg",
+          "fav-shimizu-hakuto-hoshino"
         ],
         "2027-03": [
           "disc-kanoya-unagi-4tail",
@@ -1789,9 +1792,6 @@
         ],
         "2027-09": [
           "disc-fuefuki-shine-muscat-1500g"
-        ],
-        "2027-11": [
-          "disc-fukuroi-crown-melon-shiro"
         ]
       }
     },
@@ -1799,18 +1799,15 @@
       "id": "plan-d-rebate-hunter",
       "code": "PLAN D",
       "title_jp": "実質還元率50%超・最強リターン",
-      "title_en": "Max Street Rebate Hunter (52%+)",
-      "rationale": "Pure mathematical rebate maximization—zero 30% filler. Every major slot is 45–73% verified street value: Koshu Goose (73.2%), Tsuyahime 30kg (61.4%), Teshikaga Crab (56.7%), Crown Melon (52.7%), Aika 28 (51.8%), Amarin (50.0%), Nemuro Crab (50.0%), Monbetsu Scallops (48.8%), and Tsubame-Sanjo craft (46–49%).",
+      "title_en": "Max Street Rebate Hunter (51%+)",
+      "rationale": "Maximizes verified street-value rebate while keeping freezer portions couple-friendly (no 1kg+ bulk seafood): Koshu Goose (73.2%), Tsuyahime 30kg (61.4%), Crown Melon (52.7%), Aika 28 (51.8%), Amarin (50.0%), and Tsubame-Sanjo craft (46–49%).",
       "item_ids": [
         "disc-koshu-goose-duvet-queen",
         "disc-yonezawa-tsuyahime-30kg",
-        "disc-teshikaga-zuwai-portion-1kg",
         "disc-fukuroi-crown-melon-shiro",
         "fav-aika28-5kg",
         "disc-yokoze-amarin-awayuki-strawberry",
-        "disc-nemuro-nama-zuwai-1500g",
         "disc-otona-frypan-26cm",
-        "disc-monbetsu-scallop-1kg",
         "disc-kurashiki-shimizu-hakuto-2kg",
         "disc-fuefuki-shine-muscat-1500g",
         "disc-matsusaka-honmaguro-600g",
@@ -1825,46 +1822,42 @@
         "fav-crown-melon-yama-2",
         "fav-taiyo-no-tamago-3l-2",
         "disc-yuasa-setoka-giftbox",
-        "disc-sanjo-stainless-bowl-9set"
+        "disc-sanjo-stainless-bowl-9set",
+        "disc-iwate-tankaku-momo-600g",
+        "fav-crown-melon-shiro-2"
       ],
-      "item_count": 24,
+      "item_count": 23,
       "total_donation_jpy": 865000,
       "grand_total_donation_jpy": 973500,
       "remaining_under_cap_jpy": 1500,
       "out_of_pocket_jpy": 2000,
       "furunavi_instant_bonus_jpy": 43250,
       "net_out_of_pocket_after_bonuses_jpy": -61450,
-      "total_retail_value_jpy": 454750,
-      "grand_total_retail_value_jpy": 492730,
-      "effective_rebate_pct": 52.6,
-      "blended_rebate_pct": 50.6,
+      "total_retail_value_jpy": 446350,
+      "grand_total_retail_value_jpy": 484330,
+      "effective_rebate_pct": 51.6,
+      "blended_rebate_pct": 49.8,
       "months_covered": 10,
       "monthly_schedule": {
         "2027-01": [
           "disc-koshu-goose-duvet-queen",
           "disc-yonezawa-tsuyahime-30kg",
-          "disc-teshikaga-zuwai-portion-1kg",
           "fav-aika28-5kg",
           "disc-yokoze-amarin-awayuki-strawberry",
           "disc-otona-frypan-26cm",
-          "disc-monbetsu-scallop-1kg"
+          "disc-iwate-tankaku-momo-600g"
         ],
         "2027-11": [
           "disc-fukuroi-crown-melon-shiro",
           "fav-crown-melon-yama-2"
-        ],
-        "2027-02": [
-          "disc-nemuro-nama-zuwai-1500g",
-          "disc-otona-teppan-woodboard",
-          "disc-yuasa-setoka-giftbox",
-          "disc-sanjo-stainless-bowl-9set"
         ],
         "2027-07": [
           "disc-kurashiki-shimizu-hakuto-2kg",
           "fav-shimizu-hakuto-hoshino"
         ],
         "2027-09": [
-          "disc-fuefuki-shine-muscat-1500g"
+          "disc-fuefuki-shine-muscat-1500g",
+          "fav-crown-melon-shiro-2"
         ],
         "2027-03": [
           "disc-matsusaka-honmaguro-600g",
@@ -1873,6 +1866,11 @@
         ],
         "2027-05": [
           "disc-tsubame-copper-kettle"
+        ],
+        "2027-02": [
+          "disc-otona-teppan-woodboard",
+          "disc-yuasa-setoka-giftbox",
+          "disc-sanjo-stainless-bowl-9set"
         ],
         "2027-08": [
           "disc-furano-melon-4400g-2ball",
